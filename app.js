@@ -1,6 +1,8 @@
 (function () {
   const CFG = window.APP_CONFIG || {};
-  const hasSupabase = Boolean(CFG.supabaseUrl && CFG.supabaseAnonKey);
+  const SUPABASE_URL = (CFG.supabaseUrl || "").trim().replace(/\/+$/, "");
+  const SUPABASE_KEY = (CFG.supabaseAnonKey || "").trim();
+  const hasSupabase = Boolean(SUPABASE_URL && SUPABASE_KEY);
 
   // ---------------- STANDARD-DATEN (Startbeispiele) ----------------
   const DEFAULT_RECIPES = [
@@ -121,19 +123,23 @@
   async function sbFetch(path, options = {}) {
     if (!hasSupabase) return null;
     const headers = {
-      apikey: CFG.supabaseAnonKey,
+      apikey: SUPABASE_KEY,
       "Content-Type": "application/json",
       Prefer: "return=representation",
       ...(options.headers || {})
     };
-    if (CFG.supabaseAnonKey.startsWith("eyJ")) {
-      headers.Authorization = `Bearer ${CFG.supabaseAnonKey}`;
+    if (SUPABASE_KEY.startsWith("eyJ")) {
+      headers.Authorization = `Bearer ${SUPABASE_KEY}`;
     }
-    const res = await fetch(`${CFG.supabaseUrl}/rest/v1/${path}`, {
+
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, {
       ...options,
       headers
     });
-    if (!res.ok) throw new Error(`Supabase Fehler: ${res.status}`);
+    if (!res.ok) {
+      const errText = await res.text().catch(() => "");
+      throw new Error(`HTTP ${res.status} ${errText}`.trim());
+    }
     if (res.status === 204) return null;
     return res.json();
   }
@@ -141,7 +147,7 @@
   async function syncFromCloud() {
     if (!hasSupabase) {
       document.getElementById("syncStatusText").textContent =
-        "ℹ️ Läuft aktuell lokal im Browser (Supabase noch nicht in config.js eingetragen).";
+        "ℹ️ Läuft aktuell lokal im Browser (Supabase-URL oder Key in config.js fehlt noch).";
       return;
     }
     try {
@@ -175,7 +181,7 @@
     } catch (err) {
       console.error(err);
       document.getElementById("syncStatusText").textContent =
-        "⚠️ Synchronisation gerade nicht erreichbar – nutze gespeicherte Daten.";
+        `⚠️ Sync-Fehler: ${err.message || "Verbindung fehlgeschlagen"}`;
     }
   }
 
@@ -500,14 +506,14 @@
 
     if (hasSupabase) {
       try {
-        await sbFetch("waste_events?id=neq.0", { method: "DELETE" });
+        await sbFetch("waste_events?id=not.is.null", { method: "DELETE" });
         await sbFetch("waste_events", {
           method: "POST",
           body: JSON.stringify(parsed.map((p) => ({ event_date: p.event_date, summary: p.summary })))
         });
         document.getElementById("icsStatus").textContent = `✅ ${parsed.length} Mülltermine importiert & synchronisiert!`;
-      } catch {
-        document.getElementById("icsStatus").textContent = `✅ ${parsed.length} Termine lokal geladen (Cloud-Sync fehlgeschlagen).`;
+      } catch (err) {
+        document.getElementById("icsStatus").textContent = `✅ ${parsed.length} Termine lokal geladen (Sync-Fehler: ${err.message}).`;
       }
     } else {
       document.getElementById("icsStatus").textContent = `✅ ${parsed.length} Mülltermine erfolgreich importiert!`;
