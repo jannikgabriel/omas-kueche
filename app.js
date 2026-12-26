@@ -210,17 +210,49 @@
     return { icon: "⛈️", text: "Gewitter" };
   }
 
+  function weatherTip(temp, rainProb, wind, code) {
+    if (code >= 51 || rainProb >= 55) return "☂️ Schirm mitnehmen";
+    if (temp <= 2) return "🧣 Sehr kalt – warm einpacken";
+    if (temp <= 11) return "🧥 Jacke anziehen";
+    if (wind >= 30) return "💨 Ziemlich windig heute";
+    if (temp >= 24) return "☀️ Luftig & viel trinken";
+    if (temp >= 17 && code <= 2) return "🌸 Schönes Spazierwetter";
+    return "👌 Angenehmes Wetter";
+  }
+
   async function loadWeather() {
     try {
-      const url = `https://api.open-meteo.com/v1/forecast?latitude=${CFG.latitude}&longitude=${CFG.longitude}&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=Europe%2FBerlin&forecast_days=3`;
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${CFG.latitude}&longitude=${CFG.longitude}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Europe%2FBerlin&forecast_days=3`;
       const res = await fetch(url);
       const data = await res.json();
 
       const currTemp = Math.round(data.current.temperature_2m);
+      const feelsLike = Math.round(data.current.apparent_temperature);
+      const wind = Math.round(data.current.wind_speed_10m);
+      const rainProb = data.daily.precipitation_probability_max ? data.daily.precipitation_probability_max[0] : 0;
       const currInfo = weatherInfoFromCode(data.current.weather_code);
+      const tip = weatherTip(currTemp, rainProb, wind, data.current.weather_code);
+
       document.getElementById("weatherIcon").textContent = currInfo.icon;
       document.getElementById("weatherTemp").textContent = `${currTemp} °C`;
       document.getElementById("weatherDesc").textContent = `${currInfo.text} · ${CFG.locationName}`;
+
+      const headerBox = document.getElementById("weatherHeaderBox");
+      let extraEl = document.getElementById("weatherExtra");
+      if (!extraEl) {
+        extraEl = document.createElement("div");
+        extraEl.id = "weatherExtra";
+        extraEl.className = "weather-extra";
+        headerBox.appendChild(extraEl);
+      }
+      extraEl.innerHTML = `
+        <div class="weather-tip">${tip}</div>
+        <div class="weather-meta">
+          <span>🌡️ Gefühlt ${feelsLike}°</span>
+          <span>💨 ${wind} km/h</span>
+          <span>💧 Regen ${rainProb}%</span>
+        </div>
+      `;
 
       const forecastEl = document.getElementById("weatherForecast");
       forecastEl.innerHTML = "";
@@ -233,10 +265,10 @@
         const div = document.createElement("div");
         div.className = "forecast-day";
         div.innerHTML = `
-          <div style="font-weight:800">${dayName}</div>
-          <div style="font-size:34px; margin:6px 0">${info.icon}</div>
-          <div style="font-weight:700">${maxT}° / ${minT}°</div>
-          <div style="font-size:16px; color:#5c635e">${info.text}</div>
+          <div style="font-weight:800; font-size:17px">${dayName}</div>
+          <div style="font-size:38px; margin:4px 0">${info.icon}</div>
+          <div style="font-weight:800; font-size:19px">${maxT}° / ${minT}°</div>
+          <div style="font-size:15px; color:#5c6660">${info.text}</div>
         `;
         forecastEl.appendChild(div);
       });

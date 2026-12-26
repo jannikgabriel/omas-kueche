@@ -244,7 +244,7 @@ html, body {
   height: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: 0.92fr 1.08fr;
+  grid-template-rows: 0.94fr 1.06fr;
   gap: 16px;
 }
 
@@ -290,49 +290,92 @@ html, body {
   margin: 0;
 }
 
-/* 1. Wetterkarte (Kombi) */
+/* 1. Wetterkarte (Kombi, voll ausgefüllt) */
 .card-weather {
-  background: linear-gradient(145deg, #eef6ff 0%, #ffffff 65%);
+  background: linear-gradient(145deg, #e8f3ff 0%, #ffffff 72%);
   justify-content: space-between;
+  gap: 12px;
+}
+
+.weather-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
 }
 
 .weather-current {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 
 .weather-icon {
-  font-size: 52px;
+  font-size: 56px;
   line-height: 1;
 }
 
 .weather-temp {
-  font-size: 38px;
+  font-size: 42px;
   font-weight: 800;
-  line-height: 1.05;
+  line-height: 1;
 }
 
 .weather-desc {
-  font-size: 18px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.weather-extra {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.weather-tip {
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  color: #1e40af;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.weather-meta {
+  display: flex;
+  gap: 10px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--muted);
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .weather-forecast {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
-  margin-top: 10px;
+  flex: 1;
+  min-height: 0;
 }
 
 .forecast-day {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.9);
   border: 1px solid #dbeafe;
   border-radius: 14px;
   padding: 8px 6px;
   text-align: center;
   font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 /* 2. Müllkarte */
@@ -865,7 +908,7 @@ html, body {
   margin-top: 8px;
 }
 
-/* Mobil-Ansicht (falls du vom iPhone aus Rezepte/Einkäufe pflegst) */
+/* Mobil-Ansicht */
 @media (max-width: 859px) {
   .app-shell {
     display: block;
@@ -904,5 +947,12 @@ html, body {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     height: auto;
+  }
+  .weather-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .weather-extra {
+    align-items: flex-start;
   }
 }
