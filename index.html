@@ -17,309 +17,318 @@
     <button id="dismissAlarmBtn" class="btn btn-alarm-stop">Klingeln ausmachen</button>
   </div>
 
-  <!-- Oberste Kopfzeile (Immer sichtbar) -->
-  <header class="topbar">
-    <div class="clock-box">
-      <div id="clockTime" class="clock-time">--:--</div>
-      <div id="clockDate" class="clock-date">Lade Datum…</div>
+  <div class="app-shell">
+
+    <!-- Feste linke Seitenleiste (Tablet) / Kopfzeile (Handy) -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="clock-box">
+          <div id="clockTime" class="clock-time">--:--</div>
+          <div id="clockDate" class="clock-date">Lade Datum…</div>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <button class="nav-btn active" data-view="home">
+          <span class="nav-icon">🏠</span>
+          <span>Übersicht</span>
+        </button>
+        <button class="nav-btn" data-view="recipes">
+          <span class="nav-icon">📖</span>
+          <span>Rezepte</span>
+        </button>
+        <button class="nav-btn" data-view="shopping">
+          <span class="nav-icon">🛒</span>
+          <span>Einkaufsliste</span>
+        </button>
+        <button class="nav-btn" data-view="helpers">
+          <span class="nav-icon">⚖️</span>
+          <span>Küchenhelfer</span>
+        </button>
+        <button class="nav-btn nav-btn-family" data-view="family">
+          <span class="nav-icon">👨‍👩‍👧‍👦</span>
+          <span>Familie</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button id="radioToggleBtn" class="btn btn-radio">
+          <span id="radioIcon">📻</span>
+          <span id="radioLabel">NDR 90,3 an</span>
+        </button>
+        <audio id="radioAudio" preload="none"></audio>
+      </div>
+    </aside>
+
+    <!-- Rechter Hauptbereich -->
+    <div class="main-area">
+
+      <!-- Leiste für laufende Timer (erscheint automatisch, sobald ein Timer läuft) -->
+      <section id="activeTimersBar" class="active-timers-bar hidden"></section>
+
+      <main class="content">
+
+        <!-- ANSICHT 1: ÜBERSICHT (Passt komplett auf 1 Bildschirm!) -->
+        <section id="view-home" class="view active">
+          <div class="grid-home">
+
+            <!-- Oben Links: Kombi-Wetterkarte -->
+            <div class="card card-weather">
+              <div class="weather-top" id="weatherHeaderBox">
+                <div class="weather-current">
+                  <span id="weatherIcon" class="weather-icon">🌤️</span>
+                  <div>
+                    <div id="weatherTemp" class="weather-temp">-- °C</div>
+                    <div id="weatherDesc" class="weather-desc">Seppensen</div>
+                  </div>
+                </div>
+              </div>
+              <div id="weatherForecast" class="weather-forecast">Lade Wetter…</div>
+            </div>
+
+            <!-- Oben Rechts: Müllabfuhr -->
+            <div class="card card-waste">
+              <div class="card-header">
+                <h2>🗑️ Müllabfuhr Seppensen</h2>
+              </div>
+              <div id="wasteDisplay" class="waste-display">
+                <p class="muted">Noch kein Kalender geladen.</p>
+              </div>
+            </div>
+
+            <!-- Unten Links: Schneller Küchenwecker -->
+            <div class="card card-timer">
+              <div class="card-header timer-header-row">
+                <h2>⏱️ Küchenwecker</h2>
+                <input id="customTimerLabel" type="text" placeholder="Wofür? (z. B. Eier)" class="input-compact" />
+              </div>
+              <div class="timer-presets">
+                <button class="btn btn-timer" data-min="3">3 Min</button>
+                <button class="btn btn-timer" data-min="5">5 Min</button>
+                <button class="btn btn-timer" data-min="8">8 Min</button>
+                <button class="btn btn-timer" data-min="10">10 Min</button>
+                <button class="btn btn-timer" data-min="15">15 Min</button>
+                <button class="btn btn-timer" data-min="20">20 Min</button>
+                <button class="btn btn-timer" data-min="30">30 Min</button>
+                <button class="btn btn-timer" data-min="45">45 Min</button>
+              </div>
+              <div class="custom-timer-row">
+                <input id="customTimerMin" type="number" min="1" max="240" placeholder="Min." class="input-compact input-short" />
+                <button id="startCustomTimerBtn" class="btn btn-primary btn-grow">Wecker starten</button>
+              </div>
+            </div>
+
+            <!-- Unten Rechts: Hinweise & Trink-Erinnerung -->
+            <div class="home-bottom-right">
+              <div class="card card-notes">
+                <div class="card-header">
+                  <h2>📌 Hinweise &amp; Besuch</h2>
+                </div>
+                <div id="homeNotesList" class="notes-list"></div>
+              </div>
+
+              <div class="card water-card">
+                <div class="water-row">
+                  <div class="water-info">
+                    <span class="water-title">💧 Heute getrunken</span>
+                    <div id="waterGlasses" class="water-glasses"></div>
+                  </div>
+                  <button id="addWaterBtn" class="btn btn-water">+ 1 Glas</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ANSICHT 2: REZEPTE -->
+        <section id="view-recipes" class="view">
+          <div id="recipesListView">
+            <div class="toolbar">
+              <div class="filter-pills" id="recipeFilters">
+                <button class="pill active" data-cat="Alle">Alle</button>
+                <button class="pill" data-cat="Herzhaft">Herzhaft</button>
+                <button class="pill" data-cat="Kuchen & Gebäck">Kuchen &amp; Gebäck</button>
+                <button class="pill" data-cat="Suppen">Suppen</button>
+              </div>
+              <button id="openAddRecipeBtn" class="btn btn-primary">+ Neues Rezept</button>
+            </div>
+            <div id="recipesGrid" class="recipes-grid"></div>
+          </div>
+
+          <div id="recipeDetailView" class="hidden">
+            <div class="detail-topbar">
+              <button id="backToRecipesBtn" class="btn btn-back">⬅ Zurück zu allen Rezepten</button>
+              <div class="tts-controls">
+                <button id="speakRecipeBtn" class="btn btn-tts">🔊 Rezept vorlesen</button>
+                <button id="stopSpeakBtn" class="btn btn-secondary hidden">⏹ Vorlesen stoppen</button>
+              </div>
+            </div>
+
+            <div class="card recipe-detail-card">
+              <div class="recipe-detail-header">
+                <div>
+                  <span id="detailCategory" class="badge">Kategorie</span>
+                  <h1 id="detailTitle">Rezepttitel</h1>
+                </div>
+                <div class="portion-box">
+                  <span>Portionen:</span>
+                  <button id="portionMinusBtn" class="btn btn-round">−</button>
+                  <strong id="portionCount">4</strong>
+                  <button id="portionPlusBtn" class="btn btn-round">+</button>
+                </div>
+              </div>
+
+              <div class="recipe-body-grid">
+                <div class="ingredients-col">
+                  <h3>Zutaten</h3>
+                  <ul id="detailIngredients" class="ingredients-list"></ul>
+                </div>
+                <div class="steps-col">
+                  <h3>Zubereitung</h3>
+                  <ol id="detailSteps" class="steps-list"></ol>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="addRecipeModal" class="card hidden">
+            <div class="detail-topbar">
+              <h2>Neues Rezept speichern</h2>
+              <button id="cancelAddRecipeBtn" class="btn btn-secondary">Abbrechen</button>
+            </div>
+            <div class="form-grid">
+              <label>Name des Gerichts
+                <input id="newRecipeTitle" type="text" class="input-large" placeholder="z. B. Omas Rotkohl" />
+              </label>
+              <label>Kategorie
+                <select id="newRecipeCategory" class="input-large">
+                  <option value="Herzhaft">Herzhaft</option>
+                  <option value="Kuchen & Gebäck">Kuchen &amp; Gebäck</option>
+                  <option value="Suppen">Suppen</option>
+                </select>
+              </label>
+              <label>Für wie viele Personen?
+                <input id="newRecipeServings" type="number" class="input-large" value="4" min="1" max="20" />
+              </label>
+              <label>Zutaten (eine pro Zeile, Zahl am Anfang für Umrechnung!)
+                <textarea id="newRecipeIngredients" rows="5" class="input-large" placeholder="500 g Kartoffeln&#10;2 EL Butter&#10;1 TL Salz"></textarea>
+              </label>
+              <label>Zubereitungsschritte (ein Schritt pro Zeile)
+                <textarea id="newRecipeSteps" rows="5" class="input-large" placeholder="Kartoffeln schälen und würfeln.&#10;In Salzwasser 20 Minuten kochen."></textarea>
+              </label>
+              <button id="saveRecipeBtn" class="btn btn-primary btn-huge">Rezept speichern</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ANSICHT 3: EINKAUFSLISTE -->
+        <section id="view-shopping" class="view">
+          <div class="card">
+            <h2>Schnell auf die Liste tippen:</h2>
+            <div id="quickStaples" class="quick-staples"></div>
+            <div class="add-shopping-row">
+              <input id="shoppingInput" type="text" class="input-large" placeholder="Etwas anderes aufschreiben…" />
+              <button id="addShoppingBtn" class="btn btn-primary">Auf die Liste</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>🛒 Aktuelle Einkaufsliste</h2>
+              <button id="clearDoneShoppingBtn" class="btn btn-secondary">Erledigte entfernen</button>
+            </div>
+            <ul id="shoppingList" class="shopping-list"></ul>
+          </div>
+        </section>
+
+        <!-- ANSICHT 4: KÜCHENHELFER -->
+        <section id="view-helpers" class="view">
+          <div class="grid-helpers">
+            <div class="card">
+              <h2>🔥 Backofen: Umluft ↔ Ober-/Unterhitze</h2>
+              <p class="muted">Tippe eine Temperatur an:</p>
+              <div class="oven-buttons" id="ovenButtons"></div>
+              <div id="ovenResult" class="oven-result"></div>
+            </div>
+
+            <div class="card">
+              <h2>🥄 Löffel &amp; Tassen in Gramm</h2>
+              <div class="converter-controls">
+                <input id="convAmount" type="number" class="input-large input-short" value="1" min="0.5" step="0.5" />
+                <select id="convUnit" class="input-large">
+                  <option value="el">Esslöffel (EL)</option>
+                  <option value="tl">Teelöffel (TL)</option>
+                  <option value="tasse">Tasse (150 ml)</option>
+                </select>
+                <select id="convIngredient" class="input-large">
+                  <option value="mehl">Weizenmehl</option>
+                  <option value="zucker">Zucker</option>
+                  <option value="butter">Butter (weich)</option>
+                  <option value="hafer">Haferflocken</option>
+                  <option value="kakao">Backkakao</option>
+                  <option value="milch">Milch / Wasser</option>
+                </select>
+              </div>
+              <div id="convResult" class="conv-result">1 EL Weizenmehl ≈ 10 g</div>
+            </div>
+
+            <div class="card card-wide">
+              <h2>🥕 Was hat gerade Saison?</h2>
+              <div id="seasonDisplay" class="season-display"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ANSICHT 5: FAMILIE & VERWALTUNG -->
+        <section id="view-family" class="view">
+          <div class="grid-helpers">
+            <div class="card">
+              <h2>📌 Neuen Hinweis / Besuch eintragen</h2>
+              <div class="form-grid">
+                <input id="noteTextInput" type="text" class="input-large" placeholder="z. B. Sonntag 15 Uhr: Kaffee mit Lisa" />
+                <select id="noteTypeInput" class="input-large">
+                  <option value="besuch">👋 Besuch / Termin</option>
+                  <option value="erinnerung">💊 Erinnerung</option>
+                  <option value="info">💛 Lieber Gruß</option>
+                </select>
+                <button id="addNoteBtn" class="btn btn-primary">Hinweis speichern</button>
+              </div>
+              <div id="familyNotesManage" class="notes-manage-list"></div>
+            </div>
+
+            <div class="card">
+              <h2>🗑️ Müllkalender Landkreis Harburg (.ics)</h2>
+              <p class="muted">
+                Auf <strong>abfallwirtschaft.landkreis-harburg.de</strong> für Buchholz/Seppensen die iCal-Datei (`.ics`) herunterladen und hier auswählen:
+              </p>
+              <input id="icsFileInput" type="file" accept=".ics,text/calendar" class="file-input" />
+              <div id="icsStatus" class="status-box"></div>
+              <hr class="divider" />
+              <h3>Oder einzelnen Termin eintragen:</h3>
+              <div class="form-inline">
+                <input id="manualWasteDate" type="date" class="input-large" />
+                <select id="manualWasteType" class="input-large">
+                  <option value="Restmüll (Schwarze Tonne)">Restmüll (Schwarze Tonne)</option>
+                  <option value="Biotonne">Biotonne</option>
+                  <option value="Altpapier (Blaue Tonne)">Altpapier (Blaue Tonne)</option>
+                  <option value="Gelbe Tonne / Sack">Gelbe Tonne / Sack</option>
+                  <option value="Grünabfall">Grünabfall</option>
+                </select>
+                <button id="addManualWasteBtn" class="btn btn-primary">Hinzufügen</button>
+              </div>
+            </div>
+
+            <div class="card card-wide">
+              <h2>☁️ Familien-Synchronisation (Supabase)</h2>
+              <div id="syncStatusText" class="sync-status">Prüfe Verbindung…</div>
+            </div>
+          </div>
+        </section>
+
+      </main>
     </div>
-
-    <div class="weather-box" id="weatherHeaderBox">
-      <div class="weather-main">
-        <span id="weatherIcon" class="weather-icon">🌤️</span>
-        <div>
-          <div id="weatherTemp" class="weather-temp">-- °C</div>
-          <div id="weatherDesc" class="weather-desc">Seppensen</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="radio-box">
-      <button id="radioToggleBtn" class="btn btn-radio">
-        <span id="radioIcon">📻</span>
-        <span id="radioLabel">NDR 90,3 an</span>
-      </button>
-      <audio id="radioAudio" preload="none"></audio>
-    </div>
-  </header>
-
-  <!-- Leiste für laufende Timer (erscheint automatisch, sobald ein Timer läuft) -->
-  <section id="activeTimersBar" class="active-timers-bar hidden"></section>
-
-  <!-- Hauptnavigation (Große Kacheln) -->
-  <nav class="main-nav">
-    <button class="nav-btn active" data-view="home">🏠 Übersicht</button>
-    <button class="nav-btn" data-view="recipes">📖 Rezepte</button>
-    <button class="nav-btn" data-view="shopping">🛒 Einkaufsliste</button>
-    <button class="nav-btn" data-view="helpers">⚖️ Küchenhelfer</button>
-    <button class="nav-btn nav-btn-small" data-view="family">👨‍👩‍👧‍👦 Familie</button>
-  </nav>
-
-  <!-- Hauptbereich -->
-  <main class="content">
-
-    <!-- ANSICHT 1: ÜBERSICHT -->
-    <section id="view-home" class="view active">
-      <div class="grid-home">
-
-        <!-- Linke Spalte -->
-        <div class="col">
-          <!-- Müll-Erinnerung -->
-          <div class="card">
-            <div class="card-header">
-              <h2>🗑️ Müllabfuhr in Seppensen</h2>
-            </div>
-            <div id="wasteDisplay" class="waste-display">
-              <p class="muted">Noch kein Kalender geladen.</p>
-            </div>
-          </div>
-
-          <!-- Schnell-Timer -->
-          <div class="card">
-            <div class="card-header">
-              <h2>⏱️ Küchenwecker stellen</h2>
-            </div>
-            <div class="timer-label-row">
-              <input id="customTimerLabel" type="text" placeholder="Wofür? (z. B. Eier, Kuchen)" class="input-large" />
-            </div>
-            <div class="timer-presets">
-              <button class="btn btn-timer" data-min="3">3 Min</button>
-              <button class="btn btn-timer" data-min="5">5 Min</button>
-              <button class="btn btn-timer" data-min="8">8 Min</button>
-              <button class="btn btn-timer" data-min="10">10 Min</button>
-              <button class="btn btn-timer" data-min="15">15 Min</button>
-              <button class="btn btn-timer" data-min="20">20 Min</button>
-              <button class="btn btn-timer" data-min="30">30 Min</button>
-              <button class="btn btn-timer" data-min="45">45 Min</button>
-            </div>
-            <div class="custom-timer-row">
-              <input id="customTimerMin" type="number" min="1" max="240" placeholder="Minuten" class="input-large input-short" />
-              <button id="startCustomTimerBtn" class="btn btn-primary">Wecker starten</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Rechte Spalte -->
-        <div class="col">
-          <!-- Familien-Pinnwand -->
-          <div class="card">
-            <div class="card-header">
-              <h2>📌 Hinweise &amp; Besuch</h2>
-            </div>
-            <div id="homeNotesList" class="notes-list"></div>
-          </div>
-
-          <!-- Trink-Erinnerung -->
-          <div class="card water-card">
-            <div class="card-header">
-              <h2>💧 Genug getrunken heute?</h2>
-            </div>
-            <div class="water-row">
-              <div id="waterGlasses" class="water-glasses"></div>
-              <button id="addWaterBtn" class="btn btn-water">+ 1 Glas Wasser</button>
-            </div>
-          </div>
-
-          <!-- Wetter Vorschau -->
-          <div class="card">
-            <div class="card-header">
-              <h2>🌦️ Wetter-Ausblick Seppensen</h2>
-            </div>
-            <div id="weatherForecast" class="weather-forecast">Lade Wetter…</div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ANSICHT 2: REZEPTE -->
-    <section id="view-recipes" class="view">
-      <div id="recipesListView">
-        <div class="toolbar">
-          <div class="filter-pills" id="recipeFilters">
-            <button class="pill active" data-cat="Alle">Alle</button>
-            <button class="pill" data-cat="Herzhaft">Herzhaft</button>
-            <button class="pill" data-cat="Kuchen & Gebäck">Kuchen &amp; Gebäck</button>
-            <button class="pill" data-cat="Suppen">Suppen</button>
-          </div>
-          <button id="openAddRecipeBtn" class="btn btn-primary">+ Neues Rezept</button>
-        </div>
-        <div id="recipesGrid" class="recipes-grid"></div>
-      </div>
-
-      <!-- Rezept-Detailansicht -->
-      <div id="recipeDetailView" class="hidden">
-        <div class="detail-topbar">
-          <button id="backToRecipesBtn" class="btn btn-back">⬅ Zurück zu allen Rezepten</button>
-          <div class="tts-controls">
-            <button id="speakRecipeBtn" class="btn btn-tts">🔊 Rezept vorlesen</button>
-            <button id="stopSpeakBtn" class="btn btn-secondary hidden">⏹ Vorlesen stoppen</button>
-          </div>
-        </div>
-
-        <div class="card recipe-detail-card">
-          <div class="recipe-detail-header">
-            <div>
-              <span id="detailCategory" class="badge">Kategorie</span>
-              <h1 id="detailTitle">Rezepttitel</h1>
-            </div>
-            <div class="portion-box">
-              <span>Portionen:</span>
-              <button id="portionMinusBtn" class="btn btn-round">−</button>
-              <strong id="portionCount">4</strong>
-              <button id="portionPlusBtn" class="btn btn-round">+</button>
-            </div>
-          </div>
-
-          <div class="recipe-body-grid">
-            <div class="ingredients-col">
-              <h3>Zutaten</h3>
-              <ul id="detailIngredients" class="ingredients-list"></ul>
-            </div>
-            <div class="steps-col">
-              <h3>Zubereitung</h3>
-              <ol id="detailSteps" class="steps-list"></ol>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Neues Rezept Formular -->
-      <div id="addRecipeModal" class="card hidden">
-        <div class="detail-topbar">
-          <h2>Neues Rezept speichern</h2>
-          <button id="cancelAddRecipeBtn" class="btn btn-secondary">Abbrechen</button>
-        </div>
-        <div class="form-grid">
-          <label>Name des Gerichts
-            <input id="newRecipeTitle" type="text" class="input-large" placeholder="z. B. Omas Rotkohl" />
-          </label>
-          <label>Kategorie
-            <select id="newRecipeCategory" class="input-large">
-              <option value="Herzhaft">Herzhaft</option>
-              <option value="Kuchen & Gebäck">Kuchen &amp; Gebäck</option>
-              <option value="Suppen">Suppen</option>
-            </select>
-          </label>
-          <label>Für wie viele Personen?
-            <input id="newRecipeServings" type="number" class="input-large" value="4" min="1" max="20" />
-          </label>
-          <label>Zutaten (eine pro Zeile, Zahl am Anfang für Umrechnung!)
-            <textarea id="newRecipeIngredients" rows="6" class="input-large" placeholder="500 g Kartoffeln&#10;2 EL Butter&#10;1 TL Salz"></textarea>
-          </label>
-          <label>Zubereitungsschritte (ein Schritt pro Zeile)
-            <textarea id="newRecipeSteps" rows="6" class="input-large" placeholder="Kartoffeln schälen und würfeln.&#10;In Salzwasser 20 Minuten kochen."></textarea>
-          </label>
-          <button id="saveRecipeBtn" class="btn btn-primary btn-huge">Rezept speichern</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ANSICHT 3: EINKAUFSLISTE -->
-    <section id="view-shopping" class="view">
-      <div class="card">
-        <h2>Schnell auf die Liste tippen:</h2>
-        <div id="quickStaples" class="quick-staples"></div>
-        <div class="add-shopping-row">
-          <input id="shoppingInput" type="text" class="input-large" placeholder="Etwas anderes aufschreiben…" />
-          <button id="addShoppingBtn" class="btn btn-primary">Auf die Liste</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h2>🛒 Aktuelle Einkaufsliste</h2>
-          <button id="clearDoneShoppingBtn" class="btn btn-secondary">Erledigte entfernen</button>
-        </div>
-        <ul id="shoppingList" class="shopping-list"></ul>
-      </div>
-    </section>
-
-    <!-- ANSICHT 4: KÜCHENHELFER (UMRECHNER & SAISON) -->
-    <section id="view-helpers" class="view">
-      <div class="grid-helpers">
-        <div class="card">
-          <h2>🔥 Backofen: Umluft ↔ Ober-/Unterhitze</h2>
-          <p class="muted">Tippe eine Temperatur an:</p>
-          <div class="oven-buttons" id="ovenButtons"></div>
-          <div id="ovenResult" class="oven-result"></div>
-        </div>
-
-        <div class="card">
-          <h2>🥄 Löffel &amp; Tassen in Gramm</h2>
-          <div class="converter-controls">
-            <input id="convAmount" type="number" class="input-large input-short" value="1" min="0.5" step="0.5" />
-            <select id="convUnit" class="input-large">
-              <option value="el">Esslöffel (EL)</option>
-              <option value="tl">Teelöffel (TL)</option>
-              <option value="tasse">Tasse (150 ml)</option>
-            </select>
-            <select id="convIngredient" class="input-large">
-              <option value="mehl">Weizenmehl</option>
-              <option value="zucker">Zucker</option>
-              <option value="butter">Butter (weich)</option>
-              <option value="hafer">Haferflocken</option>
-              <option value="kakao">Backkakao</option>
-              <option value="milch">Milch / Wasser</option>
-            </select>
-          </div>
-          <div id="convResult" class="conv-result">1 EL Weizenmehl ≈ 10 g</div>
-        </div>
-
-        <div class="card card-wide">
-          <h2>🥕 Was hat gerade Saison?</h2>
-          <div id="seasonDisplay" class="season-display"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ANSICHT 5: FAMILIE & VERWALTUNG -->
-    <section id="view-family" class="view">
-      <div class="grid-helpers">
-        <div class="card">
-          <h2>📌 Neuen Hinweis / Besuch eintragen</h2>
-          <div class="form-grid">
-            <input id="noteTextInput" type="text" class="input-large" placeholder="z. B. Sonntag 15 Uhr: Kaffee mit Lisa" />
-            <select id="noteTypeInput" class="input-large">
-              <option value="besuch">👋 Besuch / Termin</option>
-              <option value="erinnerung">💊 Erinnerung</option>
-              <option value="info">💛 Lieber Gruß</option>
-            </select>
-            <button id="addNoteBtn" class="btn btn-primary">Hinweis speichern</button>
-          </div>
-          <div id="familyNotesManage" class="notes-manage-list"></div>
-        </div>
-
-        <div class="card">
-          <h2>🗑️ Müllkalender Landkreis Harburg (.ics)</h2>
-          <p class="muted">
-            Auf <strong>abfallwirtschaft.landkreis-harburg.de</strong> für Buchholz/Seppensen die iCal-Datei (`.ics`) herunterladen und hier auswählen:
-          </p>
-          <input id="icsFileInput" type="file" accept=".ics,text/calendar" class="file-input" />
-          <div id="icsStatus" class="status-box"></div>
-          <hr class="divider" />
-          <h3>Oder einzelnen Termin eintragen:</h3>
-          <div class="form-inline">
-            <input id="manualWasteDate" type="date" class="input-large" />
-            <select id="manualWasteType" class="input-large">
-              <option value="Restmüll (Schwarze Tonne)">Restmüll (Schwarze Tonne)</option>
-              <option value="Biotonne">Biotonne</option>
-              <option value="Altpapier (Blaue Tonne)">Altpapier (Blaue Tonne)</option>
-              <option value="Gelbe Tonne / Sack">Gelbe Tonne / Sack</option>
-              <option value="Grünabfall">Grünabfall</option>
-            </select>
-            <button id="addManualWasteBtn" class="btn btn-primary">Hinzufügen</button>
-          </div>
-        </div>
-
-        <div class="card card-wide">
-          <h2>☁️ Familien-Synchronisation (Supabase)</h2>
-          <div id="syncStatusText" class="sync-status">Prüfe Verbindung…</div>
-        </div>
-      </div>
-    </section>
-
-  </main>
+  </div>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
