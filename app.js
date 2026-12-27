@@ -81,7 +81,7 @@
   ];
 
   const DEFAULT_NOTES = [
-    { id: "note-1", text: "👋 Tipp: Im Reiter 'Familie' können Termine und der Müllkalender eingetragen werden.", type: "info" }
+    { id: "note-1", text: "👋 Tipp: Im Reiter 'Familie' können Termine und Medikamente eingetragen werden.", type: "info" }
   ];
 
   const QUICK_STAPLES = [
@@ -95,6 +95,9 @@
     recipes: [],
     shopping: [],
     notes: [],
+    meds: [],
+    medSnooze: {},
+    activeMedPopupId: null,
     wasteEvents: [],
     tvData: null,
     tvMode: "now",
@@ -176,6 +179,15 @@
         state.wasteEvents = waste;
         saveLocal("waste", waste);
       }
+
+      // Medikamente separat laden, damit die App auch läuft falls SQL noch aussteht
+      try {
+        const meds = await sbFetch("med_reminders?select=*&order=remind_time.asc");
+        if (meds) {
+          state.meds = meds;
+          saveLocal("meds", meds);
+        }
+      } catch {}
 
       document.getElementById("syncStatusText").textContent =
         "✅ Verbunden mit Supabase – Änderungen synchronisieren sich automatisch in der Familie.";
@@ -308,7 +320,7 @@
     }
   });
 
-  // ---------------- MULTI-TIMER & ALARM-TON ----------------
+  // ---------------- AUDIO & MULTI-TIMER ----------------
   let audioCtx = null;
   let alarmInterval = null;
 
@@ -335,6 +347,26 @@
         gain.connect(audioCtx.destination);
         osc.start(now + i * 0.22);
         osc.stop(now + i * 0.22 + 0.21);
+      });
+    } catch {}
+  }
+
+  function playMedChime() {
+    try {
+      unlockAudio();
+      if (!audioCtx) return;
+      const now = audioCtx.currentTime;
+      [523.25, 659.25, 783.99].forEach((freq, i) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = "triangle";
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.28, now + i * 0.18);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.18 + 0.35);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now + i * 0.18);
+        osc.stop(now + i * 0.18 + 0.36);
       });
     } catch {}
   }
@@ -432,13 +464,176 @@
     }
   });
 
+  // ---------------- MEDIKAMENTEN-ERINNERUNG & POP-UP ----------------
+  function localYmd(d) {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+
+  function getTodayKey() {
+    return localYmd(new Date());
+  }
+
+  async function markMedTaken(medId) {
+    const today = getTodayKey();
+    const med = state.meds.find((m) => m.id === medId);
+    if (!med) return;
+    med.last_taken_date = today;
+    saveLocal("meds", state.meds);
+    renderMeds();
+    if (hasSupabase && !String(med.id).startsWith("med-")) {
+      await sbFetch(`med_reminders?id=eq.${med.id}`, {
+        method: "PATCH",
+        body: JSON.stringify({ last_taken_date: today })
+      }).catch(() => {});
+    }
+  }
+
+  function renderMeds() {
+    const homeBox = document.getElementById("homeMedsList");
+    const manageBox = document.getElementById("familyMedsManage");
+    const today = getTodayKey();
+    homeBox.innerHTML = "";
+    manageBox.innerHTML = "";
+
+    const sorted = [...state.meds].sort((a, b) => (a.remind_time || "").localeCompare(b.remind_time || ""));
+
+    sorted.forEach((med) => {
+      const isTaken = med.last_taken_date === today;
+
+      const pill = document.createElement("div");
+      pill.className = "med-pill" + (isTaken ? " taken" : "");
+      pill.innerHTML = `
+        <span>${isTaken ? "✅" : "💊"} ${escapeHtml(med.title)}</span>
+        <span class="med-time-tag">${escapeHtml(med.remind_time)} Uhr</span>
+      `;
+      pill.addEventListener("click", async () => {
+        if (!isTaken) {
+          await markMedTaken(med.id);
+        } else {
+          med.last_taken_date = null;
+          saveLocal("meds", state.meds);
+          renderMeds();
+          if (hasSupabase && !String(med.id).startsWith("med-")) {
+            await sbFetch(`med_reminders?id=eq.${med.id}`, {
+              method: "PATCH",
+              body: JSON.stringify({ last_taken_date: null })
+            }).catch(() => {});
+          }
+        }
+      });
+      homeBox.appendChild(pill);
+
+      const row = document.createElement("div");
+      row.className = "manage-row";
+      row.innerHTML = `
+        <span><strong>${escapeHtml(med.remind_time)} Uhr</strong> · ${escapeHtml(med.title)} ${isTaken ? "✅ (heute genommen)" : ""}</span>
+        <button class="btn btn-danger">Löschen</button>
+      `;
+      row.querySelector("button").addEventListener("click", async () => {
+        state.meds = state.meds.filter((x) => x.id !== med.id);
+        saveLocal("meds", state.meds);
+        renderMeds();
+        if (hasSupabase && !String(med.id).startsWith("med-")) {
+          await sbFetch(`med_reminders?id=eq.${med.id}`, { method: "DELETE" }).catch(() => {});
+        }
+      });
+      manageBox.appendChild(row);
+    });
+  }
+
+  function showMedPopup(med) {
+    state.activeMedPopupId = med.id;
+    document.getElementById("medModalTitle").textContent = med.title;
+    document.getElementById("medModalTime").textContent = `${med.remind_time} Uhr`;
+    document.getElementById("medModal").classList.remove("hidden");
+    playMedChime();
+  }
+
+  function hideMedPopup() {
+    state.activeMedPopupId = null;
+    document.getElementById("medModal").classList.add("hidden");
+  }
+
+  function checkMedicationReminders() {
+    if (state.activeMedPopupId) return;
+    const now = new Date();
+    const today = localYmd(now);
+    const nowMins = now.getHours() * 60 + now.getMinutes();
+    const nowMs = Date.now();
+
+    const sorted = [...state.meds].sort((a, b) => (a.remind_time || "").localeCompare(b.remind_time || ""));
+    for (const med of sorted) {
+      if (med.last_taken_date === today) continue;
+      const snoozeUntil = state.medSnooze[med.id] || 0;
+      if (nowMs < snoozeUntil) continue;
+
+      const parts = (med.remind_time || "").split(":");
+      if (parts.length !== 2) continue;
+      const targetMins = Number(parts[0]) * 60 + Number(parts[1]);
+
+      // Erinnert ab der eingestellten Minute bis max. 3 Stunden danach
+      if (nowMins >= targetMins && nowMins <= targetMins + 180) {
+        showMedPopup(med);
+        break;
+      }
+    }
+  }
+
+  document.getElementById("medTakenBtn").addEventListener("click", async () => {
+    const id = state.activeMedPopupId;
+    hideMedPopup();
+    if (id && id !== "test-preview") {
+      await markMedTaken(id);
+    }
+    setTimeout(checkMedicationReminders, 800);
+  });
+
+  document.getElementById("medSnoozeBtn").addEventListener("click", () => {
+    const id = state.activeMedPopupId;
+    hideMedPopup();
+    if (id && id !== "test-preview") {
+      state.medSnooze[id] = Date.now() + 10 * 60 * 1000;
+    }
+  });
+
+  document.getElementById("addMedBtn").addEventListener("click", async () => {
+    const title = document.getElementById("medTitleInput").value.trim();
+    const remind_time = document.getElementById("medTimeInput").value;
+    if (!title || !remind_time) {
+      alert("Bitte Medikament und Uhrzeit angeben.");
+      return;
+    }
+    const newMed = {
+      id: "med-" + Date.now(),
+      title,
+      remind_time,
+      last_taken_date: null
+    };
+    state.meds.push(newMed);
+    saveLocal("meds", state.meds);
+    document.getElementById("medTitleInput").value = "";
+    renderMeds();
+    if (hasSupabase) {
+      await sbFetch("med_reminders", {
+        method: "POST",
+        body: JSON.stringify({ title, remind_time })
+      }).catch(() => {});
+      syncFromCloud();
+    }
+  });
+
+  document.getElementById("testMedPopupBtn").addEventListener("click", () => {
+    const first = state.meds[0] || {
+      id: "test-preview",
+      title: "Blutdrucktablette (Beispiel)",
+      remind_time: new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })
+    };
+    showMedPopup({ ...first, id: "test-preview" });
+  });
+
   // ---------------- TV-PROGRAMM ----------------
   function formatHm(isoStr) {
     return new Date(isoStr).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
-  }
-
-  function localYmd(d) {
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   }
 
   async function loadTvProgram() {
@@ -517,19 +712,18 @@
           ` : ""}
         `;
       } else {
-        // Heute Abend (20:15 Uhr Hauptprogramm)
         const todayProgs = progs.filter((p) => localYmd(new Date(p.start)) === todayYmd);
         const prime =
           todayProgs.find((p) => {
             const d = new Date(p.start);
             const mins = d.getHours() * 60 + d.getMinutes();
             const dur = (new Date(p.stop) - d) / 60000;
-            return mins >= 1210 && mins <= 1235 && dur >= 20; // 20:10 - 20:35
+            return mins >= 1210 && mins <= 1235 && dur >= 20;
           }) ||
           todayProgs.find((p) => {
             const d = new Date(p.start);
             const mins = d.getHours() * 60 + d.getMinutes();
-            return mins >= 1190 && mins <= 1290; // 19:50 - 21:30
+            return mins >= 1190 && mins <= 1290;
           });
 
         if (!prime) {
@@ -581,10 +775,6 @@
   });
 
   // ---------------- TRINK-ERINNERUNG ----------------
-  function getTodayKey() {
-    return new Date().toISOString().slice(0, 10);
-  }
-
   function renderWater() {
     const data = loadLocal("water", { date: getTodayKey(), count: 0 });
     const count = data.date === getTodayKey() ? data.count : 0;
@@ -724,7 +914,7 @@
     homeList.innerHTML = "";
     manageList.innerHTML = "";
 
-    if (state.notes.length === 0) {
+    if (state.notes.length === 0 && state.meds.length === 0) {
       homeList.innerHTML = `<p class="muted">Keine aktuellen Hinweise.</p>`;
     }
 
@@ -1098,6 +1288,7 @@
 
   function renderAll() {
     renderWaste();
+    renderMeds();
     renderNotes();
     renderWater();
     renderRecipes();
@@ -1108,6 +1299,7 @@
   state.recipes = loadLocal("recipes", DEFAULT_RECIPES);
   state.shopping = loadLocal("shopping", DEFAULT_SHOPPING);
   state.notes = loadLocal("notes", DEFAULT_NOTES);
+  state.meds = loadLocal("meds", []);
   state.wasteEvents = loadLocal("waste", []);
 
   renderQuickStaples();
@@ -1117,9 +1309,11 @@
   loadWeather();
   syncFromCloud();
   loadTvProgram();
+  checkMedicationReminders();
 
   setInterval(updateClock, 10000);
   setInterval(renderTimers, 1000);
+  setInterval(checkMedicationReminders, 5000);
   setInterval(loadWeather, 30 * 60 * 1000);
   setInterval(syncFromCloud, 30 * 1000);
   setInterval(loadTvProgram, 15 * 60 * 1000);

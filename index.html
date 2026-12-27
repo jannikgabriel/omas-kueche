@@ -8,13 +8,27 @@
 </head>
 <body>
 
-  <!-- Alarm-Banner bei abgelaufenem Timer -->
+  <!-- Alarm-Banner bei abgelaufenem Küchen-Timer -->
   <div id="alarmBanner" class="alarm-banner hidden">
     <div class="alarm-text">
       <span class="alarm-icon">⏰</span>
       <span id="alarmTitle">Timer abgelaufen!</span>
     </div>
     <button id="dismissAlarmBtn" class="btn btn-alarm-stop">Klingeln ausmachen</button>
+  </div>
+
+  <!-- Medikamenten-Pop-up -->
+  <div id="medModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-icon">💊</div>
+      <div class="modal-kicker">Erinnerung</div>
+      <h2 id="medModalTitle" class="modal-title">Medikament</h2>
+      <div id="medModalTime" class="modal-time">08:00 Uhr</div>
+      <div class="modal-actions">
+        <button id="medTakenBtn" class="btn btn-med-taken">✅ Habe ich genommen</button>
+        <button id="medSnoozeBtn" class="btn btn-med-snooze">⏰ In 10 Minuten nochmal</button>
+      </div>
+    </div>
   </div>
 
   <div class="app-shell">
@@ -122,9 +136,12 @@
             <div class="home-bottom-right">
               <div class="card card-notes">
                 <div class="card-header">
-                  <h2>📌 Hinweise &amp; Besuch</h2>
+                  <h2>📌 Hinweise &amp; Medikamente</h2>
                 </div>
-                <div id="homeNotesList" class="notes-list"></div>
+                <div class="notes-scroll-area">
+                  <div id="homeMedsList" class="meds-list"></div>
+                  <div id="homeNotesList" class="notes-list"></div>
+                </div>
               </div>
 
               <div class="card water-card">
@@ -295,6 +312,22 @@
         <!-- ANSICHT 6: FAMILIE & VERWALTUNG -->
         <section id="view-family" class="view">
           <div class="grid-helpers">
+
+            <div class="card">
+              <div class="card-header">
+                <h2>💊 Tägliche Medikamente (Pop-up)</h2>
+                <button id="testMedPopupBtn" class="btn btn-secondary" style="min-height:42px; padding:8px 14px; font-size:16px">🔔 Pop-up testen</button>
+              </div>
+              <div class="form-grid">
+                <input id="medTitleInput" type="text" class="input-large" placeholder="z. B. Blutdrucktablette (morgens)" />
+                <div class="form-inline" style="margin-top:0">
+                  <input id="medTimeInput" type="time" class="input-large" value="08:00" />
+                  <button id="addMedBtn" class="btn btn-primary" style="white-space:nowrap">Speichern</button>
+                </div>
+              </div>
+              <div id="familyMedsManage" class="notes-manage-list"></div>
+            </div>
+
             <div class="card">
               <h2>📌 Neuen Hinweis / Besuch eintragen</h2>
               <div class="form-grid">
@@ -331,7 +364,7 @@
               </div>
             </div>
 
-            <div class="card card-wide">
+            <div class="card">
               <h2>☁️ Familien-Synchronisation (Supabase)</h2>
               <div id="syncStatusText" class="sync-status">Prüfe Verbindung…</div>
             </div>
