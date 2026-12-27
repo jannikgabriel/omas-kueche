@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:09:35.527908+01:00",
+  "updatedAt": "2026-12-27T01:17:17.674829+01:00",
   "channels": [
     {
       "name": "Das Erste",
@@ -979,6 +979,13 @@
           "stop": "2026-12-28T13:10:00+01:00",
           "category": "Krankenhausserie",
           "desc": ""
+        },
+        {
+          "title": "In aller Freundschaft – Die jungen Ärzte",
+          "start": "2026-12-28T13:10:00+01:00",
+          "stop": "2026-12-28T14:00:00+01:00",
+          "category": "Krankenhausserie",
+          "desc": ""
         }
       ]
     },
@@ -1465,6 +1472,13 @@
           "stop": "2026-12-28T13:13:00+01:00",
           "category": "Dokumentation",
           "desc": "Unter anderem werden folgende Themen beleuchtet: \"Frankreich: Albert Dubout, der Karikaturist der kleinen Leute."
+        },
+        {
+          "title": "Stadt Land Kunst",
+          "start": "2026-12-28T13:13:00+01:00",
+          "stop": "2026-12-28T14:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Themen lauten: \"Shakespeares grausamer schottischer König."
         }
       ]
     },
@@ -1824,13 +1838,6 @@
     {
       "name": "VOX",
       "programs": [
-        {
-          "title": "Der Teufel trägt Prada",
-          "start": "2026-12-26T20:15:00+01:00",
-          "stop": "2026-12-26T22:15:00+01:00",
-          "category": "Komödie",
-          "desc": "Die graue Maus Andy Sachs nimmt nach der Uni einen Job als Assistentin bei einem Fashion-Magazin an - auch wenn Mode nicht gerade ihr Met…"
-        },
         {
           "title": "Ein Chef zum Verlieben",
           "start": "2026-12-26T22:15:00+01:00",
