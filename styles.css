@@ -32,7 +32,6 @@ html, body {
   display: none !important;
 }
 
-/* Alarm-Banner */
 .alarm-banner {
   position: fixed;
   top: 0;
@@ -69,7 +68,6 @@ html, body {
   padding: 14px 28px;
 }
 
-/* Tablet-Layout: Linke Seitenleiste + Volle Höhe rechts */
 .app-shell {
   display: grid;
   grid-template-columns: 225px 1fr;
@@ -78,15 +76,14 @@ html, body {
   overflow: hidden;
 }
 
-/* Seitenleiste */
 .sidebar {
   background: var(--sidebar-bg);
   border-right: 1px solid var(--border);
-  padding: 18px 14px;
+  padding: 14px 12px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   box-shadow: 4px 0 18px rgba(0, 0, 0, 0.03);
   z-index: 10;
 }
@@ -95,12 +92,12 @@ html, body {
   background: #f7f4ee;
   border: 1px solid var(--border);
   border-radius: 16px;
-  padding: 12px 14px;
+  padding: 10px 12px;
   text-align: center;
 }
 
 .clock-time {
-  font-size: 42px;
+  font-size: 40px;
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.5px;
@@ -111,13 +108,13 @@ html, body {
   font-size: 15px;
   font-weight: 600;
   color: var(--muted);
-  margin-top: 4px;
+  margin-top: 3px;
 }
 
 .main-nav {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 7px;
   flex: 1;
   justify-content: center;
 }
@@ -125,17 +122,17 @@ html, body {
 .nav-btn {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 11px;
   width: 100%;
   border: 2px solid transparent;
   background: #f7f4ee;
   color: var(--text);
-  border-radius: 15px;
-  padding: 13px 14px;
-  font-size: 19px;
+  border-radius: 14px;
+  padding: 10px 12px;
+  font-size: 18px;
   font-weight: 800;
   cursor: pointer;
-  min-height: 54px;
+  min-height: 48px;
   text-align: left;
   transition: transform 0.1s ease, background 0.15s ease;
 }
@@ -145,8 +142,8 @@ html, body {
 }
 
 .nav-btn .nav-icon {
-  font-size: 23px;
-  width: 28px;
+  font-size: 21px;
+  width: 26px;
   text-align: center;
 }
 
@@ -157,22 +154,21 @@ html, body {
 }
 
 .nav-btn-family {
-  margin-top: 6px;
+  margin-top: 4px;
   background: #f1eee8;
-  font-size: 17px;
-  min-height: 48px;
+  font-size: 16px;
+  min-height: 44px;
 }
 
-/* Radio-Button unten in Seitenleiste */
 .btn-radio {
   width: 100%;
   background: var(--primary-soft);
   color: var(--primary-dark);
   border: 2px solid #b6dacb;
-  font-size: 18px;
-  padding: 12px 10px;
-  min-height: 56px;
-  border-radius: 15px;
+  font-size: 17px;
+  padding: 10px;
+  min-height: 52px;
+  border-radius: 14px;
 }
 
 .btn-radio.playing {
@@ -182,7 +178,6 @@ html, body {
   box-shadow: 0 6px 14px rgba(27, 107, 77, 0.25);
 }
 
-/* Rechter Hauptbereich */
 .main-area {
   display: flex;
   flex-direction: column;
@@ -235,7 +230,6 @@ html, body {
   display: block;
 }
 
-/* Übersicht: Exakt 100% Höhe ohne Scrollen! */
 #view-home.active {
   height: 100%;
 }
@@ -248,7 +242,6 @@ html, body {
   gap: 16px;
 }
 
-/* Allgemeine Karten */
 .card {
   background: var(--card);
   border-radius: var(--radius);
@@ -290,7 +283,7 @@ html, body {
   margin: 0;
 }
 
-/* 1. Wetterkarte (Kombi, voll ausgefüllt) */
+/* Wetter */
 .card-weather {
   background: linear-gradient(145deg, #e8f3ff 0%, #ffffff 72%);
   justify-content: space-between;
@@ -378,7 +371,7 @@ html, body {
   align-items: center;
 }
 
-/* 2. Müllkarte */
+/* Müll */
 .card-waste {
   overflow: hidden;
 }
@@ -416,7 +409,7 @@ html, body {
   white-space: nowrap;
 }
 
-/* 3. Timerkarte */
+/* Timer */
 .card-timer {
   justify-content: space-between;
 }
@@ -477,7 +470,6 @@ html, body {
   font-size: 18px;
 }
 
-/* 4. Unten Rechts: Hinweise + Wasser */
 .home-bottom-right {
   display: flex;
   flex-direction: column;
@@ -543,7 +535,90 @@ html, body {
   white-space: nowrap;
 }
 
-/* Allgemeine Buttons & Inputs (für Rezepte, Einkaufen, Familie) */
+/* TV-Programm */
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 16px;
+}
+
+.tv-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tv-channel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f1ece3;
+  padding-bottom: 8px;
+}
+
+.tv-channel-name {
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.tv-time-badge {
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.tv-now-title {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.tv-desc {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.tv-progress-track {
+  width: 100%;
+  height: 8px;
+  background: #ece6dc;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.tv-progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 999px;
+}
+
+.tv-next-box {
+  background: #f8f5ef;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 17px;
+}
+
+.btn-tv-remind {
+  background: #fef3c7;
+  color: #92400e;
+  border: 2px solid #fcd34d;
+  font-size: 17px;
+  min-height: 44px;
+  padding: 8px 14px;
+  width: 100%;
+}
+
+/* Allgemeine Buttons & Inputs */
 .btn {
   border: none;
   border-radius: 14px;
@@ -908,7 +983,6 @@ html, body {
   margin-top: 8px;
 }
 
-/* Mobil-Ansicht */
 @media (max-width: 859px) {
   .app-shell {
     display: block;
@@ -943,7 +1017,8 @@ html, body {
   }
   .grid-home,
   .recipe-body-grid,
-  .grid-helpers {
+  .grid-helpers,
+  .tv-grid {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     height: auto;

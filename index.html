@@ -19,7 +19,7 @@
 
   <div class="app-shell">
 
-    <!-- Feste linke Seitenleiste (Tablet) / Kopfzeile (Handy) -->
+    <!-- Feste linke Seitenleiste -->
     <aside class="sidebar">
       <div class="sidebar-top">
         <div class="clock-box">
@@ -40,6 +40,10 @@
         <button class="nav-btn" data-view="shopping">
           <span class="nav-icon">🛒</span>
           <span>Einkaufsliste</span>
+        </button>
+        <button class="nav-btn" data-view="tv">
+          <span class="nav-icon">📺</span>
+          <span>TV-Programm</span>
         </button>
         <button class="nav-btn" data-view="helpers">
           <span class="nav-icon">⚖️</span>
@@ -63,16 +67,15 @@
     <!-- Rechter Hauptbereich -->
     <div class="main-area">
 
-      <!-- Leiste für laufende Timer (erscheint automatisch, sobald ein Timer läuft) -->
+      <!-- Leiste für laufende Timer -->
       <section id="activeTimersBar" class="active-timers-bar hidden"></section>
 
       <main class="content">
 
-        <!-- ANSICHT 1: ÜBERSICHT (Passt komplett auf 1 Bildschirm!) -->
+        <!-- ANSICHT 1: ÜBERSICHT -->
         <section id="view-home" class="view active">
           <div class="grid-home">
 
-            <!-- Oben Links: Kombi-Wetterkarte -->
             <div class="card card-weather">
               <div class="weather-top" id="weatherHeaderBox">
                 <div class="weather-current">
@@ -86,7 +89,6 @@
               <div id="weatherForecast" class="weather-forecast">Lade Wetter…</div>
             </div>
 
-            <!-- Oben Rechts: Müllabfuhr -->
             <div class="card card-waste">
               <div class="card-header">
                 <h2>🗑️ Müllabfuhr Seppensen</h2>
@@ -96,7 +98,6 @@
               </div>
             </div>
 
-            <!-- Unten Links: Schneller Küchenwecker -->
             <div class="card card-timer">
               <div class="card-header timer-header-row">
                 <h2>⏱️ Küchenwecker</h2>
@@ -118,7 +119,6 @@
               </div>
             </div>
 
-            <!-- Unten Rechts: Hinweise & Trink-Erinnerung -->
             <div class="home-bottom-right">
               <div class="card card-notes">
                 <div class="card-header">
@@ -242,7 +242,19 @@
           </div>
         </section>
 
-        <!-- ANSICHT 4: KÜCHENHELFER -->
+        <!-- ANSICHT 4: TV-PROGRAMM -->
+        <section id="view-tv" class="view">
+          <div class="toolbar">
+            <div class="filter-pills" id="tvModePills">
+              <button class="pill active" data-tvmode="now">🔴 Jetzt &amp; Gleich</button>
+              <button class="pill" data-tvmode="prime">🌙 Heute Abend (20:15 Uhr)</button>
+            </div>
+            <div id="tvUpdatedLabel" class="muted" style="font-size:16px">Lade TV-Programm…</div>
+          </div>
+          <div id="tvGrid" class="tv-grid"></div>
+        </section>
+
+        <!-- ANSICHT 5: KÜCHENHELFER -->
         <section id="view-helpers" class="view">
           <div class="grid-helpers">
             <div class="card">
@@ -280,7 +292,7 @@
           </div>
         </section>
 
-        <!-- ANSICHT 5: FAMILIE & VERWALTUNG -->
+        <!-- ANSICHT 6: FAMILIE & VERWALTUNG -->
         <section id="view-family" class="view">
           <div class="grid-helpers">
             <div class="card">

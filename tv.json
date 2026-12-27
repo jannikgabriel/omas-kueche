@@ -1,0 +1,2131 @@
+{
+  "updatedAt": "2026-12-27T01:09:35.527908+01:00",
+  "channels": [
+    {
+      "name": "Das Erste",
+      "programs": [
+        {
+          "title": "Maria Wern, Kripo Gotland - Der letzte Vorhang",
+          "start": "2026-12-26T21:45:00+01:00",
+          "stop": "2026-12-26T23:15:00+01:00",
+          "category": "Krimi",
+          "desc": "Mitten in den Proben zu einer Theateraufführung von „Hamlet\" wird ein Schauspieler erhängt aufgefunden. Alles deutet auf Selbstmord hin,…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-26T23:15:00+01:00",
+          "stop": "2026-12-26T23:30:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Das Wort zum Sonntag",
+          "start": "2026-12-26T23:30:00+01:00",
+          "stop": "2026-12-26T23:35:00+01:00",
+          "category": "Gesellschaft",
+          "desc": "Der Priester Benedikt Welter reflektiert über Edith Stein, die in Auschwitz ermordet wurde. Dabei spricht er über die Intentionen der Fra…"
+        },
+        {
+          "title": "Sauerkrautkoma",
+          "start": "2026-12-26T23:35:00+01:00",
+          "stop": "2026-12-27T01:05:00+01:00",
+          "category": "Comedy",
+          "desc": "Franz Eberhofer fühlt sich als Dorfpolizist in Niederkaltenkirchen wohl. Die Beförderung nach München kommt ihm reichlich ungelegen. Doch…"
+        },
+        {
+          "title": "Maria Wern, Kripo Gotland - Der letzte Vorhang",
+          "start": "2026-12-27T01:05:00+01:00",
+          "stop": "2026-12-27T02:38:00+01:00",
+          "category": "Krimi",
+          "desc": "Mitten in den Proben zu einer Theateraufführung von „Hamlet\" wird ein Schauspieler erhängt aufgefunden. Alles deutet auf Selbstmord hin,…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-27T02:38:00+01:00",
+          "stop": "2026-12-27T02:40:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Sauerkrautkoma",
+          "start": "2026-12-27T02:40:00+01:00",
+          "stop": "2026-12-27T04:10:00+01:00",
+          "category": "Comedy",
+          "desc": "Franz Eberhofer fühlt sich als Dorfpolizist in Niederkaltenkirchen wohl. Die Beförderung nach München kommt ihm reichlich ungelegen. Doch…"
+        },
+        {
+          "title": "Deutschlandbilder",
+          "start": "2026-12-27T04:10:00+01:00",
+          "stop": "2026-12-27T04:43:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Deutsche Landschaften, Städte, Inseln."
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-27T04:43:00+01:00",
+          "stop": "2026-12-27T04:45:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Brisant 2026 - Der Jahresrückblick",
+          "start": "2026-12-27T04:45:00+01:00",
+          "stop": "2026-12-27T05:30:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Das Boulevardmagazin berichtet über Prominente und besonders dramatische Ereignisse."
+        },
+        {
+          "title": "Das Geheimnis der Kormoraninsel",
+          "start": "2026-12-27T05:30:00+01:00",
+          "stop": "2026-12-27T06:50:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Sommer 1996. In dem mecklenburgischen Dorf Woserin sind die äußeren Anzeichen der Wende längst noch nicht so deutlich zu sehen wie in and…"
+        },
+        {
+          "title": "Mit Armin unterwegs",
+          "start": "2026-12-27T06:50:00+01:00",
+          "stop": "2026-12-27T07:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Heute ist Armin Maiwald einer der bekanntesten Kinderfernseh-Autoren und hat schon seinen 80. Geburtstag gefeiert. Seine Sachgeschichten…"
+        },
+        {
+          "title": "Das doppelte Lottchen",
+          "start": "2026-12-27T07:45:00+01:00",
+          "stop": "2026-12-27T09:15:00+01:00",
+          "category": "Kinder",
+          "desc": "Zwei zehnjährige Mädchen, Lotte Körner aus Frankfurt am Main und Luise Palfy aus Salzburg, lernen sich zufällig in einem Ferienhort am Wo…"
+        },
+        {
+          "title": "Die Sendung mit der Maus",
+          "start": "2026-12-27T09:15:00+01:00",
+          "stop": "2026-12-27T09:45:00+01:00",
+          "category": "Animation",
+          "desc": "Hilfreiche Antworten auf kindliche Fragen werden in informativen Sachgeschichten beantwortet. Außerdem unterhalten die Maus, die Ente und…"
+        },
+        {
+          "title": "Prinzessin Maleen",
+          "start": "2026-12-27T09:45:00+01:00",
+          "stop": "2026-12-27T10:45:00+01:00",
+          "category": "Fantasy",
+          "desc": "Prinzessin Maleen ist in den Landgrafen Konrad verliebt. Doch ihr Vater will sie mit einem anderen Mann verheiraten. Maleen wehrt sich un…"
+        },
+        {
+          "title": "Die Galoschen des Glücks",
+          "start": "2026-12-27T10:45:00+01:00",
+          "stop": "2026-12-27T11:45:00+01:00",
+          "category": "Fantasy",
+          "desc": "Das ganze Schloss steckt mitten in den Vorbereitungen für Prinzessin Auroras Geburtstag. Küchenjunge Johann möchte so gern zu denen da ob…"
+        },
+        {
+          "title": "Allerleirauh",
+          "start": "2026-12-27T11:45:00+01:00",
+          "stop": "2026-12-27T12:45:00+01:00",
+          "category": "Kinder",
+          "desc": "Ein König hat seine Frau verloren. Er darf nur eine andere heiraten, die mindestens so schön ist wie seine verstorbene Ehefrau. Da kommt…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-27T12:45:00+01:00",
+          "stop": "2026-12-27T12:50:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Hochzeitskönig",
+          "start": "2026-12-27T12:50:00+01:00",
+          "stop": "2026-12-27T14:20:00+01:00",
+          "category": "Romantik",
+          "desc": "Hannah ist im Stress. Das Leben in der Patchwork-Familie mit ihrem neuen Freund, dessen Sohn und ihrer eigenen Tochter hält die Sozialarb…"
+        },
+        {
+          "title": "Trennung auf Italienisch",
+          "start": "2026-12-27T14:20:00+01:00",
+          "stop": "2026-12-27T15:50:00+01:00",
+          "category": "Komödie",
+          "desc": "Ihre Scheidung haben Eva und Marc seit einem Jahr hinter sich. Nun treffen die sie sich in Südtirol, um ihr gemeinsames Feriendomizil zu…"
+        },
+        {
+          "title": "Mutter, Kutter, Kind",
+          "start": "2026-12-27T15:50:00+01:00",
+          "stop": "2026-12-27T17:20:00+01:00",
+          "category": "Drama",
+          "desc": "Die Küstenfischerin Heddi ist selbstbewusst und hart im Nehmen. Das muss sie auch sein, denn das Kutterfischen war noch nie ein leichtes…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-27T17:20:00+01:00",
+          "stop": "2026-12-27T17:29:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Gewinnzahlen Deutsche Fernsehlotterie",
+          "start": "2026-12-27T17:29:00+01:00",
+          "stop": "2026-12-27T17:30:00+01:00",
+          "category": "Show",
+          "desc": "Die Sendung präsentiert die wöchentlichen Gewinnzahlen der Deutschen Fernsehlotterie."
+        },
+        {
+          "title": "Mein Schwiegervater, der Camper",
+          "start": "2026-12-27T17:30:00+01:00",
+          "stop": "2026-12-27T19:00:00+01:00",
+          "category": "Comedy",
+          "desc": "Familienrechtsanwalt Markus wünscht sich eine eigene Familie und erfährt kurzerhand darauf, dass seine Urlaubsbekanntschaft Lena schwange…"
+        },
+        {
+          "title": "Ina Müller - laut und leise",
+          "start": "2026-12-27T19:00:00+01:00",
+          "stop": "2026-12-27T20:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Ina Müller hat das deutsche Fernsehen mit ihrer Show \"Inas Nacht\" verändert. Erzählt wird in ganzen Sätzen, wie sie von einem Bauernhof ü…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-27T20:00:00+01:00",
+          "stop": "2026-12-27T20:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Tatort: Dann sind wir Helden",
+          "start": "2026-12-27T20:15:00+01:00",
+          "stop": "2026-12-27T21:45:00+01:00",
+          "category": "Krimi",
+          "desc": "In der Kult-Krimiserie begeben sich Kommissarinnen und Kommissare in unterschiedlichen deutschsprachigen Regionen auf Verbrecherjagd. Dab…"
+        },
+        {
+          "title": "Maria Wern, Kripo Gotland - Blutsbande",
+          "start": "2026-12-27T21:45:00+01:00",
+          "stop": "2026-12-27T23:15:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein Mann wird tot in seinem Badezuber aufgefunden. Auf den ersten Blick sieht es nach einem Unfall aus, doch der Fall ist nicht ganz so e…"
+        },
+        {
+          "title": "Tagesthemen",
+          "start": "2026-12-27T23:15:00+01:00",
+          "stop": "2026-12-27T23:35:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es werden umfassende Einblicke in tagesaktuelle Ereignisse präsentiert. Im Mittelpunkt stehen dabei wichtige Aspekte und Hintergrundinfor…"
+        },
+        {
+          "title": "Servus Moritz und Bibi - Zum Abschied vom Wiener Tatort-Duo",
+          "start": "2026-12-27T23:35:00+01:00",
+          "stop": "2026-12-28T00:20:00+01:00",
+          "category": "",
+          "desc": "Servus Moritz und Bibi - Zum Abschied vom Wiener Tatort-Duo."
+        },
+        {
+          "title": "Der mit dem Wolf tanzt",
+          "start": "2026-12-28T00:20:00+01:00",
+          "stop": "2026-12-28T03:10:00+01:00",
+          "category": "Drama",
+          "desc": "1863: Leutnant John Dunbar lässt sich an einen verlassenen Außenposten im Westen versetzen. Er schließt Freundschaft mit einem vor seiner…"
+        },
+        {
+          "title": "Mein Schwiegervater, der Camper",
+          "start": "2026-12-28T03:10:00+01:00",
+          "stop": "2026-12-28T04:43:00+01:00",
+          "category": "Comedy",
+          "desc": "Familienrechtsanwalt Markus wünscht sich eine eigene Familie und erfährt kurzerhand darauf, dass seine Urlaubsbekanntschaft Lena schwange…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-28T04:43:00+01:00",
+          "stop": "2026-12-28T04:45:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "ARD Jahresrückblick 2026",
+          "start": "2026-12-28T04:45:00+01:00",
+          "stop": "2026-12-28T05:30:00+01:00",
+          "category": "",
+          "desc": "Steigende Preise überall, USA und Israel führen Krieg gegen den Iran, die Regierungskoalition ringt um Reformen, Gletscher-Absturz im Him…"
+        },
+        {
+          "title": "ARD-Morgenmagazin",
+          "start": "2026-12-28T05:30:00+01:00",
+          "stop": "2026-12-28T09:00:00+01:00",
+          "category": "Talkshow",
+          "desc": "Beim Frühstücksfernsehen gibt es die Nachrichten des Tages, Interviews und wichtige Informationen sowie Reportagen und Aktuelles zu den T…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-28T09:00:00+01:00",
+          "stop": "2026-12-28T09:05:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Watzmann ermittelt (34)",
+          "start": "2026-12-28T09:05:00+01:00",
+          "stop": "2026-12-28T09:55:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Schüler Pascal ist erschlagen worden. Schnell wird klar, dass der Internatszögling bei seinen Mitschülern nicht sonderlich beliebt wa…"
+        },
+        {
+          "title": "Morden im Norden (119)",
+          "start": "2026-12-28T09:55:00+01:00",
+          "stop": "2026-12-28T10:40:00+01:00",
+          "category": "Krimi",
+          "desc": "Die Mordkommission Lübeck wird in der Nacht zum Haus des Modefotografen Andreas Bartens gerufen. Bartens sagt aus, dass seine Ex-Freundin…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-28T10:40:00+01:00",
+          "stop": "2026-12-28T10:45:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Meister des Alltags (179)",
+          "start": "2026-12-28T10:45:00+01:00",
+          "stop": "2026-12-28T11:15:00+01:00",
+          "category": "Show",
+          "desc": "In dieser Folge treten der Musiker Giovanni Zarrella und die Schauspielerin Alice Hoffmann gegen den Comedian Bodo Bach und die Moderator…"
+        },
+        {
+          "title": "Wer weiß denn sowas? (1454)",
+          "start": "2026-12-28T11:15:00+01:00",
+          "stop": "2026-12-28T12:00:00+01:00",
+          "category": "Show",
+          "desc": "Jeweils von einem prominenten Gast unterstützt, stellen sich die Teamkapitäne Bernhard Hoëcker und Wotan Wilke Möhring den Fragen von Mod…"
+        },
+        {
+          "title": "ZDF-Mittagsmagazin",
+          "start": "2026-12-28T12:00:00+01:00",
+          "stop": "2026-12-28T14:00:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Das Magazin zeigt aktuelle Nachrichten aus Deutschland und der ganzen Welt sowie detaillierte Hintergrundinformationen zu Ereignissen aus…"
+        }
+      ]
+    },
+    {
+      "name": "ZDF",
+      "programs": [
+        {
+          "title": "Kreuzfahrt ins Glück",
+          "start": "2026-12-26T21:45:00+01:00",
+          "stop": "2026-12-26T23:15:00+01:00",
+          "category": "Romantik",
+          "desc": "Hochzeitsplanerin Laura wird auf dieser Reise ein neuer Kollege an die Seite gestellt. Tom Cramer ist ein charmanter, sportlicher und beg…"
+        },
+        {
+          "title": "ZDFheute",
+          "start": "2026-12-26T23:15:00+01:00",
+          "stop": "2026-12-26T23:20:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
+        },
+        {
+          "title": "James Bond 007 - Die Welt ist nicht genug",
+          "start": "2026-12-26T23:20:00+01:00",
+          "stop": "2026-12-27T01:20:00+01:00",
+          "category": "Action",
+          "desc": "Der Öl-Kapitalist Robert King fällt einem Bombenanschlag zum Opfer, wodurch seine Tochter Elektra zur Alleinerbin wird. James Bond soll s…"
+        },
+        {
+          "title": "James Bond 007 - Der Mann mit dem goldenen Colt",
+          "start": "2026-12-27T01:20:00+01:00",
+          "stop": "2026-12-27T03:15:00+01:00",
+          "category": "",
+          "desc": "Großbritannien / USA 1974 James Bond erhält eine goldene Kugel mit der Gravur \"007\" - einer Warnung des berüchtigten Auftragsmörders Fran…"
+        },
+        {
+          "title": "Die Rosenheim-Cops",
+          "start": "2026-12-27T03:15:00+01:00",
+          "stop": "2026-12-27T04:45:00+01:00",
+          "category": "Krimi",
+          "desc": "Die winterliche Idylle in Oberbayern trügt. In einem See entdecken zwei Spaziergängerinnen eine Wasserleiche. Die Kommissare Stadler und…"
+        },
+        {
+          "title": "Bares für Rares - Lieblingsstücke",
+          "start": "2026-12-27T04:45:00+01:00",
+          "stop": "2026-12-27T05:35:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Horst Lichter, seine Experten und Händler präsentieren und kommentieren ihre Lieblingsstücke aus den vergangenen Sendungen."
+        },
+        {
+          "title": "Bibi & Tina - Mädchen gegen Jungs",
+          "start": "2026-12-27T05:35:00+01:00",
+          "stop": "2026-12-27T07:15:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Auf dem Martinshof sind Austauschschüler einer internationalen Partnerschule zu Gast, die das deutsche Landleben kennenlernen sollen. Als…"
+        },
+        {
+          "title": "Heidi",
+          "start": "2026-12-27T07:15:00+01:00",
+          "stop": "2026-12-27T09:03:00+01:00",
+          "category": "Kinder",
+          "desc": "Seit dem Tod ihrer Eltern lebt Heidi in den Schweizer Bergen mit ihrem Großvater, dem Almöhi, und ihrem Freund, dem Geißenpeter. Doch ein…"
+        },
+        {
+          "title": "37°Leben",
+          "start": "2026-12-27T09:03:00+01:00",
+          "stop": "2026-12-27T09:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Show greift gesellschaftlich relevante Themen auf und rückt sie ins Zentrum."
+        },
+        {
+          "title": "Katholischer Gottesdienst",
+          "start": "2026-12-27T09:30:00+01:00",
+          "stop": "2026-12-27T10:15:00+01:00",
+          "category": "Gesellschaft",
+          "desc": "Verschiedene katholische Gottesdienste in Deutschland werden übertragen. Mit dabei sind zum Beispiel Ostergottesdienste, Weihnachtsmessen…"
+        },
+        {
+          "title": "Bares für Rares - Lieblingsstücke",
+          "start": "2026-12-27T10:15:00+01:00",
+          "stop": "2026-12-27T11:55:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Horst Lichter und seine Experten präsentieren und kommentieren ihre Lieblingsstücke aus den vergangenen Trödel-Sendungen. Die schönsten u…"
+        },
+        {
+          "title": "ZDFheute",
+          "start": "2026-12-27T11:55:00+01:00",
+          "stop": "2026-12-27T12:00:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
+        },
+        {
+          "title": "Bares für Rares - Lieblingsstücke",
+          "start": "2026-12-27T12:00:00+01:00",
+          "stop": "2026-12-27T14:00:00+01:00",
+          "category": "Ratgeber",
+          "desc": "Von Omas Küchenschrank bis hin zum begehrten Sammlerstück wird jede Art von Trödel verkauft. Der Moderator Horst Lichter vermittelt zwisc…"
+        },
+        {
+          "title": "Bares für Rares - Händlerstücke",
+          "start": "2026-12-27T14:00:00+01:00",
+          "stop": "2026-12-27T14:45:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Diesmal wird aus einer alten, schmucklosen Kinderwiege ein bunter Eyecatcher. Außerdem verwandelt sich ein 4-Karat-Ring in zwei neue wund…"
+        },
+        {
+          "title": "Duell der Gartenprofis - Mein grünes Paradies",
+          "start": "2026-12-27T14:45:00+01:00",
+          "stop": "2026-12-27T15:25:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Michaela und Martin Heybeck aus Mönchengladbach wollen ihren Atriumgarten gemütlicher gestalten. Zudem soll er Bienen ein Zuhause bieten…"
+        },
+        {
+          "title": "ZDFheute",
+          "start": "2026-12-27T15:25:00+01:00",
+          "stop": "2026-12-27T15:30:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
+        },
+        {
+          "title": "plan b: Ein Meer voller Zukunft",
+          "start": "2026-12-27T15:30:00+01:00",
+          "stop": "2026-12-27T16:15:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Geschichten des Gelingens werden erzählt und Ideen zur Lösung sozialer Probleme vorgestellt."
+        },
+        {
+          "title": "Die Rosenheim-Cops",
+          "start": "2026-12-27T16:15:00+01:00",
+          "stop": "2026-12-27T17:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Auf einem Campingplatz nahe Rosenheim findet Dauercamper Manfred Auer morgens einen Mann erstochen neben seinem Wohnwagen auf. Noch am Ta…"
+        },
+        {
+          "title": "heute",
+          "start": "2026-12-27T17:00:00+01:00",
+          "stop": "2026-12-27T17:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Das Nachrichtenmagazin informiert über aktuelle Meldungen aus Deutschland und der Welt."
+        },
+        {
+          "title": "Die Rosenheim-Cops",
+          "start": "2026-12-27T17:15:00+01:00",
+          "stop": "2026-12-27T18:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Während sich Kommissar Sven Hansen und Controllerin Patrizia Ortmann auf die Teilnahme an der prestigeträchtigen süddeutschen Polizeirega…"
+        },
+        {
+          "title": "Ein Fall für zwei",
+          "start": "2026-12-27T18:00:00+01:00",
+          "stop": "2026-12-27T18:55:00+01:00",
+          "category": "Krimi",
+          "desc": "Staranwalt Westmann steht wegen Vergewaltigung vor Gericht. Jetzt soll er sein Opfer getötet haben, damit sie ihn nicht mehr belasten kon…"
+        },
+        {
+          "title": "Aktion Mensch - Glückszahlen der Woche",
+          "start": "2026-12-27T18:55:00+01:00",
+          "stop": "2026-12-27T19:00:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Vorgestellt werden die Gewinner der \"Aktion Mensch\"-Lotterie sowie verschiedene Förderprojekte."
+        },
+        {
+          "title": "heute",
+          "start": "2026-12-27T19:00:00+01:00",
+          "stop": "2026-12-27T19:10:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Das Nachrichtenmagazin informiert über aktuelle Meldungen aus Deutschland und der Welt."
+        },
+        {
+          "title": "Backstage - Die Bergretter",
+          "start": "2026-12-27T19:10:00+01:00",
+          "stop": "2026-12-27T19:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Nach zwölf Jahren nimmt Luise Bähr Abschied von Die Bergretter. Sebastian Ströbel verrät in Backstage Tricks und Geheimnisse aus dem Allt…"
+        },
+        {
+          "title": "Terra X",
+          "start": "2026-12-27T19:30:00+01:00",
+          "stop": "2026-12-27T20:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Gezeigt werden Beiträge zu den Themenbereichen Geschichte, Geografie, Archäologie, Wissenschaft, Natur und Tierwelt. Diese führen an bede…"
+        },
+        {
+          "title": "Vulkanherzen",
+          "start": "2026-12-27T20:15:00+01:00",
+          "stop": "2026-12-27T21:45:00+01:00",
+          "category": "Komödie",
+          "desc": "Der Vulkanforscher Marc erfährt von seiner Ex-Liebe Stella, dass die vermisste Mia ihre gemeinsame Tochter ist. Bei der Suche erleben sie…"
+        },
+        {
+          "title": "heute journal",
+          "start": "2026-12-27T21:45:00+01:00",
+          "stop": "2026-12-27T22:00:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die aktuellsten und brisantesten Themen des Tages werden ausführlich dargestellt und mit sorgfältig recherchierten Hintergrundberichten a…"
+        },
+        {
+          "title": "Inspector Barnaby",
+          "start": "2026-12-27T22:00:00+01:00",
+          "stop": "2026-12-27T23:30:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Tierdetektiv Frank Bailey kann alles aufspüren, von entführten Hunden bis zu verschwundenen Papageien. Während eines Abendessens zur…"
+        },
+        {
+          "title": "Terra X History",
+          "start": "2026-12-27T23:30:00+01:00",
+          "stop": "2026-12-28T00:15:00+01:00",
+          "category": "",
+          "desc": "Deutschland 2026 \"Die Schwarzwaldklinik."
+        },
+        {
+          "title": "ZDFheute",
+          "start": "2026-12-28T00:15:00+01:00",
+          "stop": "2026-12-28T00:20:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
+        },
+        {
+          "title": "Terra X History",
+          "start": "2026-12-28T00:20:00+01:00",
+          "stop": "2026-12-28T01:05:00+01:00",
+          "category": "Geschichte",
+          "desc": "Das deutsche Fernsehen war immer ein relativ aktueller Spiegel des Zeitgeistes. Die Programme öffnen Fenster zur Welt, erfüllen Sehnsücht…"
+        },
+        {
+          "title": "Terra X History",
+          "start": "2026-12-28T01:05:00+01:00",
+          "stop": "2026-12-28T01:50:00+01:00",
+          "category": "Geschichte",
+          "desc": "Nach dem Zweiten Weltkrieg sehnen sich viele Menschen nach Ruhe und musikalischer Ablenkung. Ein zeitgeschichtlicher Rückblick beleuchtet…"
+        },
+        {
+          "title": "Terra X History",
+          "start": "2026-12-28T01:50:00+01:00",
+          "stop": "2026-12-28T02:35:00+01:00",
+          "category": "Geschichte",
+          "desc": "In den 80er-Jahren wird die Schlagerwelt ordentlich durch die Neue Deutsche Welle aufgemischt. Provokante Auftritte, sinnfreie Texte und…"
+        },
+        {
+          "title": "Terra X History",
+          "start": "2026-12-28T02:35:00+01:00",
+          "stop": "2026-12-28T03:20:00+01:00",
+          "category": "Geschichte",
+          "desc": "1959 öffnet in Deutschland die erste Diskothek ihre Pforten in Aachen, dann in den 60ern schießen Discos wie Pilze aus dem Boden. Wir erz…"
+        },
+        {
+          "title": "Terra X History",
+          "start": "2026-12-28T03:20:00+01:00",
+          "stop": "2026-12-28T04:05:00+01:00",
+          "category": "Geschichte",
+          "desc": "Sie gilt als kreativste Phase in der Geschichte der deutschen Popmusik, die Neue Deutsche Welle. Inspiriert vom Punk gründen sich Ende de…"
+        },
+        {
+          "title": "Terra X History",
+          "start": "2026-12-28T04:05:00+01:00",
+          "stop": "2026-12-28T04:50:00+01:00",
+          "category": "Geschichte",
+          "desc": "Verschiedene Themen der deutschen und internationalen Zeit- und Kulturgeschichte werden nachgezeichnet. Mit Expertengesprächen und szenis…"
+        },
+        {
+          "title": "Bares für Rares - Lieblingsstücke",
+          "start": "2026-12-28T04:50:00+01:00",
+          "stop": "2026-12-28T05:30:00+01:00",
+          "category": "Ratgeber",
+          "desc": "Horst Lichter, seine Experten und Händler präsentieren und kommentieren ihre Lieblingsstücke."
+        },
+        {
+          "title": "ARD-Morgenmagazin",
+          "start": "2026-12-28T05:30:00+01:00",
+          "stop": "2026-12-28T09:00:00+01:00",
+          "category": "Talkshow",
+          "desc": "Beim Frühstücksfernsehen gibt es die Nachrichten des Tages, Interviews und wichtige Informationen sowie Reportagen und Aktuelles zu den T…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-28T09:00:00+01:00",
+          "stop": "2026-12-28T09:05:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Volle Kanne - Service täglich",
+          "start": "2026-12-28T09:05:00+01:00",
+          "stop": "2026-12-28T10:30:00+01:00",
+          "category": "Talkshow",
+          "desc": "Die Sendung berichtet über verschiedene Servicethemen. Zusätzlich gibt es Tipps für die großen und kleinen Herausforderungen des Alltags…"
+        },
+        {
+          "title": "Notruf Hafenkante",
+          "start": "2026-12-28T10:30:00+01:00",
+          "stop": "2026-12-28T11:15:00+01:00",
+          "category": "Krimi",
+          "desc": "Melanie und Mattes suchen ein Mädchen, das grundlos die Heckscheibe eines Autos zertrümmert haben soll. Der Fahrer sei von ihr mit einer…"
+        },
+        {
+          "title": "ZDFsportstudio live",
+          "start": "2026-12-28T11:15:00+01:00",
+          "stop": "2026-12-28T14:10:00+01:00",
+          "category": "Sport",
+          "desc": "Alpiner Ski-Weltcup Abfahrt Männer Übertragung aus Bormio/Italien Kommentator: Fabian Meseberg Moderation: Amelie Stiefvatter Experte: Ma…"
+        }
+      ]
+    },
+    {
+      "name": "NDR",
+      "programs": [
+        {
+          "title": "Ostseereport Spezial: Das wilde Island",
+          "start": "2026-12-26T21:45:00+01:00",
+          "stop": "2026-12-26T22:45:00+01:00",
+          "category": "Reportage",
+          "desc": ""
+        },
+        {
+          "title": "Die Gentlemen bitten zur Kasse (3) – Die Bande löst sich auf",
+          "start": "2026-12-26T22:45:00+01:00",
+          "stop": "2026-12-27T00:05:00+01:00",
+          "category": "Krimi",
+          "desc": ""
+        },
+        {
+          "title": "Charleys Tante",
+          "start": "2026-12-27T00:05:00+01:00",
+          "stop": "2026-12-27T01:30:00+01:00",
+          "category": "Klamotte",
+          "desc": ""
+        },
+        {
+          "title": "Weihnachtslandpartie",
+          "start": "2026-12-27T01:30:00+01:00",
+          "stop": "2026-12-27T03:00:00+01:00",
+          "category": "Weihnachtsdokureihe",
+          "desc": ""
+        },
+        {
+          "title": "Hanseblick Spezial – Mit dem Postschiff über die Ostsee",
+          "start": "2026-12-27T03:00:00+01:00",
+          "stop": "2026-12-27T04:00:00+01:00",
+          "category": "Reportagemagazin",
+          "desc": ""
+        },
+        {
+          "title": "Nordseereport Spezial – Arktisches Norwegen",
+          "start": "2026-12-27T04:00:00+01:00",
+          "stop": "2026-12-27T05:15:00+01:00",
+          "category": "Reportage",
+          "desc": ""
+        },
+        {
+          "title": "Hofgeschichten – Unsere Lieblinge",
+          "start": "2026-12-27T05:15:00+01:00",
+          "stop": "2026-12-27T06:00:00+01:00",
+          "category": "Reportagereihe",
+          "desc": ""
+        },
+        {
+          "title": "Nordtour",
+          "start": "2026-12-27T06:00:00+01:00",
+          "stop": "2026-12-27T06:45:00+01:00",
+          "category": "Reisemagazin",
+          "desc": ""
+        },
+        {
+          "title": "Edgar, das Super-Karibu",
+          "start": "2026-12-27T06:45:00+01:00",
+          "stop": "2026-12-27T06:55:00+01:00",
+          "category": "Animationsserie",
+          "desc": ""
+        },
+        {
+          "title": "Edgar, das Super-Karibu",
+          "start": "2026-12-27T06:55:00+01:00",
+          "stop": "2026-12-27T07:15:00+01:00",
+          "category": "Animationsserie",
+          "desc": ""
+        },
+        {
+          "title": "Die Tierärzte – Retter mit Herz",
+          "start": "2026-12-27T07:15:00+01:00",
+          "stop": "2026-12-27T08:00:00+01:00",
+          "category": "Doku",
+          "desc": ""
+        },
+        {
+          "title": "Das NDR Elbphilharmonie Orchester spielt",
+          "start": "2026-12-27T08:00:00+01:00",
+          "stop": "2026-12-27T08:55:00+01:00",
+          "category": "Konzert",
+          "desc": ""
+        },
+        {
+          "title": "Benjamin Britten:",
+          "start": "2026-12-27T08:55:00+01:00",
+          "stop": "2026-12-27T09:00:00+01:00",
+          "category": "Konzert",
+          "desc": ""
+        },
+        {
+          "title": "Hofgeschichten – Unsere Lieblinge",
+          "start": "2026-12-27T09:00:00+01:00",
+          "stop": "2026-12-27T09:20:00+01:00",
+          "category": "Reportagereihe",
+          "desc": ""
+        },
+        {
+          "title": "Nordseereport Spezial – Winter auf den Shetland Inseln",
+          "start": "2026-12-27T09:20:00+01:00",
+          "stop": "2026-12-27T10:20:00+01:00",
+          "category": "Reportage",
+          "desc": ""
+        },
+        {
+          "title": "Ostseereport Spezial – Bergrettung in Schweden",
+          "start": "2026-12-27T10:20:00+01:00",
+          "stop": "2026-12-27T11:20:00+01:00",
+          "category": "Reportage",
+          "desc": ""
+        },
+        {
+          "title": "Alaskas wilder Westen",
+          "start": "2026-12-27T11:20:00+01:00",
+          "stop": "2026-12-27T12:05:00+01:00",
+          "category": "Doku",
+          "desc": ""
+        },
+        {
+          "title": "Arved Fuchs – Wenn das Eis ruft",
+          "start": "2026-12-27T12:05:00+01:00",
+          "stop": "2026-12-27T12:50:00+01:00",
+          "category": "Porträt",
+          "desc": ""
+        },
+        {
+          "title": "Kanadas Nationalparks",
+          "start": "2026-12-27T12:50:00+01:00",
+          "stop": "2026-12-27T13:35:00+01:00",
+          "category": "Doku",
+          "desc": ""
+        },
+        {
+          "title": "Kanadas Nationalparks",
+          "start": "2026-12-27T13:35:00+01:00",
+          "stop": "2026-12-27T14:20:00+01:00",
+          "category": "Doku",
+          "desc": ""
+        },
+        {
+          "title": "Der kleine Lord",
+          "start": "2026-12-27T14:20:00+01:00",
+          "stop": "2026-12-27T16:00:00+01:00",
+          "category": "Melodram",
+          "desc": ""
+        },
+        {
+          "title": "Iss besser! Mit dem Ernährungs-Doc",
+          "start": "2026-12-27T16:00:00+01:00",
+          "stop": "2026-12-27T16:30:00+01:00",
+          "category": "Kochshow",
+          "desc": "French-Toast aus Dinkelvollkornbrot mit Feldsalat und Feigen; Gesunde Mahlzeit aus den Resten vom Gänsebraten; Kaiserschmarren mit Rosine…"
+        },
+        {
+          "title": "DAS! Kochstudio",
+          "start": "2026-12-27T16:30:00+01:00",
+          "stop": "2026-12-27T17:00:00+01:00",
+          "category": "Kochshow",
+          "desc": "Silvester mit Zora Klipp und Inka Schneider; Orientalischer Muntermacher: Shakshuka mit Tomatenragout und Eiern; Festlich und raffiniert:…"
+        },
+        {
+          "title": "Bingo! – Die Umweltlotterie",
+          "start": "2026-12-27T17:00:00+01:00",
+          "stop": "2026-12-27T18:00:00+01:00",
+          "category": "Umweltlotterie",
+          "desc": ""
+        },
+        {
+          "title": "35 Jahre DAS! – Ab aufs Rote Sofa",
+          "start": "2026-12-27T18:00:00+01:00",
+          "stop": "2026-12-27T18:45:00+01:00",
+          "category": "Jubiläumsdoku",
+          "desc": ""
+        },
+        {
+          "title": "DAS! Rote Sofa – DAS! Beste aus 2026",
+          "start": "2026-12-27T18:45:00+01:00",
+          "stop": "2026-12-27T19:30:00+01:00",
+          "category": "Talkmagazin",
+          "desc": ""
+        },
+        {
+          "title": "HB: buten un binnen; regionalmagazin",
+          "start": "2026-12-27T19:30:00+01:00",
+          "stop": "2026-12-27T19:58:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "HB: buten un binnen; wetter",
+          "start": "2026-12-27T19:58:00+01:00",
+          "stop": "2026-12-27T20:00:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2026-12-27T20:00:00+01:00",
+          "stop": "2026-12-27T20:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": ""
+        },
+        {
+          "title": "Gefragt – Gejagt",
+          "start": "2026-12-27T20:15:00+01:00",
+          "stop": "2026-12-27T23:30:00+01:00",
+          "category": "Rateshow",
+          "desc": ""
+        },
+        {
+          "title": "Sportclub – Jahresrückblick 2026",
+          "start": "2026-12-27T23:30:00+01:00",
+          "stop": "2026-12-28T00:15:00+01:00",
+          "category": "Sportmagazin",
+          "desc": ""
+        },
+        {
+          "title": "35 Jahre DAS! – Ab aufs Rote Sofa",
+          "start": "2026-12-28T00:15:00+01:00",
+          "stop": "2026-12-28T01:00:00+01:00",
+          "category": "Jubiläumsdoku",
+          "desc": ""
+        },
+        {
+          "title": "DAS! Kochstudio",
+          "start": "2026-12-28T01:00:00+01:00",
+          "stop": "2026-12-28T01:30:00+01:00",
+          "category": "Kochshow",
+          "desc": "Silvester mit Zora Klipp und Inka Schneider; Orientalischer Muntermacher: Shakshuka mit Tomatenragout und Eiern; Festlich und raffiniert:…"
+        },
+        {
+          "title": "Iss besser! Mit dem Ernährungs-Doc",
+          "start": "2026-12-28T01:30:00+01:00",
+          "stop": "2026-12-28T02:00:00+01:00",
+          "category": "Kochshow",
+          "desc": "French-Toast aus Dinkelvollkornbrot mit Feldsalat und Feigen; Gesunde Mahlzeit aus den Resten vom Gänsebraten; Kaiserschmarren mit Rosine…"
+        },
+        {
+          "title": "Hamburg und die Nordsee",
+          "start": "2026-12-28T02:00:00+01:00",
+          "stop": "2026-12-28T02:30:00+01:00",
+          "category": "Heimatdoku",
+          "desc": ""
+        },
+        {
+          "title": "Leben in Eis und Schnee",
+          "start": "2026-12-28T02:30:00+01:00",
+          "stop": "2026-12-28T03:00:00+01:00",
+          "category": "Kulturdoku",
+          "desc": ""
+        },
+        {
+          "title": "Nordwärts im Schnee",
+          "start": "2026-12-28T03:00:00+01:00",
+          "stop": "2026-12-28T04:30:00+01:00",
+          "category": "Reisedoku",
+          "desc": ""
+        },
+        {
+          "title": "Die Nordreportage",
+          "start": "2026-12-28T04:30:00+01:00",
+          "stop": "2026-12-28T05:00:00+01:00",
+          "category": "Reportagereihe",
+          "desc": ""
+        },
+        {
+          "title": "DAS! Rote Sofa – DAS! Beste aus 2026",
+          "start": "2026-12-28T05:00:00+01:00",
+          "stop": "2026-12-28T05:45:00+01:00",
+          "category": "Talkmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Elefant, Tiger & Co",
+          "start": "2026-12-28T05:45:00+01:00",
+          "stop": "2026-12-28T06:10:00+01:00",
+          "category": "Zooreportage",
+          "desc": ""
+        },
+        {
+          "title": "Wie geht das? Es kontrolliert krachen lassen",
+          "start": "2026-12-28T06:10:00+01:00",
+          "stop": "2026-12-28T06:40:00+01:00",
+          "category": "Dokureihe",
+          "desc": ""
+        },
+        {
+          "title": "Die Fallers – Eine Schwarzwaldfamilie",
+          "start": "2026-12-28T06:40:00+01:00",
+          "stop": "2026-12-28T07:10:00+01:00",
+          "category": "Familienserie",
+          "desc": ""
+        },
+        {
+          "title": "Schloss Einstein",
+          "start": "2026-12-28T07:10:00+01:00",
+          "stop": "2026-12-28T07:35:00+01:00",
+          "category": "Internatsserie",
+          "desc": ""
+        },
+        {
+          "title": "Schloss Einstein",
+          "start": "2026-12-28T07:35:00+01:00",
+          "stop": "2026-12-28T08:00:00+01:00",
+          "category": "Internatsserie",
+          "desc": ""
+        },
+        {
+          "title": "Die Pfefferkörner",
+          "start": "2026-12-28T08:00:00+01:00",
+          "stop": "2026-12-28T08:30:00+01:00",
+          "category": "Krimiserie",
+          "desc": ""
+        },
+        {
+          "title": "Die Pfefferkörner",
+          "start": "2026-12-28T08:30:00+01:00",
+          "stop": "2026-12-28T09:00:00+01:00",
+          "category": "Krimiserie",
+          "desc": ""
+        },
+        {
+          "title": "Nordmagazin",
+          "start": "2026-12-28T09:00:00+01:00",
+          "stop": "2026-12-28T09:30:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Hamburg Journal",
+          "start": "2026-12-28T09:30:00+01:00",
+          "stop": "2026-12-28T10:00:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Schleswig-Holstein Magazin",
+          "start": "2026-12-28T10:00:00+01:00",
+          "stop": "2026-12-28T10:30:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "buten un binnen; regionalmagazin",
+          "start": "2026-12-28T10:30:00+01:00",
+          "stop": "2026-12-28T11:00:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Hallo Niedersachsen",
+          "start": "2026-12-28T11:00:00+01:00",
+          "stop": "2026-12-28T11:30:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Scrollen sich Teenager dumm",
+          "start": "2026-12-28T11:30:00+01:00",
+          "stop": "2026-12-28T12:00:00+01:00",
+          "category": "Wissensdoku",
+          "desc": ""
+        },
+        {
+          "title": "Elefant, Tiger & Co",
+          "start": "2026-12-28T12:00:00+01:00",
+          "stop": "2026-12-28T12:25:00+01:00",
+          "category": "Zooreportage",
+          "desc": ""
+        },
+        {
+          "title": "In aller Freundschaft",
+          "start": "2026-12-28T12:25:00+01:00",
+          "stop": "2026-12-28T13:10:00+01:00",
+          "category": "Krankenhausserie",
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "name": "3sat",
+      "programs": [
+        {
+          "title": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+          "start": "2026-12-26T21:45:00+01:00",
+          "stop": "2026-12-27T00:00:00+01:00",
+          "category": "Action",
+          "desc": "Nach zwei Jahren erfolgloser Jagd auf Blofeld wird James Bond von seinem Auftrag, den Schurken zu eliminieren, entbunden. Frustriert darü…"
+        },
+        {
+          "title": "Die Pyramide des Sonnengottes",
+          "start": "2026-12-27T00:00:00+01:00",
+          "stop": "2026-12-27T01:35:00+01:00",
+          "category": "Western",
+          "desc": "Mexiko im Jahre 1864: Es tobt ein von Gier und Terror entfesselter Kampf gegen die französische Besatzung und den Kaiser Maximilian. Die…"
+        },
+        {
+          "title": "Nord bei Nordwest: Ho Ho Ho!",
+          "start": "2026-12-27T01:35:00+01:00",
+          "stop": "2026-12-27T03:05:00+01:00",
+          "category": "Krimi",
+          "desc": "Die Weihnachtszeit wird für die Schwanitzer nicht gerade besinnlich: Als die Fähre ihren Betrieb einstellt und der Deich im Nachbardorf b…"
+        },
+        {
+          "title": "Bach - Ein Weihnachtswunder",
+          "start": "2026-12-27T03:05:00+01:00",
+          "stop": "2026-12-27T04:35:00+01:00",
+          "category": "Drama",
+          "desc": "Der Komponist Johann Sebastian Bach hat in Leipzig im Jahr 1734 einen besonderen Weihnachtswunsch. Er möchte eine einzigartige Weihnachts…"
+        },
+        {
+          "title": "Lolland - Dänemarks südlichste Insel",
+          "start": "2026-12-27T04:35:00+01:00",
+          "stop": "2026-12-27T06:10:00+01:00",
+          "category": "Reisen",
+          "desc": "Wir besuchen die südlichste Insel Dänemarks: Lolland. Die Doppelinsel weist kaum Steigungen auf und ist ideal zum Radfahren. In den leben…"
+        },
+        {
+          "title": "Zeitreise Heimat: München",
+          "start": "2026-12-27T06:10:00+01:00",
+          "stop": "2026-12-27T06:50:00+01:00",
+          "category": "Geschichte",
+          "desc": "Vom Salzhandelsplatz bis zur nationalsozialistischen Hauptstadt der Bewegung ist die Geschichte Münchens vielfältig. Mirko Drotschmann be…"
+        },
+        {
+          "title": "Vollweib sucht Halbtagsmann",
+          "start": "2026-12-27T06:50:00+01:00",
+          "stop": "2026-12-27T08:20:00+01:00",
+          "category": "Romantik",
+          "desc": "Die alleinerziehende Mutter Anna hat alle Hände voll zu tun, um als frisch gebackene Chefin eines kleinen Catering-Unternehmens Fuß zu fa…"
+        },
+        {
+          "title": "Millionenschwer verliebt",
+          "start": "2026-12-27T08:20:00+01:00",
+          "stop": "2026-12-27T09:50:00+01:00",
+          "category": "Comedy",
+          "desc": "Nach dem Scheitern ihrer Beziehung mit dem Kunstmaler René sitzt Lisa ohne Arbeit auf der Straße. Sie erhält einen neuen Job als Zimmermä…"
+        },
+        {
+          "title": "Liebe vergisst man nicht",
+          "start": "2026-12-27T09:50:00+01:00",
+          "stop": "2026-12-27T11:20:00+01:00",
+          "category": "Komödie",
+          "desc": "Der erfolgreiche Architekt Robert Kant verliert nach einem Unfall sein Gedächtnis. Bei dem Unfall ging eine Ladung Keramikgeschirr der Tö…"
+        },
+        {
+          "title": "Liebe und andere Unfälle",
+          "start": "2026-12-27T11:20:00+01:00",
+          "stop": "2026-12-27T12:50:00+01:00",
+          "category": "Romantik",
+          "desc": "Die bodenständige und alleinerziehende Milchbäuerin Marie kann es nicht glauben. Der ehrgeizige Banker Philipp will ihren idyllischen Hof…"
+        },
+        {
+          "title": "Das Glück der Anderen",
+          "start": "2026-12-27T12:50:00+01:00",
+          "stop": "2026-12-27T14:20:00+01:00",
+          "category": "Drama",
+          "desc": "Die einsame Standesbeamtin Ellen leidet sehr darunter, glückliche Paare miteinander zu vermählen. Nach einem Ladendiebstahl beginnt die k…"
+        },
+        {
+          "title": "Mein gebrauchter Mann",
+          "start": "2026-12-27T14:20:00+01:00",
+          "stop": "2026-12-27T15:50:00+01:00",
+          "category": "Komödie",
+          "desc": "Sophie, Anfang 40 und erfolgreiche Lektorin eines Hamburger Verlags, lernt Fritz kennen: Zahnarzt, auch Anfang 40, frisch geschieden und…"
+        },
+        {
+          "title": "Liebe verjährt nicht",
+          "start": "2026-12-27T15:50:00+01:00",
+          "stop": "2026-12-27T17:15:00+01:00",
+          "category": "Romantik",
+          "desc": "Das einst gefeierte Börsengenie Piet N. Schneller trifft durch seinen neuen Fahrerjob bei der Hamburger Tafel seine Ex-Freundin Veronika.…"
+        },
+        {
+          "title": "...und dann kam Wanda",
+          "start": "2026-12-27T17:15:00+01:00",
+          "stop": "2026-12-27T18:45:00+01:00",
+          "category": "Comedy",
+          "desc": "Karlheinz Kluss, ein gestandener Bauunternehmer aus Berlin, schlittert mit seiner kleinen Firma unaufhaltsam in die Pleite. Nicht einmal…"
+        },
+        {
+          "title": "Heute heiratet mein Mann",
+          "start": "2026-12-27T18:45:00+01:00",
+          "stop": "2026-12-27T20:15:00+01:00",
+          "category": "Comedy",
+          "desc": "Ihre Ehe ist längst geschieden und mit neuen Partnern wollen sie alles ganz anders und natürlich viel besser machen. Doch Caroline, Buchh…"
+        },
+        {
+          "title": "Die Hochzeit meines besten Freundes",
+          "start": "2026-12-27T20:15:00+01:00",
+          "stop": "2026-12-27T21:50:00+01:00",
+          "category": "Komödie",
+          "desc": "Die Restaurantkritikerin Julianne ist noch immer auf der Suche nach dem Richtigen. Als ihr bester Freund aus College-Zeiten ihr eines Tag…"
+        },
+        {
+          "title": "Zufällig verheiratet",
+          "start": "2026-12-27T21:50:00+01:00",
+          "stop": "2026-12-27T23:20:00+01:00",
+          "category": "Komödie",
+          "desc": "Radiomoderatorin Emma gibt in ihrer Sendung Ratschläge zu Beziehungsfragen. Feuerwehrmann Patrick will sich an ihr rächen, da seine Verlo…"
+        },
+        {
+          "title": "Out of Sight",
+          "start": "2026-12-27T23:20:00+01:00",
+          "stop": "2026-12-28T01:10:00+01:00",
+          "category": "Krimi",
+          "desc": "Jack Foley ist ein geradezu leidenschaftlicher Bankräuber und ist auch nach mehrmaligem Zuchthausaufenthalt nicht von seiner Kleptomanie…"
+        },
+        {
+          "title": "Ein Augenblick Liebe",
+          "start": "2026-12-28T01:10:00+01:00",
+          "stop": "2026-12-28T02:25:00+01:00",
+          "category": "Romantik",
+          "desc": "Als Pierre eines Abends auf einer Buchpremiere die erfolgreiche Schriftstellerin Elsa kennenlernt, scheint es augenblicklich um ihn gesch…"
+        },
+        {
+          "title": "Die Herbstzeitlosen",
+          "start": "2026-12-28T02:25:00+01:00",
+          "stop": "2026-12-28T03:50:00+01:00",
+          "category": "Comedy",
+          "desc": "Ihr ganzes Leben hat die 80-jährige Martha in einem kleinen Emmentaler Dorf verbracht. Seit dem Tod ihres Mannes empfindet sie keine Freu…"
+        },
+        {
+          "title": "Die Standesbeamtin",
+          "start": "2026-12-28T03:50:00+01:00",
+          "stop": "2026-12-28T05:25:00+01:00",
+          "category": "Komödie",
+          "desc": "Die Standesbeamtin Rahel ist zwar verheiratet, doch ihre Ehe mit Thomas hat jegliche Leidenschaft verloren. Da taucht eines Tages ihr Jug…"
+        },
+        {
+          "title": "Unterwegs am Polarkreis - Auf dem Kystriksveien in Norwegen",
+          "start": "2026-12-28T05:25:00+01:00",
+          "stop": "2026-12-28T06:20:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Dokumentation folgt dem Kystriksveien im Norden Norwegens über den Polarkreis Richtung Süden. Die Provinzstraße Fv17 windet sich von…"
+        },
+        {
+          "title": "Koala, Wombat & Co.",
+          "start": "2026-12-28T06:20:00+01:00",
+          "stop": "2026-12-28T07:00:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Nach den verheerenden Bränden in Australien haben die überlebenden Wildtiere einen langen Weg vor sich, bis sie wieder genesen sind. Frei…"
+        },
+        {
+          "title": "Australiens wilde Wälder",
+          "start": "2026-12-28T07:00:00+01:00",
+          "stop": "2026-12-28T07:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Schnabeltiere, Dingos oder Tasmanische Teufel - in Australiens weiten Wäldern leben Tiere, die es nur dort gibt, nirgendwo sonst. Ihre au…"
+        },
+        {
+          "title": "Australiens wilde Küsten",
+          "start": "2026-12-28T07:45:00+01:00",
+          "stop": "2026-12-28T08:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Australien hat mehr als 8.000 Inseln, die sich zu einer ausgedehnten Küstenlinie bilden. Sie ist ein Naturschutzgebiet und das Zuhause fü…"
+        },
+        {
+          "title": "Australiens Wildnis (1/3)",
+          "start": "2026-12-28T08:30:00+01:00",
+          "stop": "2026-12-28T09:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Südküste Australiens wartet mit einer beeindruckenden Artenvielfalt auf: Fast 70 Prozent der hier anzutreffenden Meeresbewohner gibt…"
+        },
+        {
+          "title": "Australiens Wildnis (2/3)",
+          "start": "2026-12-28T09:15:00+01:00",
+          "stop": "2026-12-28T10:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Das tropische Küstengebiet im Norden Australiens bietet unzähligen Meeresbewohnern die ideale Kinderstube und bietet ein sicheres Zuhause…"
+        },
+        {
+          "title": "Australiens Wildnis (3/3)",
+          "start": "2026-12-28T10:00:00+01:00",
+          "stop": "2026-12-28T10:40:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Im Gegensatz zu den kargen Wüsten des westlichen Australiens pulsiert das Leben im Ozean davor: In einer farbenfrohen Umgebung wimmelt es…"
+        },
+        {
+          "title": "Durch die Rote Wüste Westaustraliens - Karijini Nationalpark",
+          "start": "2026-12-28T10:40:00+01:00",
+          "stop": "2026-12-28T11:25:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Der Karijini-Nationalpark ist eine der ältesten Landschaften der Erde. Geologen wollen dort herausfinden, wie und wann erstes Leben auf d…"
+        },
+        {
+          "title": "unterwegs - Australien",
+          "start": "2026-12-28T11:25:00+01:00",
+          "stop": "2026-12-28T12:10:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Unendliche Weiten, eine Millionenstadt und eine Zugfahrt quer durch das Land: Der fünfte Kontinent hat gewaltige Naturerlebnisse und eine…"
+        },
+        {
+          "title": "Legendäre Zugabenteuer: Australiens \"Outback Railway\"",
+          "start": "2026-12-28T12:10:00+01:00",
+          "stop": "2026-12-28T12:50:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Der Ghan durchquert den australischen Kontinent durch das wilde Outback. Sand und Hitze machen dem Wartungsteam auf der 2979 Kilometer la…"
+        },
+        {
+          "title": "Mythos Australien",
+          "start": "2026-12-28T12:50:00+01:00",
+          "stop": "2026-12-28T13:35:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Sydney ist zwar nicht die Hauptstadt Australiens, aber mit fast fünf Millionen Einwohnern die größte Stadt des Kontinents und ein Anziehu…"
+        }
+      ]
+    },
+    {
+      "name": "arte",
+      "programs": [
+        {
+          "title": "Striptease mit Chic! - Der Pariser Nachtclub \"Crazy Horse\"",
+          "start": "2026-12-26T21:47:00+01:00",
+          "stop": "2026-12-26T22:42:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Seit 70 Jahren ist das Crazy Horse ein unumgängliches Wahrzeichen von Paris. Der Ideengeber dahinter war der Dandy Alain Bernardin. Heute…"
+        },
+        {
+          "title": "Vom Cirque du Soleil zum großen Traum: Franco Dragone",
+          "start": "2026-12-26T22:42:00+01:00",
+          "stop": "2026-12-26T23:37:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Über 40 Jahre lang verzauberte er das Publikum mit seinen märchenhaften Shows. Die Dokumentation blickt zurück auf die Laufbahn des große…"
+        },
+        {
+          "title": "Martynas Rimeikis: Coppélia",
+          "start": "2026-12-26T23:37:00+01:00",
+          "stop": "2026-12-27T01:07:00+01:00",
+          "category": "Musik",
+          "desc": "Coppélias Schönheit hat Swanildas Verlobten den Kopf verdreht. Doch die Schöne ist nur eine Puppe ... Anlässlich des hundertjährigen Jubi…"
+        },
+        {
+          "title": "Coppelia",
+          "start": "2026-12-27T01:07:00+01:00",
+          "stop": "2026-12-27T02:24:00+01:00",
+          "category": "Kinder",
+          "desc": "Als der zwielichtige Schönheitschirurg Dr. Coppelius in einem Städtchen auftaucht, erlischt nach und nach die Lebensfreude der Einwohner.…"
+        },
+        {
+          "title": "500 Jahre Bayerisches Staatsorchester",
+          "start": "2026-12-27T02:24:00+01:00",
+          "stop": "2026-12-27T03:18:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Zum 500. Geburtstag des Bayerischen Staatsorchesters fängt die Hommage das Besondere dieses Klangkörpers ein. Neben exklusiven Interviews…"
+        },
+        {
+          "title": "Der Pudel",
+          "start": "2026-12-27T03:18:00+01:00",
+          "stop": "2026-12-27T04:03:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Der Pudel spaltet schon lange die Gemüter der Menschen. Von den einen wird er seit Jahrzehnten geschätzt und geliebt, von anderen beläche…"
+        },
+        {
+          "title": "28 Minuten",
+          "start": "2026-12-27T04:03:00+01:00",
+          "stop": "2026-12-27T05:25:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Das Kulturmagazin nimmt ein aktuelles Thema aus Politik oder Wirtschaft unter die Lupe."
+        },
+        {
+          "title": "Auf der Jagd nach Dino-Fossilien",
+          "start": "2026-12-27T05:25:00+01:00",
+          "stop": "2026-12-27T06:55:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Auf internationalen Märkten erzielen Dinosaurierfossilien Preise in Millionenhöhe. Der Film verfolgt die Reise der Fossilien von ihrer En…"
+        },
+        {
+          "title": "Wasserpioniere",
+          "start": "2026-12-27T06:55:00+01:00",
+          "stop": "2026-12-27T07:25:00+01:00",
+          "category": "Dokumentation",
+          "desc": "In der Lagune von Ghar el-Melh bauen tunesische Landwirte Gemüse im Sand an – dank des natürlichen Wasserkreislaufs. Doch der touristisch…"
+        },
+        {
+          "title": "Neapel - Stadt der Künste",
+          "start": "2026-12-27T07:25:00+01:00",
+          "stop": "2026-12-27T08:20:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Neapel blüht wegen der spektakulären Stadtlandschaft mit Hafen und Vesuv. Außerdem bietet die Stadt Klassisches aus der Römerzeit, Spekta…"
+        },
+        {
+          "title": "Die geheimnisvollen Krater der Arktis",
+          "start": "2026-12-27T08:20:00+01:00",
+          "stop": "2026-12-27T09:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "In der sibirischen Tundra entstehen bei Explosionen große Krater, und auf einem See in Alaska schwimmen Blasen aus entzündbarem Gas: Meth…"
+        },
+        {
+          "title": "Guyana - Der Weg des Jaguars",
+          "start": "2026-12-27T09:15:00+01:00",
+          "stop": "2026-12-27T10:10:00+01:00",
+          "category": "Reisen",
+          "desc": "Im Regenwald Guyanas ist ein junger Jaguar auf der Suche nach einem eigenen Revier. Entlang des Essequibo lauern ihm Gefahren. Kaimane, A…"
+        },
+        {
+          "title": "Australiens Schlangen - Giftig und gefährlich",
+          "start": "2026-12-27T10:10:00+01:00",
+          "stop": "2026-12-27T11:05:00+01:00",
+          "category": "Reisen",
+          "desc": "Australische Schlangen haben sich über Millionen von Jahren auf erstaunliche Weise an ihren Lebensraum angepasst. Auf einem der Kontinent…"
+        },
+        {
+          "title": "Afrikas Schlangen - Giftig und gefährlich",
+          "start": "2026-12-27T11:05:00+01:00",
+          "stop": "2026-12-27T11:55:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Um sich an die extremen Umgebungen Afrikas anzupassen, haben Schlangen einfallsreiche Verhaltensweisen und vielfältige Jagdmethoden entwi…"
+        },
+        {
+          "title": "Afrika von oben",
+          "start": "2026-12-27T11:55:00+01:00",
+          "stop": "2026-12-27T13:30:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Afrika begeistert von oben mit einer einzigartigen Tierwelt in wunderschönen und extremen Lebensräumen, aber auch mit atemberaubenden Ing…"
+        },
+        {
+          "title": "Shakespeare in Love",
+          "start": "2026-12-27T13:30:00+01:00",
+          "stop": "2026-12-27T15:25:00+01:00",
+          "category": "Komödie",
+          "desc": "William Shakespeare ist in Schwierigkeiten: Der Poet hat aus Geldnot gleich mehreren Theatern in London neue Stücke versprochen, aber die…"
+        },
+        {
+          "title": "Michael Jackson's This Is It",
+          "start": "2026-12-27T15:25:00+01:00",
+          "stop": "2026-12-27T17:10:00+01:00",
+          "category": "Dokumentation",
+          "desc": "\"Michael Jackson's This Is It\" wird allen Jackson-Fans und Musikliebhabern auf der ganzen Welt einen seltenen Blick hinter die Kulissen g…"
+        },
+        {
+          "title": "Die Wiener Staatsoper",
+          "start": "2026-12-27T17:10:00+01:00",
+          "stop": "2026-12-27T18:05:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Dokumentation von Erik Etschel nähert sich der Wiener Staatsoper als lebendigem, sozialem Organismus: einem Ort, an dem sich Kunst, H…"
+        },
+        {
+          "title": "Walzer- und Operettenabend in Triest",
+          "start": "2026-12-27T18:05:00+01:00",
+          "stop": "2026-12-27T18:50:00+01:00",
+          "category": "Musik",
+          "desc": "Der österreichisch-ungarische Komponist Franz Lehár war der jüngste Militär-Kapellmeister der k.-u.-k.-Armee und lebte in seiner Jugend e…"
+        },
+        {
+          "title": "Zu Tisch",
+          "start": "2026-12-27T18:50:00+01:00",
+          "stop": "2026-12-27T19:20:00+01:00",
+          "category": "Kochen",
+          "desc": "Wenn im Herbst geerntet wird, beginnt für Claudia Dollinger die Zeit des Fermentierens. Viele frische Produkte lassen sich einlegen und h…"
+        },
+        {
+          "title": "ARTE Journal",
+          "start": "2026-12-27T19:20:00+01:00",
+          "stop": "2026-12-27T19:40:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die Nachrichtensendung bereitet täglich das aktuelle Tagesgeschehen auf."
+        },
+        {
+          "title": "Italien, meine Liebe (3/5)",
+          "start": "2026-12-27T19:40:00+01:00",
+          "stop": "2026-12-27T20:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Sardinien ist die zweitgrößte Insel Italiens und vor allem berühmt für ihre Traumstrände. Die Langustenfischer sind leidenschaftliche Geg…"
+        },
+        {
+          "title": "Der Untergang des römischen Reiches",
+          "start": "2026-12-27T20:15:00+01:00",
+          "stop": "2026-12-27T23:10:00+01:00",
+          "category": "Drama",
+          "desc": "Im Jahr 180 nach Christus hat Kaiser Marcus Aurelius das Römische Reich zum mächtigsten Imperium gemacht. Um seine große Vision von einem…"
+        },
+        {
+          "title": "Sophia Loren",
+          "start": "2026-12-27T23:10:00+01:00",
+          "stop": "2026-12-28T00:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Sophia Loren prägt mit ihrer Schönheit und ihren facettenreichen Rollen eine ganze Epoche. Ihr Talent und ihre Hartnäckigkeit bringen sie…"
+        },
+        {
+          "title": "Benjamin Britten: Ein Sommernachtstraum",
+          "start": "2026-12-28T00:00:00+01:00",
+          "stop": "2026-12-28T02:45:00+01:00",
+          "category": "Musik",
+          "desc": "Benjamin Brittens 1960 komponierte Oper Ein Sommernachtstraum verbindet die Traumwelt des Komponisten mit der Welt der Kindheit. Nach Wil…"
+        },
+        {
+          "title": "Hinter den Fassaden",
+          "start": "2026-12-28T02:45:00+01:00",
+          "stop": "2026-12-28T05:02:00+01:00",
+          "category": "Drama",
+          "desc": "Aus Angst wegen Steuerschulden ins Gefängnis zu müssen, beginnt Stergios, ein griechischer Fischer, Geflüchtete über einen Grenzsee nach…"
+        },
+        {
+          "title": "Zu Tisch",
+          "start": "2026-12-28T05:02:00+01:00",
+          "stop": "2026-12-28T05:30:00+01:00",
+          "category": "Kochen",
+          "desc": "In dem Örtchen La Orotava auf Teneriffa wird das katholische Fronleichnamsfest besonders aufwendig gefeiert. Hunderte Freiwillige gestalt…"
+        },
+        {
+          "title": "Zu Tisch",
+          "start": "2026-12-28T05:30:00+01:00",
+          "stop": "2026-12-28T05:57:00+01:00",
+          "category": "Kochen",
+          "desc": "Moore bedecken knapp fünf Prozent der Gesamtfläche Lettlands. Sie sind äußerst klimafreundlich und beherbergen eine Vielzahl besonderer P…"
+        },
+        {
+          "title": "Metamorphosen - Die Wildnis kehrt zurück",
+          "start": "2026-12-28T05:57:00+01:00",
+          "stop": "2026-12-28T06:50:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Nach dem Ende des Braunkohleabbaus in der ostdeutschen Lausitz wurden riesige Brachflächen frei, in denen Lebensräume seltener Pflanzen-…"
+        },
+        {
+          "title": "Zu Tisch mit Lucie - Kitchen Hacks",
+          "start": "2026-12-28T06:50:00+01:00",
+          "stop": "2026-12-28T07:22:00+01:00",
+          "category": "Kochen",
+          "desc": "Dieser kulinarische Reiseführer geht dahin, wo die europäische Kochkunst ihre Wurzeln hat. Es geht in die Regionen, in denen bis heute zu…"
+        },
+        {
+          "title": "Stadt Land Kunst",
+          "start": "2026-12-28T07:22:00+01:00",
+          "stop": "2026-12-28T08:08:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Themen sind \"Siebenbürgen: Ikonen hinter Glas\" und \"Schweiz: Patricks Butterzopf\"."
+        },
+        {
+          "title": "Stadt Land Kunst Spezial",
+          "start": "2026-12-28T08:08:00+01:00",
+          "stop": "2026-12-28T08:55:00+01:00",
+          "category": "Dokumentation",
+          "desc": "(1): Das Jamaika von Russell Banks (2): Jamaika: Es war einmal der Rastafarianismus (3): Jamaika: Barringtons Süßkartoffelpudding mit Kok…"
+        },
+        {
+          "title": "Petersdom",
+          "start": "2026-12-28T08:55:00+01:00",
+          "stop": "2026-12-28T10:26:00+01:00",
+          "category": "Drama",
+          "desc": "Vor 400 Jahren wurde der Petersdom geweiht. Am wichtigsten Sakralbau der katholischen Kirche arbeiteten nicht nur die berühmtesten Archit…"
+        },
+        {
+          "title": "Vatikanstadt. Ein Hauch von Ewigkeit",
+          "start": "2026-12-28T10:26:00+01:00",
+          "stop": "2026-12-28T11:58:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Wissenschaftler und Historiker entziffern das architektonische Erbgut des Vatikans wie Restaurierungen, archäologische Ausgrabungen, geöf…"
+        },
+        {
+          "title": "Küchen der Welt",
+          "start": "2026-12-28T11:58:00+01:00",
+          "stop": "2026-12-28T12:28:00+01:00",
+          "category": "Kochen",
+          "desc": "Für ein gelungenes Ragù alla Bolognese sind einige Regeln zu beachten. Als Beilage gibt es zum Beispiel traditionell Tagliatelle und kein…"
+        },
+        {
+          "title": "Stadt Land Kunst",
+          "start": "2026-12-28T12:28:00+01:00",
+          "stop": "2026-12-28T13:13:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Unter anderem werden folgende Themen beleuchtet: \"Frankreich: Albert Dubout, der Karikaturist der kleinen Leute."
+        }
+      ]
+    },
+    {
+      "name": "RTL",
+      "programs": [
+        {
+          "title": "Wer wird Millionär? Das Weihnachts-Special",
+          "start": "2026-12-26T20:15:00+01:00",
+          "stop": "2026-12-27T00:00:00+01:00",
+          "category": "Show",
+          "desc": "Acht Kandidaten kämpfen in der Weihnachtsausgabe von \"Wer wird Millionär\" um den Gewinn von einer Million Euro, wobei jeder Teilnehmer, d…"
+        },
+        {
+          "title": "Santa Clause 2 - Eine noch schönere Bescherung",
+          "start": "2026-12-27T00:00:00+01:00",
+          "stop": "2026-12-27T02:00:00+01:00",
+          "category": "Comedy",
+          "desc": "Während sich Santa Clause auf der Erde um seinen pubertierenden Sohn kümmert und eine Frau zum Heiraten sucht, geht am Nordpol alles drun…"
+        },
+        {
+          "title": "Peppermint - Angel of Vengeance",
+          "start": "2026-12-27T02:00:00+01:00",
+          "stop": "2026-12-27T03:40:00+01:00",
+          "category": "Action",
+          "desc": "Nach einem Überfall, bei dem ihre Familie getötet wird, liegt Riley North im Koma. Wiedererwacht, muss sie feststellen, dass von Polizei…"
+        },
+        {
+          "title": "Nächster Halt: Weihnachten",
+          "start": "2026-12-27T03:40:00+01:00",
+          "stop": "2026-12-27T05:15:00+01:00",
+          "category": "Fantasy",
+          "desc": "Angie fährt mit dem Zug nach Hause, um Weihnachten mit ihrer Familie zu verbringen, und findet sich unerklärlicherweise zehn Jahre in der…"
+        },
+        {
+          "title": "Der Blaulicht Report",
+          "start": "2026-12-27T05:15:00+01:00",
+          "stop": "2026-12-27T05:35:00+01:00",
+          "category": "Krimi",
+          "desc": "Ob Raubüberfall, Brandstiftung oder hilflose Personen - die Arbeit von Polizisten, Notärzten und Rettungssanitätern erfordert nicht nur S…"
+        },
+        {
+          "title": "The Christmas Chalet - Romanze im Schnee",
+          "start": "2026-12-27T05:35:00+01:00",
+          "stop": "2026-12-27T07:15:00+01:00",
+          "category": "Comedy",
+          "desc": "Lex, die frühere Star-Moderatorin, möchte die Feiertage in einem erstklassigen Cottage verbringen, das jedoch ausgebucht ist. Sie nimmt e…"
+        },
+        {
+          "title": "Das Wunder von Manhattan",
+          "start": "2026-12-27T07:15:00+01:00",
+          "stop": "2026-12-27T09:15:00+01:00",
+          "category": "Kinder",
+          "desc": "Der eigentlich engagierte Weihnachtsmann fällt in einem Kaufhaus aus. Da springt Kriss Kringle spontan ein. Der aber stellt eine unglaubl…"
+        },
+        {
+          "title": "Santa Clause 3 - Eine frostige Bescherung",
+          "start": "2026-12-27T09:15:00+01:00",
+          "stop": "2026-12-27T11:00:00+01:00",
+          "category": "Comedy",
+          "desc": "Santa Clauses Frau Carol erwartet ihr erstes gemeinsames Kind. Um ihr eine Freude zu machen, lädt Santa seine Schwiegereltern ein. Die dü…"
+        },
+        {
+          "title": "Ice Age - Eine coole Bescherung",
+          "start": "2026-12-27T11:00:00+01:00",
+          "stop": "2026-12-27T11:20:00+01:00",
+          "category": "Animation",
+          "desc": "Bei den Vorbereitungen für das Weihnachtsfest zerstört Sid versehentlich Mannis Lieblingsdekoration. Um trotzdem vom Weihnachtsmann noch…"
+        },
+        {
+          "title": "Vaiana",
+          "start": "2026-12-27T11:20:00+01:00",
+          "stop": "2026-12-27T13:15:00+01:00",
+          "category": "Animation",
+          "desc": "Die junge Vaiana ist die Tochter des Stammeshäuptlings einer polynesischen Insel. Als die Fischer ihrer Heimat keine Fische mehr fangen,…"
+        },
+        {
+          "title": "Rapunzel - Neu verföhnt",
+          "start": "2026-12-27T13:15:00+01:00",
+          "stop": "2026-12-27T15:05:00+01:00",
+          "category": "Animation",
+          "desc": "Weil sie durch Rapunzels Haar ewige Jugend erlangen möchte, raubt die böse Hexe Gothel die Königstochter aus dem Schloss und zieht sie ab…"
+        },
+        {
+          "title": "Die Eiskönigin - Völlig unverfroren",
+          "start": "2026-12-27T15:05:00+01:00",
+          "stop": "2026-12-27T16:55:00+01:00",
+          "category": "Animation",
+          "desc": "Die mutige und ziemlich tollpatschige Prinzessin Anna begibt sich gemeinsam mit Kristoff und dem Rentier Sven auf die abenteuerliche Such…"
+        },
+        {
+          "title": "Die Eiskönigin 2",
+          "start": "2026-12-27T16:55:00+01:00",
+          "stop": "2026-12-27T18:45:00+01:00",
+          "category": "Animation",
+          "desc": "Elsa und ihre Freunde reisen in den verzauberten Norden, um die Wahrheit über ihre magischen Kräfte und die Vergangenheit Arendelles zu e…"
+        },
+        {
+          "title": "RTL Aktuell",
+          "start": "2026-12-27T18:45:00+01:00",
+          "stop": "2026-12-27T19:00:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Nachrichten und Sport bei RTL."
+        },
+        {
+          "title": "NFL LIVE",
+          "start": "2026-12-27T19:00:00+01:00",
+          "stop": "2026-12-27T22:25:00+01:00",
+          "category": "Sport",
+          "desc": "RTL und NITRO übertragen jeden Sonntag mindestens zwei Live-Spiele der NFL Regular Season, ergänzt durch Night Games und die gesamte Game…"
+        },
+        {
+          "title": "NFL LIVE",
+          "start": "2026-12-27T22:25:00+01:00",
+          "stop": "2026-12-28T02:00:00+01:00",
+          "category": "Sport",
+          "desc": "RTL und NITRO übertragen jeden Sonntag mindestens zwei Live-Spiele der NFL Regular Season, ergänzt durch Night Games und die gesamte Game…"
+        },
+        {
+          "title": "NFL LIVE",
+          "start": "2026-12-28T02:00:00+01:00",
+          "stop": "2026-12-28T05:25:00+01:00",
+          "category": "Sport",
+          "desc": "Sunday Night Football bietet wöchentlich packende NFL-Duelle unter Flutlicht. Ambitionierte Teams liefern sich intensive Spiele, bei dene…"
+        },
+        {
+          "title": "Der Blaulicht Report",
+          "start": "2026-12-28T05:25:00+01:00",
+          "stop": "2026-12-28T05:30:00+01:00",
+          "category": "Krimi",
+          "desc": "Ob Raubüberfall, Brandstiftung oder hilflose Personen - die Arbeit von Polizisten, Notärzten und Rettungssanitätern erfordert nicht nur S…"
+        },
+        {
+          "title": "Der Blaulicht Report",
+          "start": "2026-12-28T05:30:00+01:00",
+          "stop": "2026-12-28T06:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Ob Raubüberfall, Brandstiftung oder hilflose Personen - die Arbeit von Polizisten, Notärzten und Rettungssanitätern erfordert nicht nur S…"
+        },
+        {
+          "title": "Deutschland am Morgen",
+          "start": "2026-12-28T06:00:00+01:00",
+          "stop": "2026-12-28T09:00:00+01:00",
+          "category": "Magazin",
+          "desc": "Das Nachrichtenmagazin \"Deutschland am Morgen\" von RTL und ntv begleitet Zuschauer täglich mit verständlich eingeordneten Themen aus Poli…"
+        },
+        {
+          "title": "Gute Zeiten, schlechte Zeiten",
+          "start": "2026-12-28T09:00:00+01:00",
+          "stop": "2026-12-28T09:30:00+01:00",
+          "category": "Soap",
+          "desc": "Katrin Flemming lässt ihre Geschäftspartner überprüfen, während Jo Gerner die Staatsanwaltschaft mit belastenden Informationen über Richa…"
+        },
+        {
+          "title": "Ulrich Wetzel - Das Jugendgericht",
+          "start": "2026-12-28T09:30:00+01:00",
+          "stop": "2026-12-28T10:00:00+01:00",
+          "category": "Reality",
+          "desc": "Lea Petri wird beschuldigt, ihren Nachbarn Werner Korz betäubt, gefesselt und bestohlen zu haben, um mit seiner Bankkarte Geld für einen…"
+        },
+        {
+          "title": "Ulrich Wetzel - Das Strafgericht",
+          "start": "2026-12-28T10:00:00+01:00",
+          "stop": "2026-12-28T11:00:00+01:00",
+          "category": "Reality",
+          "desc": "Wiebke Fiedler terrorisiert die Nachbarschaft mit Eurodance-Musik, woraufhin Eros Schmidt angeblich ihre Musikanlage zerstört und sie nie…"
+        },
+        {
+          "title": "Barbara Salesch - Das Strafgericht",
+          "start": "2026-12-28T11:00:00+01:00",
+          "stop": "2026-12-28T12:00:00+01:00",
+          "category": "Reality",
+          "desc": "Schützenkönig Frank wird beschuldigt, seine Konkurrentin Anna angefahren und liegengelassen zu haben. Doch wer lügt in diesem Fall und we…"
+        },
+        {
+          "title": "Punkt 12 - Das RTL-Mittagsjournal",
+          "start": "2026-12-28T12:00:00+01:00",
+          "stop": "2026-12-28T15:00:00+01:00",
+          "category": "Magazin",
+          "desc": "Aktuelle Informationen, Servicethemen, jede Menge Lifestyle und das Neueste aus der Welt der Prominenten. Darüber hinaus gibt es täglich…"
+        }
+      ]
+    },
+    {
+      "name": "Sat.1",
+      "programs": [
+        {
+          "title": "Wicked: Teil 1",
+          "start": "2026-12-26T20:14:00+01:00",
+          "stop": "2026-12-26T23:41:00+01:00",
+          "category": "Musik",
+          "desc": "Im Land von Oz lebt die junge Elphaba. Durch ihre grüne Haut unterscheidet sie sich von den anderen Kindern und wird oft ausgelacht. Als…"
+        },
+        {
+          "title": "Die Insel der besonderen Kinder",
+          "start": "2026-12-26T23:41:00+01:00",
+          "stop": "2026-12-27T02:00:00+01:00",
+          "category": "Fantasy",
+          "desc": "Als der Großvater des 16-jährigen Jacob von einem geheimnisvollen Wesen getötet wird, will der Junge der Sache auf den Grund gehen und re…"
+        },
+        {
+          "title": "From Hell",
+          "start": "2026-12-27T02:00:00+01:00",
+          "stop": "2026-12-27T03:57:00+01:00",
+          "category": "Thriller",
+          "desc": "Der Polizeiinspektor Frederick Abberline lebt Ende des 19. Jahrhunderts in London. Er verlor seine Ehefrau und sein Kind und konsumiert O…"
+        },
+        {
+          "title": "Trolls - Gemeinsam Stark",
+          "start": "2026-12-27T03:57:00+01:00",
+          "stop": "2026-12-27T05:17:00+01:00",
+          "category": "Animation",
+          "desc": "Branch lebt in einer glücklichen Beziehung mit Poppy, als plötzlich seine Brüder bei ihm auftauchen. Sie wollen ihre alte Boyband wiedera…"
+        },
+        {
+          "title": "Auf Streife Spezial - Vermisst!",
+          "start": "2026-12-27T05:17:00+01:00",
+          "stop": "2026-12-27T06:04:00+01:00",
+          "category": "Reality",
+          "desc": "Nach Feierabend meldet eine Mutter ihre 17-jährige Tochter als vermisst. Die Polizisten erklären der Mutter, dass sie in der Nacht zuvor…"
+        },
+        {
+          "title": "Auf Streife - Berlin",
+          "start": "2026-12-27T06:04:00+01:00",
+          "stop": "2026-12-27T07:01:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein Spanner soll ein Paar beim Sex im Auto gefilmt haben und ist geflohen. Die Beamten entdecken eine verwirrte Frau, die ein Hundehalsba…"
+        },
+        {
+          "title": "Auf Streife - Berlin",
+          "start": "2026-12-27T07:01:00+01:00",
+          "stop": "2026-12-27T07:58:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein unbekannter Täter hat einen Hund in einem Müllcontainer für Altpapier ausgesetzt. An einer schlecht beleuchteten Baustelle hat eine F…"
+        },
+        {
+          "title": "Auf Streife - Berlin",
+          "start": "2026-12-27T07:58:00+01:00",
+          "stop": "2026-12-27T08:59:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein Spätkauf wurde überfallen und ein Mann wurde auf einem Spielplatz angekettet. Er behauptet, zwei Polizisten hätten ihn überfallen. Ei…"
+        },
+        {
+          "title": "SAT.1-Frühstücksfernsehen am Sonntag",
+          "start": "2026-12-27T08:59:00+01:00",
+          "stop": "2026-12-27T12:02:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Das Magazin sendet jetzt auch am Sonntag mit dem altbewährten Team und zeigt die Wochenhighlights."
+        },
+        {
+          "title": "Der SAT.1-Fertiggerichte-Check! Hausmannskost in fünf Minuten",
+          "start": "2026-12-27T12:02:00+01:00",
+          "stop": "2026-12-27T14:07:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Stefano Zarrella will testen, wie gut die beliebtesten Fertiggerichte wirklich sind."
+        },
+        {
+          "title": "Die Insel der besonderen Kinder",
+          "start": "2026-12-27T14:07:00+01:00",
+          "stop": "2026-12-27T16:44:00+01:00",
+          "category": "Fantasy",
+          "desc": "Als der Großvater des 16-jährigen Jacob von einem geheimnisvollen Wesen getötet wird, will der Junge der Sache auf den Grund gehen und re…"
+        },
+        {
+          "title": "Percy Jackson - Diebe im Olymp",
+          "start": "2026-12-27T16:44:00+01:00",
+          "stop": "2026-12-27T18:53:00+01:00",
+          "category": "Kinder",
+          "desc": "Der 17-jährige Schüler Percy Jackson erfährt, dass er der Sohn des griechischen Gottes Poseidon ist. Er schwebt in großer Gefahr: Poseido…"
+        },
+        {
+          "title": "Julia Leischik sucht: Bitte melde dich",
+          "start": "2026-12-27T18:53:00+01:00",
+          "stop": "2026-12-27T19:56:00+01:00",
+          "category": "Reality",
+          "desc": "Klaus erfährt nach Jahrzehnten von der Existenz seiner zur Adoption freigegebenen Brüder. Ein Bruder aus Dänemark liefert Hinweise auf ei…"
+        },
+        {
+          "title": "SAT.1 :newstime",
+          "start": "2026-12-27T19:56:00+01:00",
+          "stop": "2026-12-27T20:14:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die Sendung berichtet über aktuelle Nachrichten und interessante Ereignisse aus aller Welt."
+        },
+        {
+          "title": "Independence Day",
+          "start": "2026-12-27T20:14:00+01:00",
+          "stop": "2026-12-27T23:26:00+01:00",
+          "category": "ScienceFiction",
+          "desc": "Eine Flotte gigantischer Raumschiffe bedroht die Erde und plant ihre Zerstörung. US-Präsident Thomas J. Whitmore bläst zum Angriff. Am Un…"
+        },
+        {
+          "title": "Starship Troopers",
+          "start": "2026-12-27T23:26:00+01:00",
+          "stop": "2026-12-28T01:45:00+01:00",
+          "category": "ScienceFiction",
+          "desc": "Die Menschheit wird von einer außerirdischen Insektenspezies bedroht. Das Militär will die Kreaturen auf ihrem Heimatplaneten Klendathu a…"
+        },
+        {
+          "title": "Ride Along: Next Level Miami",
+          "start": "2026-12-28T01:45:00+01:00",
+          "stop": "2026-12-28T03:26:00+01:00",
+          "category": "Comedy",
+          "desc": "Die bald verschwägerten Polizei-Kollegen James und Ben müssen einen neuen, aufregenden Fall in Miami lösen. Dort sollen sie einen bekannt…"
+        },
+        {
+          "title": "Gigi & Nate",
+          "start": "2026-12-28T03:26:00+01:00",
+          "stop": "2026-12-28T05:13:00+01:00",
+          "category": "Drama",
+          "desc": "Das Leben eines jungen Mannes wird nach einer Querschnittslähmung komplett auf den Kopf gestellt. Sämtliche Therapieversuche stocken, bis…"
+        },
+        {
+          "title": "Auf Streife - Die Spezialisten",
+          "start": "2026-12-28T05:13:00+01:00",
+          "stop": "2026-12-28T05:28:00+01:00",
+          "category": "Reality",
+          "desc": "Während der Renovierungsarbeiten einer Familie an ihrem Haus verschlechtert sich zusehends ihr Gesundheitszustand. Und ein erfolgreicher…"
+        },
+        {
+          "title": "SAT.1-Frühstücksfernsehen",
+          "start": "2026-12-28T05:28:00+01:00",
+          "stop": "2026-12-28T09:59:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die Moderatoren berichten über topaktuelle Themen aus den Bereichen Politik, Wirtschaft, Gesellschaft sowie Kultur. Außerdem werden zahlr…"
+        },
+        {
+          "title": "Richter Alexander Hold",
+          "start": "2026-12-28T09:59:00+01:00",
+          "stop": "2026-12-28T10:59:00+01:00",
+          "category": "Reality",
+          "desc": "Stefanie Frey wird beschuldigt, aus Habgier einen wohlhabenden Landwirt getötet zu haben. Kurz vor der Tat hatte sie herausgefunden, dass…"
+        },
+        {
+          "title": "Richter Alexander Hold",
+          "start": "2026-12-28T10:59:00+01:00",
+          "stop": "2026-12-28T12:00:00+01:00",
+          "category": "Reality",
+          "desc": "Der Angeklagte Robert Bloch soll an Heiligabend als Weihnachtsmann eine Familie ausgeraubt haben. Er hatte sich von einer Weihnachtsmann-…"
+        },
+        {
+          "title": "Richter Alexander Hold",
+          "start": "2026-12-28T12:00:00+01:00",
+          "stop": "2026-12-28T13:01:00+01:00",
+          "category": "Reality",
+          "desc": "Marlies Lechner wird beschuldigt, ihren Ehemann töten zu wollen und es auch schon versucht zu haben. Allerdings kann niemand genau sagen,…"
+        },
+        {
+          "title": "Richter Alexander Hold",
+          "start": "2026-12-28T13:01:00+01:00",
+          "stop": "2026-12-28T14:00:00+01:00",
+          "category": "Reality",
+          "desc": "Mutter Chiara wird beschuldigt, einen Supermarktleiter niedergeschlagen zu haben, da er sie beim Stehlen von abgelaufenen Lebensmitteln i…"
+        }
+      ]
+    },
+    {
+      "name": "VOX",
+      "programs": [
+        {
+          "title": "Der Teufel trägt Prada",
+          "start": "2026-12-26T20:15:00+01:00",
+          "stop": "2026-12-26T22:15:00+01:00",
+          "category": "Komödie",
+          "desc": "Die graue Maus Andy Sachs nimmt nach der Uni einen Job als Assistentin bei einem Fashion-Magazin an - auch wenn Mode nicht gerade ihr Met…"
+        },
+        {
+          "title": "Ein Chef zum Verlieben",
+          "start": "2026-12-26T22:15:00+01:00",
+          "stop": "2026-12-27T00:00:00+01:00",
+          "category": "Komödie",
+          "desc": "Die Aktivistin Lucy Kelson nimmt einen Job bei Immobilienhai George Wade an, um dessen Untaten schon im Keim ersticken zu können. Doch al…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-27T00:00:00+01:00",
+          "stop": "2026-12-27T00:55:00+01:00",
+          "category": "Dokumentation",
+          "desc": "An einer wenig befahrenen Autobahnzufahrt wurde die Leiche einer Schülerin aus Kalifornien gefunden. Auf der Kleidung des Mädchens entdec…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-27T00:55:00+01:00",
+          "stop": "2026-12-27T01:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Colorado, 1960: Der reiche Erbe Adolph Coors verschwindet spurlos. Seine Frau erhält eine Lösegeldforderung: Der Kidnapper fordert 500.00…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-27T01:45:00+01:00",
+          "stop": "2026-12-27T02:35:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Eine junge Frau wurde ermordet. Sie sollte vor Gericht gegen einen Mann aussagen sollte, den sie eines sexuellen Übergriffs beschuldigt h…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-27T02:35:00+01:00",
+          "stop": "2026-12-27T03:20:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Eine in ihrer Gemeinde hoch angesehene Krankenschwester kommt bei einem vermeintlichen Verkehrsunfall ums Leben. Die Ermittlungen ergeben…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-27T03:20:00+01:00",
+          "stop": "2026-12-27T04:10:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Das junge Paar Josh Ford und Geney Crutchley kehrt von einem Wochenendausflug nicht zurück. Die Polizei findet heraus, dass Josh und Gene…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-27T04:10:00+01:00",
+          "stop": "2026-12-27T04:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die 19-jährige Heather Stigliano wird in ihrem Apartment erdrosselt aufgefunden. Ihr Körper weist zahlreiche Verletzungen auf. Obwohl es…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-27T04:30:00+01:00",
+          "stop": "2026-12-27T05:20:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Eine sexuelle Begegnung mündet in einem Desaster - dank modernster forensischer Methoden kommen die Ermittler dem Täter bald auf die Spur…"
+        },
+        {
+          "title": "CSI: New York",
+          "start": "2026-12-27T05:20:00+01:00",
+          "stop": "2026-12-27T05:35:00+01:00",
+          "category": "Krimi",
+          "desc": "In einer Gasse liegt die Leiche eines Mannes. Die Obduktion ergibt, dass das Opfer von einem Auto langsam überrollt und dann in Brand ges…"
+        },
+        {
+          "title": "Ein Junge namens Weihnacht",
+          "start": "2026-12-27T05:35:00+01:00",
+          "stop": "2026-12-27T06:00:00+01:00",
+          "category": "Kinder",
+          "desc": "Der Junge Nikolas begibt sich in Begleitung der zahmen Maus Miika auf eine Reise in Richtung Nordpol. Unterwegs begegnet er Trollen, Wich…"
+        },
+        {
+          "title": "CSI: New York",
+          "start": "2026-12-27T06:00:00+01:00",
+          "stop": "2026-12-27T06:45:00+01:00",
+          "category": "Krimi",
+          "desc": "Kirsten Melvoy, Quaterback eines Lingerie-Footballteams wird tot im Whirlpool der Mannschaftskabine gefunden. Der Verdacht fällt zunächst…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2026-12-27T06:45:00+01:00",
+          "stop": "2026-12-27T07:20:00+01:00",
+          "category": "Krimi",
+          "desc": "Lisa Tyler und ihr Freund Holden werden während ihrer Internet-Show entführt. Als Lösegeld fordern die Kidnapper, dass ihre Fans gegen Be…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2026-12-27T07:20:00+01:00",
+          "stop": "2026-12-27T08:20:00+01:00",
+          "category": "Krimi",
+          "desc": "Die reiche Isabel Harrington und ihr Yogalehrer werden ermordet aufgefunden. Die Ermittlungen zeigen, dass der Mordanschlag Isabel galt.…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2026-12-27T08:20:00+01:00",
+          "stop": "2026-12-27T09:15:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Richter Layton will mit einem Bekannten ein historisches Duell nachspielen. Dabei wird der Richter wirklich erschossen - allerdings n…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2026-12-27T09:15:00+01:00",
+          "stop": "2026-12-27T10:05:00+01:00",
+          "category": "Krimi",
+          "desc": "Der erzkonservative Pfarrer Riggins befindet sich mit dem Kirchenkritiker Dr. Corliss auf einer Vortragsreihe. Eines Abends wird die Frau…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2026-12-27T10:05:00+01:00",
+          "stop": "2026-12-27T11:05:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Sohn eines Richters wird vor dem Gerichtsgebäude erschossen, in dem sein Vater arbeitet. Dieser hatte kurz zuvor einen Rapper wegen R…"
+        },
+        {
+          "title": "Club der roten Bänder - Die neue Generation",
+          "start": "2026-12-27T11:05:00+01:00",
+          "stop": "2026-12-27T11:55:00+01:00",
+          "category": "Drama",
+          "desc": "Yannik verliert durch einen Unfall sein Augenlicht und erfährt im Albertus Klinikum von einem Hirntumor. Dort begegnet er Charlie, Elias…"
+        },
+        {
+          "title": "Club der roten Bänder - Die neue Generation",
+          "start": "2026-12-27T11:55:00+01:00",
+          "stop": "2026-12-27T13:00:00+01:00",
+          "category": "Drama",
+          "desc": "Yannik muss sich einer schweren Diagnose stellen, während Philipp, sein früherer Mobber, ins Klinikum kommt. Nora wird nach ihrer Chemoth…"
+        },
+        {
+          "title": "Club der roten Bänder - Die neue Generation",
+          "start": "2026-12-27T13:00:00+01:00",
+          "stop": "2026-12-27T14:00:00+01:00",
+          "category": "Drama",
+          "desc": "Elias wird 18 Jahre alt und trifft eine Entscheidung, die seine Freunde erschüttert. Yannik gewöhnt sich an seinen neuen Alltag, Charlie…"
+        },
+        {
+          "title": "Club der roten Bänder - Die neue Generation",
+          "start": "2026-12-27T14:00:00+01:00",
+          "stop": "2026-12-27T15:00:00+01:00",
+          "category": "Drama",
+          "desc": "Noras Leukämie verschlimmert sich, was eine intensivere Behandlung erfordert. Während sie und Yannik sich näherkommen, stützen sich Elias…"
+        },
+        {
+          "title": "Club der roten Bänder - Die neue Generation",
+          "start": "2026-12-27T15:00:00+01:00",
+          "stop": "2026-12-27T16:00:00+01:00",
+          "category": "Drama",
+          "desc": "Yannik steht vor einer weiteren Operation und hat Angst vor den Folgen. Nora setzt sich mit dem Tod auseinander, während Charlie die Kont…"
+        },
+        {
+          "title": "Club der roten Bänder - Die neue Generation",
+          "start": "2026-12-27T16:00:00+01:00",
+          "stop": "2026-12-27T17:00:00+01:00",
+          "category": "Drama",
+          "desc": "Charlie verarbeitet die Auswirkungen ihrer manischen Episode, während Yannik sich einer wichtigen Operation stellen muss. Elias trifft ei…"
+        },
+        {
+          "title": "auto mobil - Das VOX Automagazin",
+          "start": "2026-12-27T17:00:00+01:00",
+          "stop": "2026-12-27T18:10:00+01:00",
+          "category": "Auto",
+          "desc": "Das VOX Automagazin, seit 1995 fester Bestandteil des Programms, begrüßt die Zuschauer aus dem \"auto mobil\"-Hauptquartier, der \"Classic R…"
+        },
+        {
+          "title": "Die Autodoktoren auf Mallorca",
+          "start": "2026-12-27T18:10:00+01:00",
+          "stop": "2026-12-27T20:15:00+01:00",
+          "category": "Reality",
+          "desc": "Die Autodoktoren auf Mallorca! Hier helfen sie Auswanderern , deren Autos den Geist aufgegeben haben. Doch statt Sonne satt wartet die In…"
+        },
+        {
+          "title": "Kitchen Impossible",
+          "start": "2026-12-27T20:15:00+01:00",
+          "stop": "2026-12-27T23:40:00+01:00",
+          "category": "Kochen",
+          "desc": "In Staffel 10 treten nicht mehr Tim Mälzer und Max Strohe direkt gegeneinander an, sondern ihre besten Köch:innen. Sebastian Brugger und…"
+        },
+        {
+          "title": "Hot oder Schrott - Die Allestester",
+          "start": "2026-12-27T23:40:00+01:00",
+          "stop": "2026-12-28T00:40:00+01:00",
+          "category": "Ratgeber",
+          "desc": "Prominente Allestester testen mutig Produkte aus aller Welt, darunter skurrile Küchenhelfer, Fahrzeuge und Gadgets. Die Stars müssen ihre…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-28T00:40:00+01:00",
+          "stop": "2026-12-28T01:35:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Beim Ausmessen eines Geländes in Missouri findet der Kartograf Raimo Pitkanen einen menschlichen Schädel. Bei der anschließenden Durchsuc…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-28T01:35:00+01:00",
+          "stop": "2026-12-28T02:25:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die junge Frau eines Arztes erkrankt plötzlich ernsthaft. Eine Analyse ihres Knochenmarks ergibt, dass sie mit Arsen vergiftet wurde. Die…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-28T02:25:00+01:00",
+          "stop": "2026-12-28T03:10:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Bei einem Urlaub mit ihrer Familie wird Florence Unger Opfer eines vermeintlichen Unfalls. Bei der Obduktion entdeckt der Pathologe Hinwe…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-28T03:10:00+01:00",
+          "stop": "2026-12-28T04:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Jessica O'Grady ist verschwunden. Die Polizei verdächtigt Chris Edwards, von dem Jessica schwanger ist. Die Ermittler finden heraus, dass…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-28T04:00:00+01:00",
+          "stop": "2026-12-28T04:50:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die elfjährige Krista Harrison wird als vermisst gemeldet. Eine Woche später findet man ihre Leiche. Die Gerichtsmediziner stellen fest,…"
+        },
+        {
+          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
+          "start": "2026-12-28T04:50:00+01:00",
+          "stop": "2026-12-28T05:40:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Darrell North, der Manager eines milliardenschweren Bauunternehmens, wurde ermordet. Da es zu seinen Aufgaben gehörte, Mitarbeiter zu ent…"
+        },
+        {
+          "title": "CSI: New York",
+          "start": "2026-12-28T05:40:00+01:00",
+          "stop": "2026-12-28T06:20:00+01:00",
+          "category": "Krimi",
+          "desc": "Kirsten Melvoy, Quaterback eines Lingerie-Footballteams wird tot im Whirlpool der Mannschaftskabine gefunden. Der Verdacht fällt zunächst…"
+        },
+        {
+          "title": "CSI: New York",
+          "start": "2026-12-28T06:20:00+01:00",
+          "stop": "2026-12-28T07:05:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Wagen von Rennlegende Davi Santos explodiert bei einem Sponsorenrennen in Manhattan nach einem Boxenstopp. Er überlebt, wird aber mit…"
+        },
+        {
+          "title": "CSI: New York",
+          "start": "2026-12-28T07:05:00+01:00",
+          "stop": "2026-12-28T07:55:00+01:00",
+          "category": "Krimi",
+          "desc": "Während der Feiern zum St. Patrick's Day werden in New York zwei männliche Leichen gefunden. Einer der Toten war ein Journalist, der sich…"
+        },
+        {
+          "title": "CSI: Den Tätern auf der Spur",
+          "start": "2026-12-28T07:55:00+01:00",
+          "stop": "2026-12-28T08:45:00+01:00",
+          "category": "Krimi",
+          "desc": "Bei einem Unwetter wird in einem Abwasserkanal eine Leiche gefunden. Schnell ist klar, dass das Opfer ein Kanalsurfer war, der vom Hochwa…"
+        },
+        {
+          "title": "CSI: Den Tätern auf der Spur",
+          "start": "2026-12-28T08:45:00+01:00",
+          "stop": "2026-12-28T09:30:00+01:00",
+          "category": "Krimi",
+          "desc": "In einer Hotelsuite wird eine Tote gefunden, deren ganzer Körper rote Punkte aufweist. Es wird befürchtet, dass das Opfer an Ebola gestor…"
+        },
+        {
+          "title": "CSI: Den Tätern auf der Spur",
+          "start": "2026-12-28T09:30:00+01:00",
+          "stop": "2026-12-28T10:25:00+01:00",
+          "category": "Krimi",
+          "desc": "Während eines Klassentreffens, das in einer exklusiven Hotelsuite stattfand, stürmten zwei maskierte, bewaffnete Männer in den Raum und e…"
+        },
+        {
+          "title": "CSI: Den Tätern auf der Spur",
+          "start": "2026-12-28T10:25:00+01:00",
+          "stop": "2026-12-28T11:15:00+01:00",
+          "category": "Krimi",
+          "desc": "Vor Jahren wurde Jason Garbett wegen Mordes an seinem Nachbarn Maxwell Lawson verurteilt. Nun muss Grissom den Fall auf Drängen von Garbe…"
+        },
+        {
+          "title": "CSI: Den Tätern auf der Spur",
+          "start": "2026-12-28T11:15:00+01:00",
+          "stop": "2026-12-28T12:05:00+01:00",
+          "category": "Krimi",
+          "desc": "Denny Kingsley wird tot in seiner Wohnung aufgefunden. Er hatte sich als Sherlock Holmes verkleidet. Zunächst deutet alles auf Selbstmord…"
+        },
+        {
+          "title": "Bones - Die Knochenjägerin",
+          "start": "2026-12-28T12:05:00+01:00",
+          "stop": "2026-12-28T13:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Booth und Brennan untersuchen den Mord an einem Lehrer und finden zwei Auffälligkeiten: Der Mann war todkrank und hatte nur noch wenige T…"
+        },
+        {
+          "title": "Bones - Die Knochenjägerin",
+          "start": "2026-12-28T13:00:00+01:00",
+          "stop": "2026-12-28T13:55:00+01:00",
+          "category": "Krimi",
+          "desc": "Booth und Brennan können nun - da Pelant tot ist - endlich heiraten. Dann stört erneut eine Leiche die Hochzeitsvorbereitungen, denn Bren…"
+        }
+      ]
+    }
+  ]
+}

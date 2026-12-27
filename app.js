@@ -96,6 +96,8 @@
     shopping: [],
     notes: [],
     wasteEvents: [],
+    tvData: null,
+    tvMode: "now",
     timers: [],
     alarmRinging: false,
     alarmLabel: "",
@@ -394,14 +396,16 @@
     bar.innerHTML = "";
     state.timers.forEach((t) => {
       const secTotal = Math.max(0, Math.ceil((t.endTime - now) / 1000));
-      const m = String(Math.floor(secTotal / 60)).padStart(2, "0");
+      const hrs = Math.floor(secTotal / 3600);
+      const m = String(Math.floor((secTotal % 3600) / 60)).padStart(2, "0");
       const s = String(secTotal % 60).padStart(2, "0");
+      const timeStr = hrs > 0 ? `${hrs}:${m}:${s}` : `${m}:${s}`;
 
       const pill = document.createElement("div");
       pill.className = "active-timer-pill";
       pill.innerHTML = `
         <span>⏱️ ${escapeHtml(t.label)}:</span>
-        <span class="active-timer-countdown">${m}:${s}</span>
+        <span class="active-timer-countdown">${timeStr}</span>
         <button class="btn btn-danger">Abbrechen</button>
       `;
       pill.querySelector("button").addEventListener("click", () => {
@@ -426,6 +430,154 @@
       startTimer(mins, label);
       document.getElementById("customTimerMin").value = "";
     }
+  });
+
+  // ---------------- TV-PROGRAMM ----------------
+  function formatHm(isoStr) {
+    return new Date(isoStr).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+  }
+
+  function localYmd(d) {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+
+  async function loadTvProgram() {
+    try {
+      const res = await fetch(`tv.json?t=${Date.now()}`);
+      if (!res.ok) throw new Error("tv.json nicht gefunden");
+      state.tvData = await res.json();
+      const upd = new Date(state.tvData.updatedAt);
+      document.getElementById("tvUpdatedLabel").textContent =
+        `Aktualisiert: ${upd.toLocaleDateString("de-DE")} ${upd.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr`;
+      renderTvProgram();
+    } catch {
+      document.getElementById("tvUpdatedLabel").textContent = "TV-Daten nicht geladen";
+      document.getElementById("tvGrid").innerHTML = `
+        <div class="card card-wide">
+          <h2>📺 TV-Programm noch nicht geladen</h2>
+          <p class="muted">
+            Stelle sicher, dass <code>tv.json</code> im gleichen Ordner liegt und über einen Webserver (GitHub Pages oder lokal <code>python3 -m http.server 8080</code>) geöffnet wird.
+          </p>
+        </div>
+      `;
+    }
+  }
+
+  function renderTvProgram() {
+    const grid = document.getElementById("tvGrid");
+    if (!state.tvData || !state.tvData.channels) return;
+    grid.innerHTML = "";
+
+    const nowMs = Date.now();
+    const todayYmd = localYmd(new Date());
+
+    state.tvData.channels.forEach((ch) => {
+      const progs = ch.programs || [];
+      const card = document.createElement("div");
+      card.className = "tv-card";
+
+      if (state.tvMode === "now") {
+        const current = progs.find((p) => {
+          const s = new Date(p.start).getTime();
+          const e = new Date(p.stop).getTime();
+          return s <= nowMs && nowMs < e;
+        });
+        const next = progs.find((p) => new Date(p.start).getTime() >= nowMs);
+
+        if (!current && !next) {
+          card.innerHTML = `
+            <div class="tv-channel-header"><span class="tv-channel-name">${escapeHtml(ch.name)}</span></div>
+            <p class="muted">Aktuell keine Programmdaten.</p>
+          `;
+          grid.appendChild(card);
+          return;
+        }
+
+        let pct = 0;
+        if (current) {
+          const s = new Date(current.start).getTime();
+          const e = new Date(current.stop).getTime();
+          pct = Math.max(2, Math.min(100, Math.round(((nowMs - s) / (e - s)) * 100)));
+        }
+
+        card.innerHTML = `
+          <div class="tv-channel-header">
+            <span class="tv-channel-name">${escapeHtml(ch.name)}</span>
+            <span class="tv-time-badge">${current ? `${formatHm(current.start)} – ${formatHm(current.stop)}` : "Gleich"}</span>
+          </div>
+          ${current ? `
+            <div class="tv-now-title">${escapeHtml(current.title)}</div>
+            <div class="tv-progress-track"><div class="tv-progress-fill" style="width:${pct}%"></div></div>
+            ${current.desc ? `<div class="tv-desc">${escapeHtml(current.desc)}</div>` : ""}
+          ` : `<div class="muted">Gerade keine laufende Sendung</div>`}
+          ${next ? `
+            <div class="tv-next-box">
+              <strong>Danach (${formatHm(next.start)} Uhr):</strong> ${escapeHtml(next.title)}
+            </div>
+          ` : ""}
+        `;
+      } else {
+        // Heute Abend (20:15 Uhr Hauptprogramm)
+        const todayProgs = progs.filter((p) => localYmd(new Date(p.start)) === todayYmd);
+        const prime =
+          todayProgs.find((p) => {
+            const d = new Date(p.start);
+            const mins = d.getHours() * 60 + d.getMinutes();
+            const dur = (new Date(p.stop) - d) / 60000;
+            return mins >= 1210 && mins <= 1235 && dur >= 20; // 20:10 - 20:35
+          }) ||
+          todayProgs.find((p) => {
+            const d = new Date(p.start);
+            const mins = d.getHours() * 60 + d.getMinutes();
+            return mins >= 1190 && mins <= 1290; // 19:50 - 21:30
+          });
+
+        if (!prime) {
+          card.innerHTML = `
+            <div class="tv-channel-header"><span class="tv-channel-name">${escapeHtml(ch.name)}</span></div>
+            <p class="muted">Für heute 20:15 Uhr noch keine Daten.</p>
+          `;
+          grid.appendChild(card);
+          return;
+        }
+
+        const startMs = new Date(prime.start).getTime();
+        const minsUntilRemind = Math.floor((startMs - nowMs) / 60000) - 2;
+
+        card.innerHTML = `
+          <div class="tv-channel-header">
+            <span class="tv-channel-name">${escapeHtml(ch.name)}</span>
+            <span class="tv-time-badge">${formatHm(prime.start)} – ${formatHm(prime.stop)}</span>
+          </div>
+          <div class="tv-now-title">${escapeHtml(prime.title)}</div>
+          ${prime.category ? `<div><span class="badge">${escapeHtml(prime.category)}</span></div>` : ""}
+          ${prime.desc ? `<div class="tv-desc">${escapeHtml(prime.desc)}</div>` : ""}
+        `;
+
+        if (minsUntilRemind > 0) {
+          const btn = document.createElement("button");
+          btn.className = "btn btn-tv-remind";
+          btn.textContent = `⏰ 2 Min vorher erinnern (${formatHm(prime.start)})`;
+          btn.addEventListener("click", () => {
+            startTimer(minsUntilRemind, `📺 ${ch.name}: ${prime.title}`);
+            btn.textContent = "✅ Wecker ist gestellt!";
+            btn.disabled = true;
+          });
+          card.appendChild(btn);
+        }
+      }
+
+      grid.appendChild(card);
+    });
+  }
+
+  document.querySelectorAll("#tvModePills .pill").forEach((pill) => {
+    pill.addEventListener("click", () => {
+      document.querySelectorAll("#tvModePills .pill").forEach((p) => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.tvMode = pill.dataset.tvmode;
+      renderTvProgram();
+    });
   });
 
   // ---------------- TRINK-ERINNERUNG ----------------
@@ -702,7 +854,6 @@
     document.getElementById("recipesListView").classList.remove("hidden");
   });
 
-  // Vorlesen (SpeechSynthesis)
   function stopSpeech() {
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     document.getElementById("stopSpeakBtn").classList.add("hidden");
@@ -739,7 +890,6 @@
     });
   });
 
-  // Neues Rezept hinzufügen
   document.getElementById("openAddRecipeBtn").addEventListener("click", () => {
     document.getElementById("recipesListView").classList.add("hidden");
     document.getElementById("addRecipeModal").classList.remove("hidden");
@@ -863,7 +1013,7 @@
     }
   });
 
-  // ---------------- KÜCHENHELFER (BACKOFEN, MASSE, SAISON) ----------------
+  // ---------------- KÜCHENHELFER ----------------
   function initHelpers() {
     const ovenBox = document.getElementById("ovenButtons");
     const ovenRes = document.getElementById("ovenResult");
@@ -934,6 +1084,7 @@
       document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
       btn.classList.add("active");
       document.getElementById("view-" + btn.dataset.view).classList.add("active");
+      if (btn.dataset.view === "tv") loadTvProgram();
     });
   });
 
@@ -965,9 +1116,11 @@
   updateClock();
   loadWeather();
   syncFromCloud();
+  loadTvProgram();
 
   setInterval(updateClock, 10000);
   setInterval(renderTimers, 1000);
   setInterval(loadWeather, 30 * 60 * 1000);
   setInterval(syncFromCloud, 30 * 1000);
+  setInterval(loadTvProgram, 15 * 60 * 1000);
 })();
