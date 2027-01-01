@@ -1,65 +1,9 @@
 {
-  "updatedAt": "2027-01-01T05:45:28.316346+01:00",
+  "updatedAt": "2027-01-01T11:36:25.445167+01:00",
   "channels": [
     {
       "name": "Das Erste",
       "programs": [
-        {
-          "title": "Der Liebhaber meiner Frau",
-          "start": "2027-01-01T02:05:00+01:00",
-          "stop": "2027-01-01T03:35:00+01:00",
-          "category": "Comedy",
-          "desc": "Bei Georg und Christine Fischer, als Bürgermeister und Schuldirektorin ein stadtbekanntes Paar, ist nach 40 Jahren Eheleben die Luft raus…"
-        },
-        {
-          "title": "2 unter Millionen",
-          "start": "2027-01-01T03:35:00+01:00",
-          "stop": "2027-01-01T05:08:00+01:00",
-          "category": "Romantik",
-          "desc": "Was tut mehr weh: Die Frau nach 21 Ehejahren an ihren jüngeren Liebhaber zu verlieren - oder mit ihr nach der Trennung einen Lotteriegewi…"
-        },
-        {
-          "title": "Tagesschau",
-          "start": "2027-01-01T05:08:00+01:00",
-          "stop": "2027-01-01T05:10:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
-        },
-        {
-          "title": "Deutschlandbilder",
-          "start": "2027-01-01T05:10:00+01:00",
-          "stop": "2027-01-01T05:30:00+01:00",
-          "category": "Natur und Tiere",
-          "desc": "Deutsche Landschaften, Städte, Inseln."
-        },
-        {
-          "title": "Auf der Suche nach der Schatzinsel (2)",
-          "start": "2027-01-01T05:30:00+01:00",
-          "stop": "2027-01-01T06:55:00+01:00",
-          "category": "Kinder",
-          "desc": "Auf der Suche nach ihrem verschollenen Vater werden Mark und Jacqui mit ihren Freunden im Südpazifik auf eine unbekannte Insel verschlage…"
-        },
-        {
-          "title": "#träume - Eishockey ist Familie und Tradition",
-          "start": "2027-01-01T06:55:00+01:00",
-          "stop": "2027-01-01T07:10:00+01:00",
-          "category": "Kinder",
-          "desc": "Kinder aus Deutschland und der ganzen Welt erzählen Geschichten aus ihrem Alltag."
-        },
-        {
-          "title": "Lenny auf dem Hochseil",
-          "start": "2027-01-01T07:10:00+01:00",
-          "stop": "2027-01-01T07:35:00+01:00",
-          "category": "Kinder",
-          "desc": "Lenny ist erst elf Jahre alt und schon ein echter Hochseilartist. Gemeinsam mit seiner großen Familie reist er im Wohnwagen durch Deutsch…"
-        },
-        {
-          "title": "Märchenreise: Das Wasser des Lebens",
-          "start": "2027-01-01T07:35:00+01:00",
-          "stop": "2027-01-01T08:00:00+01:00",
-          "category": "",
-          "desc": "\"Das Wasser des Lebens\" der Brüder Grimm steckt voller Abenteuer und einer klaren Lehre: Weder Egoismus noch falscher Ehrgeiz bringen uns…"
-        },
         {
           "title": "Anne auf Green Gables (1/3)",
           "start": "2027-01-01T08:00:00+01:00",
@@ -311,33 +255,47 @@
           "stop": "2027-01-02T19:25:00+01:00",
           "category": "Sport",
           "desc": "Vierschanzentournee 1. und 2. Durchgang Frauen Reporter: Philipp Sohmer Übertragung aus Innsbruck ca. 17.20 Biathlon-Weltcup 7,5 km Sprin…"
+        },
+        {
+          "title": "Being Sven Hannawald (3/3)",
+          "start": "2027-01-02T19:25:00+01:00",
+          "stop": "2027-01-02T19:57:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Sven Hannawald gelingt das Unfassbare: Als erster Skispringer gewinnt er alle vier Springen der Vierschanzentournee. Ein historischer Tri…"
+        },
+        {
+          "title": "Lotto am Samstag",
+          "start": "2027-01-02T19:57:00+01:00",
+          "stop": "2027-01-02T20:00:00+01:00",
+          "category": "Show",
+          "desc": "Moderatorin Franziska Reichenbacher präsentiert die kurz zuvor gezogenen Gewinnzahlen."
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2027-01-02T20:00:00+01:00",
+          "stop": "2027-01-02T20:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Klein gegen Groß - Das unglaubliche Duell",
+          "start": "2027-01-02T20:15:00+01:00",
+          "stop": "2027-01-02T23:30:00+01:00",
+          "category": "Show",
+          "desc": "Zu Gast sind diesmal Regina Halmich, Sarah Connor, Tom Wlaschiha, Tommi Schmitt, Mike Krüger, Bernhard Hoëcker, Maria Höfl-Riesch, Elisab…"
+        },
+        {
+          "title": "Tagesthemen",
+          "start": "2027-01-02T23:30:00+01:00",
+          "stop": "2027-01-02T23:50:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die Sendung berichtet unter anderem über den Angriff auf die Krim-Brücke sowie über ein umstrittenes Migrations-Abkommen der EU mit Tunes…"
         }
       ]
     },
     {
       "name": "ZDF",
       "programs": [
-        {
-          "title": "Die ZDF-Kultnacht - Boney M.",
-          "start": "2027-01-01T02:20:00+01:00",
-          "stop": "2027-01-01T04:20:00+01:00",
-          "category": "Unterhaltung",
-          "desc": "Vor 40 Jahren erschien die erste Single der Popgruppe Boney M. Zum Abschluss des Jubiläumsjahres werden alle Hits des Quartetts gezeigt.…"
-        },
-        {
-          "title": "Bares für Rares - Lieblingsstücke",
-          "start": "2027-01-01T04:20:00+01:00",
-          "stop": "2027-01-01T05:15:00+01:00",
-          "category": "Unterhaltung",
-          "desc": "Horst Lichter, seine Experten und Händler präsentieren und kommentieren ihre Lieblingsstücke aus den vergangenen Sendungen."
-        },
-        {
-          "title": "Ronja, die Räubertochter",
-          "start": "2027-01-01T05:15:00+01:00",
-          "stop": "2027-01-01T07:15:00+01:00",
-          "category": "Kinder",
-          "desc": "In einer stürmischen Gewitternacht erblickt Räubertochter Ronja auf der Mattisburg das Licht der Welt. Die Räuberbande freut sich darüber…"
-        },
         {
           "title": "Pippi in Taka-Tuka-Land",
           "start": "2027-01-01T07:15:00+01:00",
@@ -645,82 +603,68 @@
           "stop": "2027-01-02T18:05:00+01:00",
           "category": "Dokumentation",
           "desc": "Die Sendereihe bringt Reportagen die eintauchen in das echte Leben der Menschen in Deutschland. Aktuelle und oft brisante Themen setzen s…"
+        },
+        {
+          "title": "SOKO Linz",
+          "start": "2027-01-02T18:05:00+01:00",
+          "stop": "2027-01-02T19:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Margot Binz lebt auf der Straße. Eines Morgens wird sie jedoch erschlagen auf dem Fußboden aufgefunden. Das Team der Soko ermittelt in ih…"
+        },
+        {
+          "title": "heute",
+          "start": "2027-01-02T19:00:00+01:00",
+          "stop": "2027-01-02T19:20:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Das Nachrichtenmagazin informiert über aktuelle Meldungen aus Deutschland und der Welt."
+        },
+        {
+          "title": "Wetter",
+          "start": "2027-01-02T19:20:00+01:00",
+          "stop": "2027-01-02T19:25:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die Sendung zeigt aktuelle Wettervorhersagen für die kommenden Tage in Deutschland."
+        },
+        {
+          "title": "Lena Lorenz - Lügenbaby (2)",
+          "start": "2027-01-02T19:25:00+01:00",
+          "stop": "2027-01-02T20:15:00+01:00",
+          "category": "Drama",
+          "desc": "Hebamme Lena konfrontiert Flora mit ihrer vorgetäuschten Schwangerschaft. Sie versucht, Flora zu einem Geständnis zu bewegen. Währenddess…"
+        },
+        {
+          "title": "Ein starkes Team - Der König vom Prenzlauer Berg",
+          "start": "2027-01-02T20:15:00+01:00",
+          "stop": "2027-01-02T21:45:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein starkes Team aus Kommissaren und Kommissarinnen übernimmt die Verbrechensbekämpfung in Berlin. Bei der Aufklärung verschiedener Krimi…"
+        },
+        {
+          "title": "Erzgebirgskrimi - Wintermord",
+          "start": "2027-01-02T21:45:00+01:00",
+          "stop": "2027-01-02T23:15:00+01:00",
+          "category": "Thriller",
+          "desc": "Die Försterin Saskia Bergelt entdeckt in einem zugeschneiten Auto am Waldrand in Oberwiesenthal den toten Franz Kofler, den Lobbyisten ei…"
+        },
+        {
+          "title": "heute journal",
+          "start": "2027-01-02T23:15:00+01:00",
+          "stop": "2027-01-02T23:30:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die aktuellsten und brisantesten Themen des Tages werden ausführlich dargestellt und mit sorgfältig recherchierten Hintergrundberichten a…"
+        },
+        {
+          "title": "Ostfriesenhölle",
+          "start": "2027-01-02T23:30:00+01:00",
+          "stop": "2027-01-03T01:00:00+01:00",
+          "category": "Drama",
+          "desc": "Der Tod des 15-jährigen Cosmo auf Langeoog löst eine Kette dramatischer Ereignisse aus. Nachdem auch Cosmos Mutter ermordet wird, gerät M…"
         }
       ]
     },
     {
       "name": "NDR",
       "programs": [
-        {
-          "title": "60 Jahre Silvester! 60 Jahre Show",
-          "start": "2027-01-01T00:50:00+01:00",
-          "stop": "2027-01-01T04:10:00+01:00",
-          "category": "Rankingshow",
-          "desc": ""
-        },
-        {
-          "title": "Dinner for One oder Der 90. Geburtstag",
-          "start": "2027-01-01T04:10:00+01:00",
-          "stop": "2027-01-01T04:30:00+01:00",
-          "category": "Sketchklassiker",
-          "desc": ""
-        },
-        {
-          "title": "Käse und Blei",
-          "start": "2027-01-01T04:30:00+01:00",
-          "stop": "2027-01-01T05:00:00+01:00",
-          "category": "Kurzfilm",
-          "desc": ""
-        },
-        {
-          "title": "Neues aus Büttenwarder",
-          "start": "2027-01-01T05:00:00+01:00",
-          "stop": "2027-01-01T05:30:00+01:00",
-          "category": "Familienserie",
-          "desc": ""
-        },
-        {
-          "title": "Zwischen Feuerwerk und Notruf",
-          "start": "2027-01-01T05:30:00+01:00",
-          "stop": "2027-01-01T06:00:00+01:00",
-          "category": "Dokumentation",
-          "desc": ""
-        },
-        {
-          "title": "Europäische Sehnsuchtsorte, die Sie kennen sollten",
-          "start": "2027-01-01T06:00:00+01:00",
-          "stop": "2027-01-01T07:00:00+01:00",
-          "category": "Reisedoku",
-          "desc": ""
-        },
-        {
-          "title": "Griechenlands Inselwelt – Kefalonias älteste Surferin",
-          "start": "2027-01-01T07:00:00+01:00",
-          "stop": "2027-01-01T07:10:00+01:00",
-          "category": "Reisereportage",
-          "desc": ""
-        },
-        {
-          "title": "Schloss Einstein",
-          "start": "2027-01-01T07:10:00+01:00",
-          "stop": "2027-01-01T07:35:00+01:00",
-          "category": "Internatsserie",
-          "desc": ""
-        },
-        {
-          "title": "Schloss Einstein",
-          "start": "2027-01-01T07:35:00+01:00",
-          "stop": "2027-01-01T08:00:00+01:00",
-          "category": "Internatsserie",
-          "desc": ""
-        },
-        {
-          "title": "Die Pfefferkörner",
-          "start": "2027-01-01T08:00:00+01:00",
-          "stop": "2027-01-01T08:30:00+01:00",
-          "category": "Krimiserie",
-          "desc": ""
-        },
         {
           "title": "Die Pfefferkörner",
           "start": "2027-01-01T08:30:00+01:00",
@@ -1007,61 +951,68 @@
           "stop": "2027-01-02T18:00:00+01:00",
           "category": "Magazin",
           "desc": ""
+        },
+        {
+          "title": "Nordtour",
+          "start": "2027-01-02T18:00:00+01:00",
+          "stop": "2027-01-02T18:45:00+01:00",
+          "category": "Reisemagazin",
+          "desc": ""
+        },
+        {
+          "title": "DAS! Rote Sofa",
+          "start": "2027-01-02T18:45:00+01:00",
+          "stop": "2027-01-02T19:30:00+01:00",
+          "category": "Talkmagazin",
+          "desc": ""
+        },
+        {
+          "title": "HH: Hamburg Journal",
+          "start": "2027-01-02T19:30:00+01:00",
+          "stop": "2027-01-02T19:58:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": "Das ändert sich in Hamburg 2027; Zukunft des Baumarkt-Areals in Osdorf weiter ungewiss; Bäumecheck – für mehr Sicherheit im Winter; Ältes…"
+        },
+        {
+          "title": "HB: buten un binnen; wetter",
+          "start": "2027-01-02T19:58:00+01:00",
+          "stop": "2027-01-02T20:00:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2027-01-02T20:00:00+01:00",
+          "stop": "2027-01-02T20:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": ""
+        },
+        {
+          "title": "Rosen und Reis",
+          "start": "2027-01-02T20:15:00+01:00",
+          "stop": "2027-01-02T21:45:00+01:00",
+          "category": "Komödie",
+          "desc": ""
+        },
+        {
+          "title": "Schule am Meer: Frischer Wind",
+          "start": "2027-01-02T21:45:00+01:00",
+          "stop": "2027-01-02T23:15:00+01:00",
+          "category": "Drama",
+          "desc": ""
+        },
+        {
+          "title": "Schule am Meer: Familienbande",
+          "start": "2027-01-02T23:15:00+01:00",
+          "stop": "2027-01-03T00:45:00+01:00",
+          "category": "Drama",
+          "desc": ""
         }
       ]
     },
     {
       "name": "3sat",
       "programs": [
-        {
-          "title": "Mary J. Blige:",
-          "start": "2027-01-01T01:55:00+01:00",
-          "stop": "2027-01-01T03:30:00+01:00",
-          "category": "Musik",
-          "desc": "Die mit Grammy® und Emmy® ausgezeichnete und für den Oscar® nominierte Sängerin Mary J. Blige gibt ihr erstes Headliner-Konzert im Madiso…"
-        },
-        {
-          "title": "Usher: Rendezvous in Paris",
-          "start": "2027-01-01T03:30:00+01:00",
-          "stop": "2027-01-01T04:55:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Der Konzertfilm wurde während der Paris Fashion Week im La Seine Musicale aufgenommen und enthält Chart-Hits aus Ushers 30-jähriger Karri…"
-        },
-        {
-          "title": "Coldplay: Live in São Paulo",
-          "start": "2027-01-01T04:55:00+01:00",
-          "stop": "2027-01-01T05:55:00+01:00",
-          "category": "Musik",
-          "desc": "Am 7. und 8. November 2017 spielen Coldplay im ausverkauften Allianz Parque in São Paulo. Mit ihrer \"A Head Full of Dreams\"-Tour zeigen s…"
-        },
-        {
-          "title": "Rock the Classic - Mad Sin",
-          "start": "2027-01-01T05:55:00+01:00",
-          "stop": "2027-01-01T06:35:00+01:00",
-          "category": "Musik",
-          "desc": "Eine Punkband hat sich der fünften Symphonie von Beethoven bemächtigt: Die Psychobilly-Band Mad Sin aus Berlin wurde durch Wigald Boning…"
-        },
-        {
-          "title": "Ludwig van Beethoven: Mondscheinsonate",
-          "start": "2027-01-01T06:35:00+01:00",
-          "stop": "2027-01-01T06:50:00+01:00",
-          "category": "Musik",
-          "desc": "Ludwig van Beethoven hat 32 Klaviersonaten geschrieben. Warum ist diese eine, die Nummer 14, so berühmt? Der Pianist Lev Vinocour und die…"
-        },
-        {
-          "title": "Ludwig van Beethoven - Die Klavierkonzerte",
-          "start": "2027-01-01T06:50:00+01:00",
-          "stop": "2027-01-01T07:30:00+01:00",
-          "category": "Show",
-          "desc": "Rudolf Buchbinder führte im Mai 2011 mit den Wiener Philharmonikern an zwei Tagen alle fünf Klavierkonzerte Ludwig van Beethovens auf. De…"
-        },
-        {
-          "title": "Ludwig van Beethoven - Die Klavierkonzerte",
-          "start": "2027-01-01T07:30:00+01:00",
-          "stop": "2027-01-01T08:05:00+01:00",
-          "category": "Musik",
-          "desc": "Der Pianist Rudolf Buchbinder führt unterschiedliche Musikstücke von Beethoven auf."
-        },
         {
           "title": "Ludwig van Beethoven - Die Klavierkonzerte",
           "start": "2027-01-01T08:05:00+01:00",
@@ -1334,68 +1285,61 @@
           "stop": "2027-01-02T19:00:00+01:00",
           "category": "Drama",
           "desc": "Charlotte und Alec Plentley sind noch nicht lange verheiratet und führen das Leben eines hippen und erfolgreichen New Yorker Paares. Plöt…"
+        },
+        {
+          "title": "heute",
+          "start": "2027-01-02T19:00:00+01:00",
+          "stop": "2027-01-02T19:18:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Das Nachrichtenmagazin informiert über aktuelle Meldungen aus Deutschland und der Welt."
+        },
+        {
+          "title": "3sat-Wetter",
+          "start": "2027-01-02T19:18:00+01:00",
+          "stop": "2027-01-02T19:20:00+01:00",
+          "category": "Nachrichten",
+          "desc": "3sat zeigt das Wetter aus den 3sat-Ländern Deutschland, Österreich und der Schweiz."
+        },
+        {
+          "title": "Kaminer Inside: Friedrichstadt-Palast",
+          "start": "2027-01-02T19:20:00+01:00",
+          "stop": "2027-01-02T20:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Berlins \"Broadway\" liegt an der Friedrichstraße. Der legendäre Friedrichstadt-Palast, das größte Revuetheater Europas, feiert seine 100-j…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2027-01-02T20:00:00+01:00",
+          "stop": "2027-01-02T20:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Roncalli trifft das Deutsche Symphonie-Orchester Berlin",
+          "start": "2027-01-02T20:15:00+01:00",
+          "stop": "2027-01-02T21:45:00+01:00",
+          "category": "",
+          "desc": "Konzert, Deutschland 2026 Zirkuskunst auf höchstem Niveau, große Musik und die unverwechselbare Poesie Roncallis: Im Berliner Tempodrom w…"
+        },
+        {
+          "title": "Roncalli - Macht der Manege",
+          "start": "2027-01-02T21:45:00+01:00",
+          "stop": "2027-01-02T23:15:00+01:00",
+          "category": "Geschichte",
+          "desc": "Bewegendes historisches Filmmaterial wird gezeigt, in denen Geschichte lebendig wird. Dabei geht es hauptsächlich um Filmmaterial in Form…"
+        },
+        {
+          "title": "Nymphomaniac 1",
+          "start": "2027-01-02T23:15:00+01:00",
+          "stop": "2027-01-03T01:05:00+01:00",
+          "category": "Drama",
+          "desc": "Die selbsterklärte Nymphomanin Joe wird an einem kalten Winterabend von Seligman, einem alten Junggesellen, bewusstlos und zusammengeschl…"
         }
       ]
     },
     {
       "name": "arte",
       "programs": [
-        {
-          "title": "Rilke - Du musst Dein Leben ändern",
-          "start": "2027-01-01T02:25:00+01:00",
-          "stop": "2027-01-01T03:20:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Bereits zu Lebzeiten gefeiert wie ein Popstar gilt Rainer Maria Rilke als einer der bedeutendsten Lyriker der Literaturgeschichte. An der…"
-        },
-        {
-          "title": "Die neuen Kaffeerouten",
-          "start": "2027-01-01T03:20:00+01:00",
-          "stop": "2027-01-01T03:45:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Für Kaffeeliebhaber Tom Darval ist die Insel La Réunion eine Pflichtstation. Hier wächst der seltene Bourbon Pointu, begehrt wegen seines…"
-        },
-        {
-          "title": "Metamorphosen - Die Wildnis kehrt zurück",
-          "start": "2027-01-01T03:45:00+01:00",
-          "stop": "2027-01-01T04:30:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Landwirtschaft, Städtebau und Industrie haben dem Eriesee, einem der fünf Großen Seen am Nordrand der USA, stark zugesetzt. Mittlerweile…"
-        },
-        {
-          "title": "50 Shades of Greek",
-          "start": "2027-01-01T04:30:00+01:00",
-          "stop": "2027-01-01T05:04:00+01:00",
-          "category": "Animation",
-          "desc": "Auf dem Olymp herrscht Chaos. Fraglich ist, ob die radikale Aufräummethode der Göttin Aglaia, inspiriert von Marie Kondo, für Ordnung sor…"
-        },
-        {
-          "title": "Metamorphosen - Die Wildnis kehrt zurück",
-          "start": "2027-01-01T05:04:00+01:00",
-          "stop": "2027-01-01T05:59:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Rund um die großen Städte Rio de Janeiro und São Paulo bis nach Argentinien erstreckt sich der Atlantische Regenwald. Doch von ihm sind h…"
-        },
-        {
-          "title": "360° Reportage",
-          "start": "2027-01-01T05:59:00+01:00",
-          "stop": "2027-01-01T06:52:00+01:00",
-          "category": "Dokumentation",
-          "desc": "New York, die Stadt der Wolkenkratzer. Jeden Tag erklimmen Männer und Frauen schwindelerregend hohe Gebäude, um sie zu reinigen, zu inspi…"
-        },
-        {
-          "title": "Küchen der Welt",
-          "start": "2027-01-01T06:52:00+01:00",
-          "stop": "2027-01-01T07:23:00+01:00",
-          "category": "Kochen",
-          "desc": "Erzählt werden Geschichten rund ums Essen. Jedes Mal werden Gerichte aus der ganzen Welt vorgestellt. Köche gewähren Einblicke in ihre ku…"
-        },
-        {
-          "title": "Stadt Land Kunst",
-          "start": "2027-01-01T07:23:00+01:00",
-          "stop": "2027-01-01T08:10:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Gezeigt werden Orte, die sich durch ihr kulturelles oder landschaftliches Erbe auszeichnen."
-        },
         {
           "title": "Stadt Land Kunst",
           "start": "2027-01-01T08:10:00+01:00",
@@ -1483,13 +1427,13 @@
         {
           "title": "Boulevard der Dämmerung",
           "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T22:03:00+01:00",
+          "stop": "2027-01-01T22:02:00+01:00",
           "category": "Drama",
           "desc": "Im Swimmingpool des einstigen Stummfilmstars Norma Desmond wird die Leiche des Drehbuchautors Joe Gillis gefunden. In Rückblenden erzählt…"
         },
         {
           "title": "Tanz mit mir - Im Bann von Ginger Rogers",
-          "start": "2027-01-01T22:03:00+01:00",
+          "start": "2027-01-01T22:02:00+01:00",
           "stop": "2027-01-01T22:57:00+01:00",
           "category": "Dokumentation",
           "desc": "Ein Star der Gegensätze: Ginger Rogers, Fred Astaires Partnerin in Hollywood-Musicals und Oscar-Preisträgerin, verkörperte auf der Leinwa…"
@@ -1497,27 +1441,20 @@
         {
           "title": "Gene Kelly - Der mit dem Regen tanzt",
           "start": "2027-01-01T22:57:00+01:00",
-          "stop": "2027-01-01T23:51:00+01:00",
+          "stop": "2027-01-01T23:50:00+01:00",
           "category": "Dokumentation",
           "desc": "Mit Filmen wie \"Ein Amerikaner in Paris."
         },
         {
-          "title": "-",
-          "start": "2027-01-01T23:51:00+01:00",
-          "stop": "2027-01-02T01:08:00+01:00",
-          "category": "",
-          "desc": "Keine Sendungsdaten vorhanden."
-        },
-        {
           "title": "Die Musik von John Williams",
-          "start": "2027-01-02T01:08:00+01:00",
-          "stop": "2027-01-02T01:10:00+01:00",
+          "start": "2027-01-01T23:50:00+01:00",
+          "stop": "2027-01-02T01:11:00+01:00",
           "category": "Musik",
           "desc": "John Williams gilt als der bedeutendste Filmkomponist der Gegenwart mit Werken wie \"Flying Theme\" aus \"E.T."
         },
         {
           "title": "Die Bewegungskrise",
-          "start": "2027-01-02T01:10:00+01:00",
+          "start": "2027-01-02T01:11:00+01:00",
           "stop": "2027-01-02T02:45:00+01:00",
           "category": "Dokumentation",
           "desc": "Die Dokumentation erzählt weltweit von innovativen Lösungsansätzen, um mehr Bewegung zu machen. Durch immer neue digitale Erfindungen fäl…"
@@ -1546,69 +1483,69 @@
         {
           "title": "Die neuen Kaffeerouten",
           "start": "2027-01-02T05:00:00+01:00",
-          "stop": "2027-01-02T05:25:00+01:00",
+          "stop": "2027-01-02T05:28:00+01:00",
           "category": "Dokumentation",
           "desc": "Tom Darval, Kaffeeexperte und -liebhaber, macht sich auf den Weg zu den Menschen, die das Getränk neu erfinden. In Uganda trifft er auf W…"
         },
         {
           "title": "Die neuen Kaffeerouten",
-          "start": "2027-01-02T05:25:00+01:00",
-          "stop": "2027-01-02T05:55:00+01:00",
+          "start": "2027-01-02T05:28:00+01:00",
+          "stop": "2027-01-02T05:56:00+01:00",
           "category": "Dokumentation",
           "desc": "Kaffeespezialist Tom Darval wird auf seiner Suche nach den besten Kaffeesorten der Welt auch in einem europäischen Außenposten fündig. Da…"
         },
         {
           "title": "Metamorphosen - Die Wildnis kehrt zurück",
-          "start": "2027-01-02T05:55:00+01:00",
-          "stop": "2027-01-02T06:45:00+01:00",
+          "start": "2027-01-02T05:56:00+01:00",
+          "stop": "2027-01-02T06:49:00+01:00",
           "category": "Dokumentation",
           "desc": "Es geht um Costa Rica, das für Nationalparks, Tropenwälder und seltene Tiere berühmt ist. Über Jahrhunderte musste der Wald immer mehr we…"
         },
         {
           "title": "Metamorphosen - Die Wildnis kehrt zurück",
-          "start": "2027-01-02T06:45:00+01:00",
-          "stop": "2027-01-02T07:40:00+01:00",
+          "start": "2027-01-02T06:49:00+01:00",
+          "stop": "2027-01-02T07:44:00+01:00",
           "category": "Dokumentation",
           "desc": "Rund um die großen Städte Rio de Janeiro und São Paulo bis nach Argentinien erstreckt sich der Atlantische Regenwald. Doch von ihm sind h…"
         },
         {
           "title": "Die Schweiz von oben - Vom Zauber der Alpenrepublik",
-          "start": "2027-01-02T07:40:00+01:00",
-          "stop": "2027-01-02T08:35:00+01:00",
+          "start": "2027-01-02T07:44:00+01:00",
+          "stop": "2027-01-02T08:37:00+01:00",
           "category": "Dokumentation",
           "desc": "Von oben sieht man die atemberaubenden Berglandschaften gut, die die kleine Schweiz stark machen. Der Film bietet ein großes Panorama der…"
         },
         {
           "title": "GEO Reportage",
-          "start": "2027-01-02T08:35:00+01:00",
-          "stop": "2027-01-02T09:30:00+01:00",
+          "start": "2027-01-02T08:37:00+01:00",
+          "stop": "2027-01-02T09:31:00+01:00",
           "category": "Dokumentation",
           "desc": "Die Neonreklamen waren lange die Signatur dieser Stadt Hongkong, geformt von Meisterhänden in versteckten Werkstätten. Doch LED verdrängt…"
         },
         {
           "title": "360° Reportage",
-          "start": "2027-01-02T09:30:00+01:00",
+          "start": "2027-01-02T09:31:00+01:00",
           "stop": "2027-01-02T10:25:00+01:00",
           "category": "Dokumentation",
-          "desc": "Im Zentrum stehen ungewöhnliche Geschichten aus aller Welt über Menschen und Tiere. Dabei werden Einblicke in den Alltag fremder Kulturen…"
+          "desc": "Ine ist ein kleines Fischerdorf am Japanischen Meer. Dort ist eine 270 Jahre alte Sake-Brauerei beheimatet, geführt von der Braumeisterin…"
         },
         {
           "title": "Zu Tisch",
           "start": "2027-01-02T10:25:00+01:00",
-          "stop": "2027-01-02T10:50:00+01:00",
+          "stop": "2027-01-02T10:53:00+01:00",
           "category": "Kochen",
           "desc": "Wenn im Herbst geerntet wird, beginnt für Claudia Dollinger die Zeit des Fermentierens. Viele frische Produkte lassen sich einlegen und h…"
         },
         {
           "title": "Metamorphosen - Die Wildnis kehrt zurück",
-          "start": "2027-01-02T10:50:00+01:00",
-          "stop": "2027-01-02T11:45:00+01:00",
+          "start": "2027-01-02T10:53:00+01:00",
+          "stop": "2027-01-02T11:46:00+01:00",
           "category": "Dokumentation",
           "desc": "Es war eine Sensation, als 2014 Fotos von freilebenden Bibern in England auftauchen. Gegner fordern, dass die Nagetiere wieder eingefange…"
         },
         {
           "title": "Metamorphosen - Die Wildnis kehrt zurück",
-          "start": "2027-01-02T11:45:00+01:00",
+          "start": "2027-01-02T11:46:00+01:00",
           "stop": "2027-01-02T12:40:00+01:00",
           "category": "Dokumentation",
           "desc": "Landwirtschaft, Städtebau und Industrie haben dem Eriesee, einem der fünf Großen Seen am Nordrand der USA, stark zugesetzt. Mittlerweile…"
@@ -1616,92 +1553,78 @@
         {
           "title": "Stadt Land Kunst Spezial",
           "start": "2027-01-02T12:40:00+01:00",
-          "stop": "2027-01-02T13:25:00+01:00",
+          "stop": "2027-01-02T13:26:00+01:00",
           "category": "Dokumentation",
           "desc": "Neapolitanische Gesänge hallen durch die Gassen, Wäscheleinen spannen sich von Haus zu Haus. Der Schriftsteller Erri de Luca ist in Neape…"
         },
         {
           "title": "Stadt Land Kunst Spezial",
-          "start": "2027-01-02T13:25:00+01:00",
-          "stop": "2027-01-02T14:10:00+01:00",
+          "start": "2027-01-02T13:26:00+01:00",
+          "stop": "2027-01-02T14:14:00+01:00",
           "category": "Dokumentation",
           "desc": "Das Thema lautet unter anderem: \"Neuseeland, das Inselparadies von Jane Campion\"."
         },
         {
           "title": "Marie Curie - Elemente des Lebens",
-          "start": "2027-01-02T14:10:00+01:00",
-          "stop": "2027-01-02T15:55:00+01:00",
+          "start": "2027-01-02T14:14:00+01:00",
+          "stop": "2027-01-02T15:58:00+01:00",
           "category": "Biografie",
           "desc": "Die polnische Chemikerin und Physikerin Marie Curie war eine visionäre Pionierin, musste jedoch ihr Leben lang gegen Geschlechterdiskrimi…"
         },
         {
           "title": "Romy und Magda Schneider",
-          "start": "2027-01-02T15:55:00+01:00",
-          "stop": "2027-01-02T16:50:00+01:00",
+          "start": "2027-01-02T15:58:00+01:00",
+          "stop": "2027-01-02T16:51:00+01:00",
           "category": "Geschichte",
           "desc": "Romy Schneider verlässt 1958 Deutschland - und ihre Mutter. War es die Flucht vor der Übermutter."
         },
         {
           "title": "Das Comeback des Kaninchenkauzes",
-          "start": "2027-01-02T16:50:00+01:00",
-          "stop": "2027-01-02T17:45:00+01:00",
+          "start": "2027-01-02T16:51:00+01:00",
+          "stop": "2027-01-02T17:49:00+01:00",
           "category": "Dokumentation",
           "desc": "Der Kaninchenkauz gehört zu den kleinsten und ausgefallensten Eulen Amerikas. Im US-Bundesstaat Oregon nisten die Vögel zwischen den Bunk…"
         },
         {
           "title": "Ebbe - Ein tierisches Kammerspiel",
-          "start": "2027-01-02T17:45:00+01:00",
+          "start": "2027-01-02T17:49:00+01:00",
           "stop": "2027-01-02T19:20:00+01:00",
           "category": "Dokumentation",
           "desc": "Bei Ebbe wird der Ozean oft zu einer Falle für zahlreiche Meerestiere. Wenn sich das Wasser zurückzieht, werden Kraken, Haie, Hummer und…"
+        },
+        {
+          "title": "ARTE Journal",
+          "start": "2027-01-02T19:20:00+01:00",
+          "stop": "2027-01-02T19:42:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Die Nachrichtensendung bereitet täglich das aktuelle Tagesgeschehen auf."
+        },
+        {
+          "title": "Küchen der Welt",
+          "start": "2027-01-02T19:42:00+01:00",
+          "stop": "2027-01-02T20:14:00+01:00",
+          "category": "Kochen",
+          "desc": "Erzählt werden Geschichten rund ums Essen. In jeder Folge werden Gerichte aus der ganzen Welt vorgestellt. Köche gewähren Einblicke in ih…"
+        },
+        {
+          "title": "Yellowstone - Park der Extreme (1/2)",
+          "start": "2027-01-02T20:14:00+01:00",
+          "stop": "2027-01-02T21:42:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Nur die widerstandsfähigsten Parkbewohner überdauern die kalte Jahreszeit am Nationalpark Yellowstone mit den spektakulären Landschaften,…"
+        },
+        {
+          "title": "Yellowstone - Park der Extreme (2/2)",
+          "start": "2027-01-02T21:42:00+01:00",
+          "stop": "2027-01-03T01:23:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Wenn die Vögel aus ihren Winterquartieren in den Yellowstone zurückkehren, erwacht das Leben im Nationalpark aus dem Winterschlaf. In der…"
         }
       ]
     },
     {
       "name": "RTL",
       "programs": [
-        {
-          "title": "NFL LIVE",
-          "start": "2027-01-01T02:10:00+01:00",
-          "stop": "2027-01-01T05:20:00+01:00",
-          "category": "Sport",
-          "desc": "In den Thursday Night Games der NFL treffen ambitionierte Teams aufeinander, um unter Flutlicht wichtige Siege zu erringen. Intensive Beg…"
-        },
-        {
-          "title": "Der Blaulicht Report",
-          "start": "2027-01-01T05:20:00+01:00",
-          "stop": "2027-01-01T05:25:00+01:00",
-          "category": "Krimi",
-          "desc": "Ob Raubüberfall, Brandstiftung oder hilflose Personen - die Arbeit von Polizisten, Notärzten und Rettungssanitätern. \"Der Blaulicht Repor…"
-        },
-        {
-          "title": "Der Blaulicht Report",
-          "start": "2027-01-01T05:25:00+01:00",
-          "stop": "2027-01-01T06:10:00+01:00",
-          "category": "Krimi",
-          "desc": "Ob Raubüberfall, Brandstiftung oder hilflose Personen - die Arbeit von Polizisten, Notärzten und Rettungssanitätern erfordert nicht nur S…"
-        },
-        {
-          "title": "Neue Geschichten vom Pumuckl",
-          "start": "2027-01-01T06:10:00+01:00",
-          "stop": "2027-01-01T06:35:00+01:00",
-          "category": "Abenteuer",
-          "desc": "Pumuckl und Eder gehen angeln. Doch eine laute Hundebesitzerin, ein Taucher in Eders Angelschnur, ein hungriger Hund und streitende Kinde…"
-        },
-        {
-          "title": "Neue Geschichten vom Pumuckl",
-          "start": "2027-01-01T06:35:00+01:00",
-          "stop": "2027-01-01T07:00:00+01:00",
-          "category": "Abenteuer",
-          "desc": "Eder wird von Frau Korbmann um Hilfe gebeten, einen kaputten Küchenschrank bei den Bahnmüllers zu reparieren. Pumuckl entdeckt in der Woh…"
-        },
-        {
-          "title": "Neue Geschichten vom Pumuckl",
-          "start": "2027-01-01T07:00:00+01:00",
-          "stop": "2027-01-01T07:25:00+01:00",
-          "category": "Abenteuer",
-          "desc": "Silvester: Pumuckl kann es kaum erwarten, bis Mitternacht ist. Eder freut sich auf einen gemütlichen Abend mit dem Kobold. Doch er hat di…"
-        },
         {
           "title": "Sing - Die Show Deines Lebens",
           "start": "2027-01-01T07:25:00+01:00",
@@ -1869,47 +1792,40 @@
           "stop": "2027-01-02T18:45:00+01:00",
           "category": "Animation",
           "desc": "Die junge Seefahrerin Vaiana folgt dem Ruf ihrer Vorfahren und bricht zu einer gefährlichen Reise über den Ozean auf. Mit alten und neuen…"
+        },
+        {
+          "title": "RTL Aktuell",
+          "start": "2027-01-02T18:45:00+01:00",
+          "stop": "2027-01-02T19:05:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Nachrichten und Sport bei RTL."
+        },
+        {
+          "title": "Life - Menschen, Momente, Geschichten",
+          "start": "2027-01-02T19:05:00+01:00",
+          "stop": "2027-01-02T20:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "\"Life - Menschen, Momente, Geschichten\" - das Magazin ist authentisch, glaubwürdig und modern. \"Life\" zeigt außergewöhnliche Menschen, di…"
+        },
+        {
+          "title": "Beetlejuice Beetlejuice",
+          "start": "2027-01-02T20:15:00+01:00",
+          "stop": "2027-01-02T22:15:00+01:00",
+          "category": "Fantasy",
+          "desc": "Das Leben von Lydia, die immer noch von Beetlejuice heimgesucht wird, wird auf den Kopf gestellt, als ihre Tochter ein Portal ins Jenseit…"
+        },
+        {
+          "title": "Operation Fortune",
+          "start": "2027-01-02T22:15:00+01:00",
+          "stop": "2027-01-03T00:15:00+01:00",
+          "category": "Action",
+          "desc": "In Odessa haben Gangster eine hochgefährliche Technologie in ihre Gewalt gebracht und wollen sie an einen Waffenhändler weiterverkaufen.…"
         }
       ]
     },
     {
       "name": "Sat.1",
       "programs": [
-        {
-          "title": "Dirty Money",
-          "start": "2027-01-01T01:59:00+01:00",
-          "stop": "2027-01-01T03:23:00+01:00",
-          "category": "Krimi",
-          "desc": "Als Sam Reed morgens aufwacht, ist die Welt noch in Ordnung: Er hat eine Frau, Freunde und eine Karriere. Doch dann wird sein Auto gestoh…"
-        },
-        {
-          "title": "Liebe geht durch den Magen",
-          "start": "2027-01-01T03:23:00+01:00",
-          "stop": "2027-01-01T04:47:00+01:00",
-          "category": "Komödie",
-          "desc": "Winona Applegate ist auf dem besten Weg, eine berühmte Köchin zu werden. Unglücklicherweise bleibt ihr Auto in der Nähe der Kleinstadt Ne…"
-        },
-        {
-          "title": "Auf Streife",
-          "start": "2027-01-01T04:47:00+01:00",
-          "stop": "2027-01-01T05:31:00+01:00",
-          "category": "Reality",
-          "desc": "Zwei Schüler werden beim Kiffen auf dem Schulhof erwischt. Die Polizei bringt sie nach Hause und erlebt dort eine Überraschung. Eine Frau…"
-        },
-        {
-          "title": "Auf Streife",
-          "start": "2027-01-01T05:31:00+01:00",
-          "stop": "2027-01-01T05:57:00+01:00",
-          "category": "Reality",
-          "desc": "Die Beamten erleben bei ihrer Ankunft einen waghalsigen Fluchtversuch, ohne zu wissen, was los ist. Nach einem Übergriff auf eine Frau hö…"
-        },
-        {
-          "title": "Home - Ein smektakulärer Trip",
-          "start": "2027-01-01T05:57:00+01:00",
-          "stop": "2027-01-01T07:34:00+01:00",
-          "category": "Animation",
-          "desc": "Captain Smek ist der Anführer der Boov. Dabei handelt es sich um freundliche Außerirdische, welche auf die Erde kommen, um sich dort vor…"
-        },
         {
           "title": "Pets",
           "start": "2027-01-01T07:34:00+01:00",
@@ -2091,6 +2007,34 @@
           "stop": "2027-01-02T18:00:00+01:00",
           "category": "Dokumentation",
           "desc": "Notärzte und Rettungssanitäter sind rund um die Uhr im Einsatz, um zu helfen und Menschenleben zu retten. Für die Familie Hamidi endet da…"
+        },
+        {
+          "title": "Das 1% Quiz - Wie clever ist Deutschland?",
+          "start": "2027-01-02T18:00:00+01:00",
+          "stop": "2027-01-02T19:55:00+01:00",
+          "category": "Show",
+          "desc": "Der Moderator stellt 100 Kandidaten sowie Janin Ullmann und Bürger Lars Dietrich Quizfragen. Bei jeder Frage ist genau definiert, wie vie…"
+        },
+        {
+          "title": ":newstime",
+          "start": "2027-01-02T19:55:00+01:00",
+          "stop": "2027-01-02T20:14:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Berichtet wird über aktuelle Nachrichten und interessante Ereignisse aus aller Welt."
+        },
+        {
+          "title": "Selbst ist die Braut",
+          "start": "2027-01-02T20:14:00+01:00",
+          "stop": "2027-01-02T22:31:00+01:00",
+          "category": "Komödie",
+          "desc": "Die Kanadierin und Verlagschefin Margaret hat den Ruf einer kaltherzigen Hexe. Als Margarets Visum ausläuft, muss sie sich schnell etwas…"
+        },
+        {
+          "title": "Brautalarm",
+          "start": "2027-01-02T22:31:00+01:00",
+          "stop": "2027-01-03T00:51:00+01:00",
+          "category": "Comedy",
+          "desc": "Annie ist Single und frustriert, weil in ihrem Leben nichts nach Plan verläuft, während ihre beste Freundin vor den Traualtar treten wird…"
         }
       ]
     },
@@ -2098,78 +2042,29 @@
       "name": "VOX",
       "programs": [
         {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-01T02:00:00+01:00",
-          "stop": "2027-01-01T03:40:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Als eine 33-jährige Frau einen attraktiven jungen Arzt kennenlernt, glaubt sie, die Liebe ihres Lebens gefunden zu haben. Sie wird schwan…"
-        },
-        {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-01T03:40:00+01:00",
-          "stop": "2027-01-01T03:50:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Andrew Katrinak meldet seine Frau Joann und seinen Sohn Alex als vermisst. Joanns Auto wird gefunden, doch von ihr und dem kleinen Alex f…"
-        },
-        {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-01T03:50:00+01:00",
-          "stop": "2027-01-01T04:25:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Auf einer Mülldeponie findet ein Arbeiter die Leiche einer rothaarigen Frau. Bei dem Opfer handelt es sich um die Prostituierte Summer Le…"
-        },
-        {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-01T04:25:00+01:00",
-          "stop": "2027-01-01T05:10:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Eine Frau ist spurlos verschwunden. Man vermutet zwar ein Verbrechen, doch findet man keine Leiche. Erst zwanzig Jahre später gelingt es…"
-        },
-        {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-01T05:10:00+01:00",
-          "stop": "2027-01-01T06:00:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Das Ehepaar Mauck wurde in seinem Haus erschossen. Ein Nachbar gibt an, er habe Schüsse gehört und zwei Männer gesehen, die vom Tatort we…"
-        },
-        {
-          "title": "CSI: New York",
-          "start": "2027-01-01T06:00:00+01:00",
-          "stop": "2027-01-01T06:30:00+01:00",
-          "category": "Krimi",
-          "desc": "Der Strafverteidiger Carson empfängt einen Mandanten in seinem Penthouse, als plötzlich zwei bewaffnete Männer die Wohnung stürmen. Die b…"
-        },
-        {
-          "title": "Das Geheimnis meines Erfolgs",
-          "start": "2027-01-01T06:30:00+01:00",
-          "stop": "2027-01-01T08:10:00+01:00",
-          "category": "Comedy",
-          "desc": "Brantley Foster träumt von der großen Karriere. Mit pfiffigen, aber nicht immer ganz legalen Methoden gelingt es ihm, in einem großen Kon…"
-        },
-        {
           "title": "...und dann kam Polly",
-          "start": "2027-01-01T08:10:00+01:00",
-          "stop": "2027-01-01T09:50:00+01:00",
+          "start": "2027-01-01T08:20:00+01:00",
+          "stop": "2027-01-01T10:00:00+01:00",
           "category": "Komödie",
           "desc": "Reuben Feffer ist ebenso liebenswerter wie neurotischer Mann. Zwanghaft geht er jedem noch so kleinen Risiko aus dem Weg. Als er sich aus…"
         },
         {
           "title": "Miss Undercover",
-          "start": "2027-01-01T09:50:00+01:00",
-          "stop": "2027-01-01T11:50:00+01:00",
+          "start": "2027-01-01T10:00:00+01:00",
+          "stop": "2027-01-01T11:55:00+01:00",
           "category": "Comedy",
           "desc": "Ein Gangster droht mit einem Anschlag auf die Miss United States-Wahl. Das FBI schleust Agentin Gracie Hart als Kandidatin ein, obwohl si…"
         },
         {
           "title": "Miss Undercover 2",
-          "start": "2027-01-01T11:50:00+01:00",
-          "stop": "2027-01-01T13:50:00+01:00",
+          "start": "2027-01-01T11:55:00+01:00",
+          "stop": "2027-01-01T13:55:00+01:00",
           "category": "Comedy",
           "desc": "Gracie Hart, nun eine Berühmtheit, wird vom FBI als neues Gesicht aufgebaut. Trotz anfänglichem Zögern akzeptiert sie ihre Betreuer. In L…"
         },
         {
           "title": "Miss Marple: Der Wachsblumenstrauß",
-          "start": "2027-01-01T13:50:00+01:00",
+          "start": "2027-01-01T13:55:00+01:00",
           "stop": "2027-01-01T15:20:00+01:00",
           "category": "Fantasy",
           "desc": "Der wohlhabende alte Mr. Enderby ist an einem Herzinfarkt gestorben, aber Miss Marple hat ihre Zweifel: Wer oder was hat den Infarkt veru…"
@@ -2177,13 +2072,13 @@
         {
           "title": "Miss Marple: Vier Frauen und ein Mord",
           "start": "2027-01-01T15:20:00+01:00",
-          "stop": "2027-01-01T17:00:00+01:00",
+          "stop": "2027-01-01T17:05:00+01:00",
           "category": "Fantasy",
           "desc": "Während des Prozesses gegen den Hauptverdächtigen im Mordfall Mrs. McGinty ist Miss Jane Marple das einzige Mitglied der Jury, das den An…"
         },
         {
           "title": "Miss Marple: 16 Uhr 50 ab Paddington",
-          "start": "2027-01-01T17:00:00+01:00",
+          "start": "2027-01-01T17:05:00+01:00",
           "stop": "2027-01-01T18:40:00+01:00",
           "category": "Comedy",
           "desc": "Miss Jane Marple befindet sich in einem Zug, als sie Zeuge wird, wie eine Frau in einem vorbeifahrenden Zug erwürgt wird. Als die Polizei…"
@@ -2198,146 +2093,146 @@
         {
           "title": "Fast & Furious 9",
           "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T22:45:00+01:00",
+          "stop": "2027-01-01T22:40:00+01:00",
           "category": "Action",
           "desc": "Gerne würde Dom Toretto mit seiner Letty und der Familie in Ruhe leben. Doch da taucht überraschend sein Bruder Jakob auf, der mit ihm no…"
         },
         {
           "title": "Fast & Furious: Hobbs & Shaw",
-          "start": "2027-01-01T22:45:00+01:00",
-          "stop": "2027-01-02T01:00:00+01:00",
+          "start": "2027-01-01T22:40:00+01:00",
+          "stop": "2027-01-02T00:50:00+01:00",
           "category": "Action",
           "desc": "Luke Hobbs und Deckard Shaw müssen sich erneut zusammenraufen, um miteinander zu arbeiten. Als der der genetisch weiterentwickelte Terror…"
         },
         {
           "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T01:00:00+01:00",
-          "stop": "2027-01-02T01:50:00+01:00",
+          "start": "2027-01-02T00:50:00+01:00",
+          "stop": "2027-01-02T01:40:00+01:00",
           "category": "Dokumentation",
           "desc": "Herbst 2002: Ein Serienkiller trieb in Virginia und Maryland sein Unwesen. Aus dem Hinterhalt hatte er elf Menschen erschossen. Ein Blick…"
         },
         {
           "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T01:50:00+01:00",
-          "stop": "2027-01-02T02:40:00+01:00",
+          "start": "2027-01-02T01:40:00+01:00",
+          "stop": "2027-01-02T02:30:00+01:00",
           "category": "Dokumentation",
           "desc": "Sieben Jahre nach der Hochzeit mit dem wesentlich älteren Jack verschwindet Emelita Reeves spurlos. Freunden hatte sie erzählt, sie wolle…"
         },
         {
           "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T02:40:00+01:00",
-          "stop": "2027-01-02T03:25:00+01:00",
+          "start": "2027-01-02T02:30:00+01:00",
+          "stop": "2027-01-02T03:15:00+01:00",
           "category": "Dokumentation",
           "desc": "Eine 29-jährige Frau wird bei einer Bombenexplosion in ihrem eigenen Haus getötet. Der Attentäter hat kaum Spuren hinterlassen. Deshalb m…"
         },
         {
           "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T03:25:00+01:00",
-          "stop": "2027-01-02T04:15:00+01:00",
+          "start": "2027-01-02T03:15:00+01:00",
+          "stop": "2027-01-02T04:05:00+01:00",
           "category": "Dokumentation",
           "desc": "Ein Mann wird verdächtigt, seine Frau getötet zu haben. Alles spricht gegen ihn, und die Spuren auf der Leiche scheinen seine Schuld eind…"
         },
         {
           "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T04:15:00+01:00",
-          "stop": "2027-01-02T05:00:00+01:00",
+          "start": "2027-01-02T04:05:00+01:00",
+          "stop": "2027-01-02T04:50:00+01:00",
           "category": "Dokumentation",
           "desc": "Die Leiche einer 20-jährige Frau wird nur wenige Kilometer von ihrem Haus entfernt gefunden, mit einer Schusswunde im Kopf. / Eine tödlic…"
         },
         {
           "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T05:00:00+01:00",
-          "stop": "2027-01-02T05:10:00+01:00",
+          "start": "2027-01-02T04:50:00+01:00",
+          "stop": "2027-01-02T05:40:00+01:00",
           "category": "Dokumentation",
           "desc": "In Kalifornien wurde ein älteres Paar ausgeraubt und ermordet. Der Täter konnte nicht ermittelt werden. Zehn Jahre später findet ein Fore…"
         },
         {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T05:10:00+01:00",
-          "stop": "2027-01-02T05:55:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Die neunjährige Cyndi will nachmittags eine Freundin besuchen und wird seitdem nicht mehr gesehen. Ihre Mutter Rhonda Hebison ruft am Abe…"
+          "title": "CSI: New York",
+          "start": "2027-01-02T05:40:00+01:00",
+          "stop": "2027-01-02T06:20:00+01:00",
+          "category": "Krimi",
+          "desc": "Der 19-jährige Student Jeremy wird seit einer Woche vermisst. Seine Eltern erhalten eine Nachricht von einem anonymen Anrufer, der ihnen…"
         },
         {
           "title": "CSI: New York",
-          "start": "2027-01-02T05:55:00+01:00",
-          "stop": "2027-01-02T06:45:00+01:00",
+          "start": "2027-01-02T06:20:00+01:00",
+          "stop": "2027-01-02T07:05:00+01:00",
           "category": "Krimi",
           "desc": "Zwischen der festlichen Dekoration eines Kaufhauses liegt die blutüberströmte Leiche des Filialleiters Richard Grossman. Das CSI-Team ste…"
         },
         {
           "title": "Criminal Intent - Verbrechen im Visier",
-          "start": "2027-01-02T06:45:00+01:00",
-          "stop": "2027-01-02T07:25:00+01:00",
+          "start": "2027-01-02T07:05:00+01:00",
+          "stop": "2027-01-02T07:50:00+01:00",
           "category": "Krimi",
           "desc": "Der erzkonservative Pfarrer Riggins befindet sich mit dem Kirchenkritiker Dr. Corliss auf einer Vortragsreihe. Eines Abends wird die Frau…"
         },
         {
           "title": "Criminal Intent - Verbrechen im Visier",
-          "start": "2027-01-02T07:25:00+01:00",
-          "stop": "2027-01-02T08:25:00+01:00",
+          "start": "2027-01-02T07:50:00+01:00",
+          "stop": "2027-01-02T08:55:00+01:00",
           "category": "Krimi",
           "desc": "Der Sohn eines Richters wird vor dem Gerichtsgebäude erschossen, in dem sein Vater arbeitet. Dieser hatte kurz zuvor einen Rapper wegen R…"
         },
         {
           "title": "Criminal Intent - Verbrechen im Visier",
-          "start": "2027-01-02T08:25:00+01:00",
-          "stop": "2027-01-02T09:20:00+01:00",
+          "start": "2027-01-02T08:55:00+01:00",
+          "stop": "2027-01-02T09:40:00+01:00",
           "category": "Krimi",
           "desc": "Der Arzt Dr. Mallory wird von einer Patientin tot aufgefunden. Goren und Eames stellen fest, dass ihm Medikamente und Rezeptblöcke gestoh…"
         },
         {
           "title": "Criminal Intent - Verbrechen im Visier",
-          "start": "2027-01-02T09:20:00+01:00",
-          "stop": "2027-01-02T10:05:00+01:00",
+          "start": "2027-01-02T09:40:00+01:00",
+          "stop": "2027-01-02T10:35:00+01:00",
           "category": "Krimi",
           "desc": "Die Astronautin Jessica Hart wird tot in ihrem Hotelzimmer aufgefunden. Schnell fällt der Verdacht auf ihren Kollegen Craig. Doch Goren u…"
         },
         {
           "title": "Criminal Intent - Verbrechen im Visier",
-          "start": "2027-01-02T10:05:00+01:00",
-          "stop": "2027-01-02T11:00:00+01:00",
+          "start": "2027-01-02T10:35:00+01:00",
+          "stop": "2027-01-02T11:15:00+01:00",
           "category": "Krimi",
           "desc": "Der drogensüchtige Justin Holland bricht tot in der Disko zusammen. Logan und Wheeler ist zunächst nicht klar, ob er an einer Überdosis g…"
         },
         {
           "title": "Criminal Intent - Verbrechen im Visier",
-          "start": "2027-01-02T11:00:00+01:00",
-          "stop": "2027-01-02T11:50:00+01:00",
+          "start": "2027-01-02T11:15:00+01:00",
+          "stop": "2027-01-02T12:05:00+01:00",
           "category": "Krimi",
           "desc": "Ein Besuch bei seiner todkranken Mutter weckt in Goren verdrängte Erinnerungen an seine schwierige Familiengeschichte. Belastet mit diese…"
         },
         {
           "title": "Shopping Queen",
-          "start": "2027-01-02T11:50:00+01:00",
-          "stop": "2027-01-02T12:50:00+01:00",
+          "start": "2027-01-02T12:05:00+01:00",
+          "stop": "2027-01-02T13:00:00+01:00",
           "category": "Reality",
           "desc": "Motto in Saarbrücken: Warm ums Herz! Style dich mit einem neuen Winterkleid! Pro Woche treten fünf Frauen an fünf Tagen gegeneinander an,…"
         },
         {
           "title": "Shopping Queen",
-          "start": "2027-01-02T12:50:00+01:00",
-          "stop": "2027-01-02T13:50:00+01:00",
+          "start": "2027-01-02T13:00:00+01:00",
+          "stop": "2027-01-02T14:00:00+01:00",
           "category": "Reality",
           "desc": "Motto in Saarbrücken: Warm ums Herz! Style dich mit einem neuen Winterkleid! Pro Woche treten fünf Frauen an fünf Tagen gegeneinander an,…"
         },
         {
           "title": "Shopping Queen",
-          "start": "2027-01-02T13:50:00+01:00",
-          "stop": "2027-01-02T14:50:00+01:00",
+          "start": "2027-01-02T14:00:00+01:00",
+          "stop": "2027-01-02T14:55:00+01:00",
           "category": "Reality",
           "desc": "Motto in Saarbrücken: Warm ums Herz! Style dich mit einem neuen Winterkleid! Pro Woche treten fünf Frauen an fünf Tagen gegeneinander an,…"
         },
         {
           "title": "Shopping Queen",
-          "start": "2027-01-02T14:50:00+01:00",
-          "stop": "2027-01-02T15:50:00+01:00",
+          "start": "2027-01-02T14:55:00+01:00",
+          "stop": "2027-01-02T15:55:00+01:00",
           "category": "Reality",
           "desc": "Motto in Saarbrücken: Warm ums Herz! Style dich mit einem neuen Winterkleid! Pro Woche treten fünf Frauen an fünf Tagen gegeneinander an,…"
         },
         {
           "title": "Shopping Queen",
-          "start": "2027-01-02T15:50:00+01:00",
+          "start": "2027-01-02T15:55:00+01:00",
           "stop": "2027-01-02T16:50:00+01:00",
           "category": "Reality",
           "desc": "Motto in Saarbrücken: Warm ums Herz! Style dich mit einem neuen Winterkleid! Pro Woche treten fünf Frauen an fünf Tagen gegeneinander an,…"
@@ -2348,6 +2243,34 @@
           "stop": "2027-01-02T17:55:00+01:00",
           "category": "Natur und Tiere",
           "desc": "Fundus wiegt inzwischen 53 Kilo und zieht ordentlich an der Leine, besonders wenn andere Hunde in Sichtweite geraten. Deshalb sucht sie H…"
+        },
+        {
+          "title": "hundkatzemaus",
+          "start": "2027-01-02T17:55:00+01:00",
+          "stop": "2027-01-02T19:10:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Kate Kitchenham überprüft auf Burg Nagezahn sechs hartnäckige Mythen über die richtige Fütterung von Meerschweinchen. Dabei erklären die…"
+        },
+        {
+          "title": "Harte Hunde - Ralf Seeger greift ein",
+          "start": "2027-01-02T19:10:00+01:00",
+          "stop": "2027-01-02T20:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Ralf Seeger und sein Team unterstützen den Tierschutzhof Equi Canis bei der Aufnahme von 29 aus einer illegalen Zucht befreiten Dackeln.…"
+        },
+        {
+          "title": "Jumanji: Willkommen im Dschungel",
+          "start": "2027-01-02T20:15:00+01:00",
+          "stop": "2027-01-02T22:25:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Vier Schüler landen im abenteuerlichen Videogame-Dschungel, verwandelt in die Spielcharaktere (u.a. Dwayne Johnson, Jack Black und Kevin…"
+        },
+        {
+          "title": "Fast & Furious 9",
+          "start": "2027-01-02T22:25:00+01:00",
+          "stop": "2027-01-03T01:00:00+01:00",
+          "category": "Action",
+          "desc": "Gerne würde Dom Toretto mit seiner Letty und der Familie in Ruhe leben. Doch da taucht überraschend sein Bruder Jakob auf, der mit ihm no…"
         }
       ]
     }
