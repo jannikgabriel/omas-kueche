@@ -1,79 +1,9 @@
 {
-  "updatedAt": "2027-01-01T17:33:28.210014+01:00",
+  "updatedAt": "2027-01-02T05:31:12.633365+01:00",
   "channels": [
     {
       "name": "Das Erste",
       "programs": [
-        {
-          "title": "Sportschau",
-          "start": "2027-01-01T14:00:00+01:00",
-          "stop": "2027-01-01T19:00:00+01:00",
-          "category": "Sport",
-          "desc": "Vierschanzentournee Berichte und Hintergründe aus Garmisch-Partenkirchen ca. 14.15 Langlauf-Weltcup Sprint Frauen und Männer Reporter: Je…"
-        },
-        {
-          "title": "Being Sven Hannawald (1/3)",
-          "start": "2027-01-01T19:00:00+01:00",
-          "stop": "2027-01-01T19:30:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Schon als Kind war Sven Hannawalds großer Traum, eines Tages die Vierschanzentournee zu gewinnen. Im DDR-Sportsystem wird sein Talent frü…"
-        },
-        {
-          "title": "Being Sven Hannawald (2/3)",
-          "start": "2027-01-01T19:30:00+01:00",
-          "stop": "2027-01-01T20:00:00+01:00",
-          "category": "Dokumentation",
-          "desc": "In Bischofshofen 1998 nutzt Sven Hannawald seine letzte Chance und schafft den Sprung in die Weltspitze. Kurz darauf gewinnt er bei den O…"
-        },
-        {
-          "title": "Tagesschau",
-          "start": "2027-01-01T20:00:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
-        },
-        {
-          "title": "Tatort: Schützenfest",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T21:45:00+01:00",
-          "category": "Krimi",
-          "desc": "In der Kult-Krimiserie begeben sich Kommissarinnen und Kommissare in unterschiedlichen deutschsprachigen Regionen auf Verbrecherjagd. Dab…"
-        },
-        {
-          "title": "Maria Wern, Kripo Gotland - In dunkler Nacht",
-          "start": "2027-01-01T21:45:00+01:00",
-          "stop": "2027-01-01T23:15:00+01:00",
-          "category": "Krimi",
-          "desc": "Ein Junge verschwindet während eines Pfadfinderlagers, und Maria sowie ihr Team werden zum Einsatzort gerufen. Eine intensive Suchaktion…"
-        },
-        {
-          "title": "Tagesthemen",
-          "start": "2027-01-01T23:15:00+01:00",
-          "stop": "2027-01-01T23:35:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Die Sendung untersucht unter anderem, wie erfüllbar die Forderungen vom 1. Mai wirklich sind. Außerdem schaut sie auf die Proteste gegen…"
-        },
-        {
-          "title": "Das Wort zum Jahresbeginn",
-          "start": "2027-01-01T23:35:00+01:00",
-          "stop": "2027-01-01T23:40:00+01:00",
-          "category": "Gesellschaft",
-          "desc": "Pfarrer Wolfgang Beck aus Hildesheim spricht das Wort zum Jahresbeginn."
-        },
-        {
-          "title": "Knives Out - Mord ist Familiensache",
-          "start": "2027-01-01T23:40:00+01:00",
-          "stop": "2027-01-02T01:48:00+01:00",
-          "category": "Fantasy",
-          "desc": "Als der berühmte Krimiautor Harlan Thrombey am Tag nach seinem 85. Geburtstag tot aufgefunden wird, ermittelt der Privatdetektiv Benoit B…"
-        },
-        {
-          "title": "Tagesschau",
-          "start": "2027-01-02T01:48:00+01:00",
-          "stop": "2027-01-02T01:50:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
-        },
         {
           "title": "Maria Wern, Kripo Gotland - In dunkler Nacht",
           "start": "2027-01-02T01:50:00+01:00",
@@ -297,89 +227,103 @@
           "stop": "2027-01-03T06:55:00+01:00",
           "category": "Fantasy",
           "desc": "Im Harz gibt es eine Sage, die erzählt, dass einst der Teufel eine Waldmühle in Brand gesteckt hat. In Wirklichkeit war es allerdings ein…"
+        },
+        {
+          "title": "Meister Eder und sein Pumuckl (14/52)",
+          "start": "2027-01-03T06:55:00+01:00",
+          "stop": "2027-01-03T07:15:00+01:00",
+          "category": "Kinder",
+          "desc": "Pumuckl sieht zum ersten Mal in seinem Leben Schnee und ist vollauf begeistert. Der kleine Kobold will alles ausprobieren, was man mit Sc…"
+        },
+        {
+          "title": "Meister Eder und sein Pumuckl (15/52)",
+          "start": "2027-01-03T07:15:00+01:00",
+          "stop": "2027-01-03T07:40:00+01:00",
+          "category": "Kinder",
+          "desc": "In der Werkstatt wird es immer kälter. Pumuckl leidet unter der Kälte. Meister Eder möchte für seinen kleinen Kobold einige Kleidungsstüc…"
+        },
+        {
+          "title": "Märchenreise: Tischlein deck dich",
+          "start": "2027-01-03T07:40:00+01:00",
+          "stop": "2027-01-03T08:05:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Moderatorin Clarissa da Silva geht auf den Grund der Märchengeschichten aus Deutschland."
+        },
+        {
+          "title": "Anne auf Green Gables (3/3)",
+          "start": "2027-01-03T08:05:00+01:00",
+          "stop": "2027-01-03T09:30:00+01:00",
+          "category": "Drama",
+          "desc": "Anne rettet Dianas kleiner Schwester das Leben. Zur Versöhnung lädt Dianas Mutter Anne auf den Weihnachtsball ein. Doch als sie über Nach…"
+        },
+        {
+          "title": "Die Sendung mit der Maus",
+          "start": "2027-01-03T09:30:00+01:00",
+          "stop": "2027-01-03T10:00:00+01:00",
+          "category": "Animation",
+          "desc": "Hilfreiche Antworten auf kindliche Fragen werden in informativen Sachgeschichten beantwortet. Außerdem unterhalten die Maus, die Ente und…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2027-01-03T10:00:00+01:00",
+          "stop": "2027-01-03T10:03:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Der starke Hans",
+          "start": "2027-01-03T10:03:00+01:00",
+          "stop": "2027-01-03T11:00:00+01:00",
+          "category": "Drama",
+          "desc": "Seit Kindertagen verbindet Hans eine tiefe Freundschaft mit Prinzessin Sarah. Schon damals machten sie Bekanntschaft mit den dunklen Kräf…"
+        },
+        {
+          "title": "Das Märchen vom goldenen Taler",
+          "start": "2027-01-03T11:00:00+01:00",
+          "stop": "2027-01-03T12:00:00+01:00",
+          "category": "Drama",
+          "desc": "In einem kleinen Dorf herrscht große Traurigkeit und Mutlosigkeit. Was die Bewohner auch tun, im Dorf wächst nichts außer Kohl. Doch das…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2027-01-03T12:00:00+01:00",
+          "stop": "2027-01-03T12:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Arzt mit Nebenwirkung",
+          "start": "2027-01-03T12:15:00+01:00",
+          "stop": "2027-01-03T13:45:00+01:00",
+          "category": "Romantik",
+          "desc": "Als die Fachärztin für chinesische Heilkunde Janne den Landarzt und Adrenalinjunkie Fabian nach einem Motorradunfall reanimiert, engagier…"
+        },
+        {
+          "title": "Zimmer mit Stall - Ab in die Berge",
+          "start": "2027-01-03T13:45:00+01:00",
+          "stop": "2027-01-03T15:15:00+01:00",
+          "category": "Komödie",
+          "desc": "Die Flugbegleiterin Sophie liebt die Veränderung. Ihr neuester Plan verlangt nach frischer Luft und einem kompletten Neuanfang im Grünen.…"
+        },
+        {
+          "title": "Tagesschau",
+          "start": "2027-01-03T15:15:00+01:00",
+          "stop": "2027-01-03T15:30:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzis…"
+        },
+        {
+          "title": "Sportschau",
+          "start": "2027-01-03T15:30:00+01:00",
+          "stop": "2027-01-03T19:15:00+01:00",
+          "category": "Sport",
+          "desc": "Langlauf-Weltcup 15 km Verfolgung Frauen Reporter: Jens Jörg Rieck Zusammenfassung aus Les Rousses ca. 15.40 Langlauf-Weltcup 15 km Verfo…"
         }
       ]
     },
     {
       "name": "ZDF",
       "programs": [
-        {
-          "title": "Bares für Rares - Lieblingsstücke",
-          "start": "2027-01-01T13:50:00+01:00",
-          "stop": "2027-01-01T15:40:00+01:00",
-          "category": "Ratgeber",
-          "desc": "Von Omas Küchenschrank bis hin zum begehrten Sammlerstück wird jede Art von Trödel verkauft. Der Moderator Horst Lichter vermittelt zwisc…"
-        },
-        {
-          "title": "ZDFheute",
-          "start": "2027-01-01T15:40:00+01:00",
-          "stop": "2027-01-01T15:45:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
-        },
-        {
-          "title": "Die Helene Fischer-Show",
-          "start": "2027-01-01T15:45:00+01:00",
-          "stop": "2027-01-01T19:00:00+01:00",
-          "category": "Musik",
-          "desc": "Helene Fischer präsentiert auch 2024 ihre Show mit nationalen und internationalen Stars. Das Publikum erwartet ein Programm mit besondere…"
-        },
-        {
-          "title": "heute",
-          "start": "2027-01-01T19:00:00+01:00",
-          "stop": "2027-01-01T19:15:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Das Nachrichtenmagazin informiert über aktuelle Meldungen aus Deutschland und der Welt."
-        },
-        {
-          "title": "Terra X",
-          "start": "2027-01-01T19:15:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "Wissen",
-          "desc": "Deutschland 2026 Pünktlich zum Beethoven-Jahr 2027 begibt sich der junge Pianist und TikTok-Star Louis Philippson auf eine faszinierende…"
-        },
-        {
-          "title": "Das Traumschiff",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T21:45:00+01:00",
-          "category": "Romantik",
-          "desc": "Das Schiff nimmt Kurs auf Phu Quoc, eine vietnamesische Insel, die mit ihrer tropischen Schönheit und jahrhundertealten Kultur nicht nur…"
-        },
-        {
-          "title": "Kreuzfahrt ins Glück",
-          "start": "2027-01-01T21:45:00+01:00",
-          "stop": "2027-01-01T23:15:00+01:00",
-          "category": "Romantik",
-          "desc": "Stefanie und ihr bester Freund Lukas erinnern sich an ein altes Versprechen. Sollten sie bis zu ihrem vierzigsten Geburtstag solo sein, h…"
-        },
-        {
-          "title": "ZDFheute",
-          "start": "2027-01-01T23:15:00+01:00",
-          "stop": "2027-01-01T23:20:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
-        },
-        {
-          "title": "Holland",
-          "start": "2027-01-01T23:20:00+01:00",
-          "stop": "2027-01-02T01:00:00+01:00",
-          "category": "Thriller",
-          "desc": "Das Leben ist ein Tulpenbeet in der makellosen Stadt Holland in Michigan, USA. So zumindest scheint es, bis die pedantische Schullehrerin…"
-        },
-        {
-          "title": "Terra X",
-          "start": "2027-01-02T01:00:00+01:00",
-          "stop": "2027-01-02T01:45:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Der Nordseeraum bietet Landschaften von großer Schönheit, über und unter Wasser. Luftaufnahmen zeigen Impressionen dieses beeindruckenden…"
-        },
-        {
-          "title": "Terra X",
-          "start": "2027-01-02T01:45:00+01:00",
-          "stop": "2027-01-02T02:30:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Mit der Hanse taucht im Mittelalter eine neue Macht im Nordseeraum auf. Aus geschäftlichen Absprachen und einem lockeren Kaufmannsbund en…"
-        },
         {
           "title": "Terra X",
           "start": "2027-01-02T02:30:00+01:00",
@@ -673,96 +617,166 @@
           "stop": "2027-01-03T05:40:00+01:00",
           "category": "Dokumentation",
           "desc": "Menschen mit Behinderung oder Menschen in sozialer Not berichten selbst von ihrem Lebensalltag."
+        },
+        {
+          "title": "Bares für Rares - Lieblingsstücke",
+          "start": "2027-01-03T05:40:00+01:00",
+          "stop": "2027-01-03T06:00:00+01:00",
+          "category": "Ratgeber",
+          "desc": "Horst Lichter, seine Experten und Händler präsentieren und kommentieren ihre Lieblingsstücke."
+        },
+        {
+          "title": "Pip und Posy",
+          "start": "2027-01-03T06:00:00+01:00",
+          "stop": "2027-01-03T06:10:00+01:00",
+          "category": "Animation",
+          "desc": "Pip schenkt Posy eine supercoole Pinguin-Piraten-Figur. Doch Pip hat schon so eine, aber er möchte Posy nicht kränken. Also versteckt Pip…"
+        },
+        {
+          "title": "Pip und Posy",
+          "start": "2027-01-03T06:10:00+01:00",
+          "stop": "2027-01-03T06:15:00+01:00",
+          "category": "Animation",
+          "desc": "Pip hat Schnupfen. Posy kümmert sich als Dr. Posy um ihn: laut, liebevoll und lebendig im Posy-Stil. Das ist zu viel für Pip. Jetzt muss…"
+        },
+        {
+          "title": "Zogg",
+          "start": "2027-01-03T06:15:00+01:00",
+          "stop": "2027-01-03T06:25:00+01:00",
+          "category": "Animation",
+          "desc": "Nachdem sie 799 Jahre in Folge die Großen Gnomen-Spiele gewonnen hat, sorgt sich Great Gnanna, dass sie ihren Titel nicht verteidigen kan…"
+        },
+        {
+          "title": "Zogg",
+          "start": "2027-01-03T06:25:00+01:00",
+          "stop": "2027-01-03T06:40:00+01:00",
+          "category": "Animation",
+          "desc": "Als Mara Pearl als vernünftig bezeichnet, will diese beweisen, wie viel Spaß sie machen kann. Weil sie jedoch unkonzentriert ist, unterla…"
+        },
+        {
+          "title": "Pettersson und Findus",
+          "start": "2027-01-03T06:40:00+01:00",
+          "stop": "2027-01-03T06:55:00+01:00",
+          "category": "Animation",
+          "desc": "Weil der alte Pettersson schon lange alleine lebt, bringt ihm eines Tages Nachbarin Andersson ein junges Kätzchen. Pettersson, froh über…"
+        },
+        {
+          "title": "Magic Pranks",
+          "start": "2027-01-03T06:55:00+01:00",
+          "stop": "2027-01-03T07:20:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Mithilfe der Ehrlich Brothers haben Kinder die Möglichkeit, Personen ihrer Wahl hereinzulegen. Es ist die erste magische Prank-Show, in d…"
+        },
+        {
+          "title": "Bibi Blocksberg",
+          "start": "2027-01-03T07:20:00+01:00",
+          "stop": "2027-01-03T07:45:00+01:00",
+          "category": "Animation",
+          "desc": "Die Blocksbergs feiern ein Fest. Allerdings geht die Einladung an die neuen Nachbarn, die Familie Singer, verloren. Bibi erhält von Luigi…"
+        },
+        {
+          "title": "Bibi und Tina",
+          "start": "2027-01-03T07:45:00+01:00",
+          "stop": "2027-01-03T08:10:00+01:00",
+          "category": "Animation",
+          "desc": "Bei einem Ausritt finden Bibi, Tina und Alex zwei herrenlose Lipizzaner, die in einem Pferdeanhänger eingeschlossen sind und verzweifelt…"
+        },
+        {
+          "title": "Löwenzahn",
+          "start": "2027-01-03T08:10:00+01:00",
+          "stop": "2027-01-03T08:35:00+01:00",
+          "category": "Kinder",
+          "desc": "Katastrophe! Die Müllabfuhr streikt, die Tonnen quellen über und langsam stinkt das Ganze zum Himmel. Fritz Fuchs weiß Abhilfe: Einfach m…"
+        },
+        {
+          "title": "1, 2 oder 3",
+          "start": "2027-01-03T08:35:00+01:00",
+          "stop": "2027-01-03T09:03:00+01:00",
+          "category": "Kinder",
+          "desc": "Für die Kandidaten und Elton dreht sich alles um das Thema \"Ecken und Zacken\"."
+        },
+        {
+          "title": "37°Leben",
+          "start": "2027-01-03T09:03:00+01:00",
+          "stop": "2027-01-03T09:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die Show greift gesellschaftlich relevante Themen auf und rückt sie ins Zentrum."
+        },
+        {
+          "title": "Katholischer Gottesdienst",
+          "start": "2027-01-03T09:30:00+01:00",
+          "stop": "2027-01-03T10:15:00+01:00",
+          "category": "Gesellschaft",
+          "desc": "Verschiedene katholische Gottesdienste in Deutschland werden übertragen. Mit dabei sind zum Beispiel Ostergottesdienste, Weihnachtsmessen…"
+        },
+        {
+          "title": "Bares für Rares - Lieblingsstücke",
+          "start": "2027-01-03T10:15:00+01:00",
+          "stop": "2027-01-03T11:10:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Horst Lichter und seine Experten präsentieren und kommentieren ihre Lieblingsstücke aus den vergangenen Trödel-Sendungen. Die schönsten u…"
+        },
+        {
+          "title": "ZDFheute",
+          "start": "2027-01-03T11:10:00+01:00",
+          "stop": "2027-01-03T11:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
+        },
+        {
+          "title": "ZDFsportstudio live",
+          "start": "2027-01-03T11:15:00+01:00",
+          "stop": "2027-01-03T14:00:00+01:00",
+          "category": "Sport",
+          "desc": "Der 1. Lauf in der Zusammenfassung sowie der 2. Lauf beim Weltcup-Slalom der Männer aus Kranjska Gora/Slowenien. Kommentator: Fabian Mese…"
+        },
+        {
+          "title": "ZDFheute",
+          "start": "2027-01-03T14:00:00+01:00",
+          "stop": "2027-01-03T14:02:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Gezeigt werden aktuelle Nachrichten und Videos aus Deutschland, aus Europa und aller Welt."
+        },
+        {
+          "title": "ZDFsportstudio live",
+          "start": "2027-01-03T14:02:00+01:00",
+          "stop": "2027-01-03T15:35:00+01:00",
+          "category": "Sport",
+          "desc": "4x6 km Staffel Frauen, Übertragung aus Pokljuka/Slowenien, Kommentator: Volker Grube, Co-Kommentator: Sven Fischer, Moderation: Alexander…"
+        },
+        {
+          "title": "Orangen - Genuss mit Beigeschmack",
+          "start": "2027-01-03T15:35:00+01:00",
+          "stop": "2027-01-03T16:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Zitrusfrüchte sind kaum mehr aus unserer Ernährung wegzudenken. Was aber kaum jemand weiß: Das Konzentrat dafür kommt aus Brasilien. Dort…"
+        },
+        {
+          "title": "Die Rosenheim-Cops",
+          "start": "2027-01-03T16:15:00+01:00",
+          "stop": "2027-01-03T17:00:00+01:00",
+          "category": "Krimi",
+          "desc": "In der Großmolkerei Kugler macht die Sekretärin Bettina Schmiedbauer morgens eine schreckliche Entdeckung: Molkereichef Heinrich Kugler w…"
+        },
+        {
+          "title": "heute",
+          "start": "2027-01-03T17:00:00+01:00",
+          "stop": "2027-01-03T17:15:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Das Nachrichtenmagazin informiert über aktuelle Meldungen aus Deutschland und der Welt."
+        },
+        {
+          "title": "Die Rosenheim-Cops",
+          "start": "2027-01-03T17:15:00+01:00",
+          "stop": "2027-01-03T18:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Neuigkeiten im Rosenheimer Kommissariat: Während Sven Hansen im Urlaub ist, bekommen die Kollegen Unterstützung von Sebastian König. Dass…"
         }
       ]
     },
     {
       "name": "NDR",
       "programs": [
-        {
-          "title": "2026 – Das Quiz",
-          "start": "2027-01-01T13:15:00+01:00",
-          "stop": "2027-01-01T16:30:00+01:00",
-          "category": "Quizshow",
-          "desc": ""
-        },
-        {
-          "title": "Land im Gezeitenstrom",
-          "start": "2027-01-01T16:30:00+01:00",
-          "stop": "2027-01-01T18:00:00+01:00",
-          "category": "Naturdoku",
-          "desc": ""
-        },
-        {
-          "title": "SH: Eine Jahrhundertliebe",
-          "start": "2027-01-01T18:00:00+01:00",
-          "stop": "2027-01-01T18:06:00+01:00",
-          "category": "Langzeitbeziehungsdoku",
-          "desc": ""
-        },
-        {
-          "title": "HB: buten un binnen; sportblitz",
-          "start": "2027-01-01T18:06:00+01:00",
-          "stop": "2027-01-01T18:13:00+01:00",
-          "category": "Regionalmagazin",
-          "desc": ""
-        },
-        {
-          "title": "HB: buten un binnen; wetter",
-          "start": "2027-01-01T18:13:00+01:00",
-          "stop": "2027-01-01T18:45:00+01:00",
-          "category": "Regionalmagazin",
-          "desc": ""
-        },
-        {
-          "title": "Erfolgsrezept – Die Geschichte der Kochshows",
-          "start": "2027-01-01T18:45:00+01:00",
-          "stop": "2027-01-01T19:30:00+01:00",
-          "category": "Dokumentation",
-          "desc": ""
-        },
-        {
-          "title": "HH: Hamburg Journal",
-          "start": "2027-01-01T19:30:00+01:00",
-          "stop": "2027-01-01T19:58:00+01:00",
-          "category": "Regionalmagazin",
-          "desc": ""
-        },
-        {
-          "title": "HB: buten un binnen; wetter",
-          "start": "2027-01-01T19:58:00+01:00",
-          "stop": "2027-01-01T20:00:00+01:00",
-          "category": "Regionalmagazin",
-          "desc": ""
-        },
-        {
-          "title": "Tagesschau",
-          "start": "2027-01-01T20:00:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "Nachrichten",
-          "desc": ""
-        },
-        {
-          "title": "35 Jahre DAS! – Ab aufs Rote Sofa",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T21:45:00+01:00",
-          "category": "Jubiläumsdoku",
-          "desc": ""
-        },
-        {
-          "title": "Das Lustigste aus der NDR Talk Show",
-          "start": "2027-01-01T21:45:00+01:00",
-          "stop": "2027-01-01T23:45:00+01:00",
-          "category": "Talkshow",
-          "desc": ""
-        },
-        {
-          "title": "Inas Nacht – Best of Singen & Sabbeln",
-          "start": "2027-01-01T23:45:00+01:00",
-          "stop": "2027-01-02T00:45:00+01:00",
-          "category": "Late-Night-Show",
-          "desc": ""
-        },
         {
           "title": "Das Lustigste aus der NDR Talk Show",
           "start": "2027-01-02T00:45:00+01:00",
@@ -1042,82 +1056,138 @@
           "stop": "2027-01-03T06:00:00+01:00",
           "category": "Talkmagazin",
           "desc": ""
+        },
+        {
+          "title": "Nordtour",
+          "start": "2027-01-03T06:00:00+01:00",
+          "stop": "2027-01-03T06:45:00+01:00",
+          "category": "Reisemagazin",
+          "desc": ""
+        },
+        {
+          "title": "Edgar, das Super-Karibu",
+          "start": "2027-01-03T06:45:00+01:00",
+          "stop": "2027-01-03T06:55:00+01:00",
+          "category": "Animationsserie",
+          "desc": ""
+        },
+        {
+          "title": "Edgar, das Super-Karibu",
+          "start": "2027-01-03T06:55:00+01:00",
+          "stop": "2027-01-03T07:15:00+01:00",
+          "category": "Animationsserie",
+          "desc": ""
+        },
+        {
+          "title": "Die Tierärzte – Retter mit Herz",
+          "start": "2027-01-03T07:15:00+01:00",
+          "stop": "2027-01-03T08:00:00+01:00",
+          "category": "Doku",
+          "desc": ""
+        },
+        {
+          "title": "Neujahrskonzert aus dem Teatro La Fenice Venedig",
+          "start": "2027-01-03T08:00:00+01:00",
+          "stop": "2027-01-03T09:00:00+01:00",
+          "category": "Konzert",
+          "desc": ""
+        },
+        {
+          "title": "Nordmagazin",
+          "start": "2027-01-03T09:00:00+01:00",
+          "stop": "2027-01-03T09:30:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Hamburg Journal",
+          "start": "2027-01-03T09:30:00+01:00",
+          "stop": "2027-01-03T10:00:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Schleswig-Holstein Magazin",
+          "start": "2027-01-03T10:00:00+01:00",
+          "stop": "2027-01-03T10:30:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "buten un binnen; regionalmagazin",
+          "start": "2027-01-03T10:30:00+01:00",
+          "stop": "2027-01-03T11:00:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Hallo Niedersachsen",
+          "start": "2027-01-03T11:00:00+01:00",
+          "stop": "2027-01-03T11:30:00+01:00",
+          "category": "Regionalmagazin",
+          "desc": ""
+        },
+        {
+          "title": "Hilfe, die Familie kommt",
+          "start": "2027-01-03T11:30:00+01:00",
+          "stop": "2027-01-03T13:00:00+01:00",
+          "category": "Komödie",
+          "desc": ""
+        },
+        {
+          "title": "Unsere Geschichte – Als die Winter noch kalt waren",
+          "start": "2027-01-03T13:00:00+01:00",
+          "stop": "2027-01-03T13:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": ""
+        },
+        {
+          "title": "Unsere Geschichte – Als die Winter noch kalt waren",
+          "start": "2027-01-03T13:45:00+01:00",
+          "stop": "2027-01-03T14:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": ""
+        },
+        {
+          "title": "Unsere Geschichte – Eingeschneit und festgefroren",
+          "start": "2027-01-03T14:30:00+01:00",
+          "stop": "2027-01-03T15:15:00+01:00",
+          "category": "Doku",
+          "desc": ""
+        },
+        {
+          "title": "Erfolgsrezept – Die Geschichte der Kochshows",
+          "start": "2027-01-03T15:15:00+01:00",
+          "stop": "2027-01-03T16:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": ""
+        },
+        {
+          "title": "Alles außer Kartoffeln",
+          "start": "2027-01-03T16:00:00+01:00",
+          "stop": "2027-01-03T16:30:00+01:00",
+          "category": "Dokumentationsreihe",
+          "desc": ""
+        },
+        {
+          "title": "Iss besser! Mit dem Ernährungs-Doc",
+          "start": "2027-01-03T16:30:00+01:00",
+          "stop": "2027-01-03T17:00:00+01:00",
+          "category": "Kochshow",
+          "desc": "Spaghetti alla puttanesca; Gemüseeintopf mit geschmorten Hackfleischbällchen; Crêpe Suzette mit geschmorten Orangenfilets."
+        },
+        {
+          "title": "Bingo! – Die Umweltlotterie",
+          "start": "2027-01-03T17:00:00+01:00",
+          "stop": "2027-01-03T18:00:00+01:00",
+          "category": "Umweltlotterie",
+          "desc": ""
         }
       ]
     },
     {
       "name": "3sat",
       "programs": [
-        {
-          "title": "Schicksalssinfonie",
-          "start": "2027-01-01T13:40:00+01:00",
-          "stop": "2027-01-01T14:40:00+01:00",
-          "category": "",
-          "desc": "\"Ta-ta-ta-taaaa\" - bestimmt schon mal gehört, aber wie geht es dann weiter? Beethovens berühmte \"Schicksalssinfonie\" wird für Kinder und…"
-        },
-        {
-          "title": "\"Diesen Kuss der ganzen Welt\" - Beethoven heute",
-          "start": "2027-01-01T14:40:00+01:00",
-          "stop": "2027-01-01T15:40:00+01:00",
-          "category": "Musik",
-          "desc": "Auch heute noch begeistert das einstige Komponisten-Genie Ludwig van Beethovens die Massen. Ein Filmteam dokumentiert in einer abenteuerl…"
-        },
-        {
-          "title": "Pastorale",
-          "start": "2027-01-01T15:40:00+01:00",
-          "stop": "2027-01-01T16:25:00+01:00",
-          "category": "Musik",
-          "desc": "In dieser Sendung werden verschiedene klassische Musikstücke von Sinfonieorchestern gespielt."
-        },
-        {
-          "title": "Beethoven - Louis Philippson trifft Keri-Lynn Wilson",
-          "start": "2027-01-01T16:25:00+01:00",
-          "stop": "2027-01-01T16:35:00+01:00",
-          "category": "",
-          "desc": "Deutschland 2026 In Warschau trifft Louis Philippson Dirigentin Keri-Lynn Wilson und die Geigerin Alisa Kuznetsova, die gerade mit dem Uk…"
-        },
-        {
-          "title": "Freudentänze",
-          "start": "2027-01-01T16:35:00+01:00",
-          "stop": "2027-01-01T17:15:00+01:00",
-          "category": "Musik",
-          "desc": "Unter Manfred Honeck spielt das hr-Sinfonieorchester Ludwig van Beethovens Sinfonie Nr. 7."
-        },
-        {
-          "title": "Fidelio",
-          "start": "2027-01-01T17:15:00+01:00",
-          "stop": "2027-01-01T19:35:00+01:00",
-          "category": "",
-          "desc": "\"Fidelio\" ist Ludwig van Beethovens einzige Oper. In Salzburg ist das beliebte und aufwühlende Werk des großen Komponisten mit Stars wie…"
-        },
-        {
-          "title": "Anne-Sophie Mutter spielt Beethoven",
-          "start": "2027-01-01T19:35:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "",
-          "desc": "Konzert, USA 2023 Ein stimmungsvolles Konzert von Anne-Sophie Mutter und dem Pittsburgh Symphony Orchestra. Auf dem Programm steht das Tr…"
-        },
-        {
-          "title": "Louis van Beethoven",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T22:15:00+01:00",
-          "category": "Drama",
-          "desc": "Der achtjährige Louis van Beethoven wächst im provinziellen Bonn auf und gilt als musikalisches Wunderkind. Die Versuche seines Vaters Je…"
-        },
-        {
-          "title": "Berlin feiert Beethoven",
-          "start": "2027-01-01T22:15:00+01:00",
-          "stop": "2027-01-02T00:05:00+01:00",
-          "category": "Musik",
-          "desc": "Nach Zeiten kulturellen Stillstands beginnt die Staatsoper Berlin die Spielzeit mit einem Paukenschlag. Die Hauptstadt feiert Beethoven m…"
-        },
-        {
-          "title": "Louis van Beethoven",
-          "start": "2027-01-02T00:05:00+01:00",
-          "stop": "2027-01-02T02:05:00+01:00",
-          "category": "Drama",
-          "desc": "Der achtjährige Louis van Beethoven wächst im provinziellen Bonn auf und gilt als musikalisches Wunderkind. Die Versuche seines Vaters Je…"
-        },
         {
           "title": "Schicksalssinfonie",
           "start": "2027-01-02T02:05:00+01:00",
@@ -1348,82 +1418,117 @@
           "stop": "2027-01-03T05:45:00+01:00",
           "category": "Dokumentation",
           "desc": "Schroffe Klippen und die Wucht der französischen Gezeiten prägen das Bild der Bretagne. Doch zwischen zerklüfteten Steilhängen findet man…"
+        },
+        {
+          "title": "Portugal mit Sarazar",
+          "start": "2027-01-03T05:45:00+01:00",
+          "stop": "2027-01-03T06:15:00+01:00",
+          "category": "Reisen",
+          "desc": "Der YouTuber und Gamer \"Sarazar\" unternimmt mit seinen Freunden Benni und Max eine Reise durch Portugal. Sie starten im Süden an der Alga…"
+        },
+        {
+          "title": "Andalusien - Spaniens maurischer Süden",
+          "start": "2027-01-03T06:15:00+01:00",
+          "stop": "2027-01-03T06:45:00+01:00",
+          "category": "Natur und Tiere",
+          "desc": "Umgeben vom Atlantischen Ozean und dem Mittelmeer bildet Andalusien mit dem Felsen von Gibraltar die südlichste Region der iberischen Hal…"
+        },
+        {
+          "title": "Südspanien von oben",
+          "start": "2027-01-03T06:45:00+01:00",
+          "stop": "2027-01-03T07:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Spaniens Süden ist reich an schönen Städten mit einer multikulturellen Architektur, Küche und Geschichte. Die Landschaft beeindruckt mit…"
+        },
+        {
+          "title": "Alpenpanorama",
+          "start": "2027-01-03T07:30:00+01:00",
+          "stop": "2027-01-03T09:00:00+01:00",
+          "category": "Nachrichten",
+          "desc": "Alpenpanorama zeigt über zahlreiche Web- und Panoramakameras täglich Livebilder aus ausgewählten Urlaubsorten und informiert über Tempera…"
+        },
+        {
+          "title": "ZIB",
+          "start": "2027-01-03T09:00:00+01:00",
+          "stop": "2027-01-03T09:05:00+01:00",
+          "category": "Politik",
+          "desc": "Seit 1955 informiert das österreichische Nachrichtenjournal Zeit im Bild am Vorabend über die aktuellen Geschehnisse und Ereignisse auf d…"
+        },
+        {
+          "title": "Einsamkeit - Gibt es ein Recht auf Verbundenheit?",
+          "start": "2027-01-03T09:05:00+01:00",
+          "stop": "2027-01-03T10:10:00+01:00",
+          "category": "",
+          "desc": "In der Schweizer Gesprächssendung \"Sternstunde Philosophie\" diskutieren Philosophen, Wissenschaftler und Künstler Themen einer immer komp…"
+        },
+        {
+          "title": "Kunst für die Ewigkeit: Raffael",
+          "start": "2027-01-03T10:10:00+01:00",
+          "stop": "2027-01-03T10:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Der Maler Raffael steht wie kaum ein anderer Künstler für das Ideal der Renaissance. Seine Kunst vereint Harmonie, Anmut und zeitlose Sch…"
+        },
+        {
+          "title": "Giganten der Kunst - Michelangelo",
+          "start": "2027-01-03T10:45:00+01:00",
+          "stop": "2027-01-03T11:30:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Es wird der Frage nachgegangen, was den Künstler Michelangelo Buonarroti antrieb, der in seiner Zeit, der Renaissance, die Bildhauerei un…"
+        },
+        {
+          "title": "Giganten der Kunst - Rembrandt",
+          "start": "2027-01-03T11:30:00+01:00",
+          "stop": "2027-01-03T12:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Rembrandt führte lange ein Leben im Licht, bevor die Schatten ihn in die Tiefe rissen. Mit seinen Porträts scheint er die Seele der Mensc…"
+        },
+        {
+          "title": "Giganten der Kunst - Van Gogh",
+          "start": "2027-01-03T12:15:00+01:00",
+          "stop": "2027-01-03T13:00:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Bis heute umringen den weltberühmten Maler Vincent van Gogh faszinierende Geschichten. Wie wurde aus einem vermeintlichen Dilettanten ein…"
+        },
+        {
+          "title": "ZIB",
+          "start": "2027-01-03T13:00:00+01:00",
+          "stop": "2027-01-03T13:10:00+01:00",
+          "category": "Politik",
+          "desc": "Seit 1955 informiert das österreichische Nachrichtenjournal Zeit im Bild am Vorabend über die aktuellen Geschehnisse und Ereignisse auf d…"
+        },
+        {
+          "title": "Tom Sawyers und Huckleberry Finns Abenteuer (1/4)",
+          "start": "2027-01-03T13:10:00+01:00",
+          "stop": "2027-01-03T14:40:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Tom wohnt mit seinem Bruder Sid bei Tante Polly. Huck aber hat kein Zuhause: Sein Vater ist ein Säufer und Herumtreiber. Als die beiden b…"
+        },
+        {
+          "title": "Tom Sawyers und Huckleberry Finns Abenteuer (2/4)",
+          "start": "2027-01-03T14:40:00+01:00",
+          "stop": "2027-01-03T16:05:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Tom und Huck glauben, Indianer-Joe los zu sein, und kehren nach Hause zurück, um für Muff Potter auszusagen. Als sie aber feststellen, da…"
+        },
+        {
+          "title": "Tom Sawyers und Huckleberry Finns Abenteuer (3/4)",
+          "start": "2027-01-03T16:05:00+01:00",
+          "stop": "2027-01-03T17:30:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Muff Potter, zu Unrecht des Mordes angeklagt, soll hängen. In der Gerichtsverhandlung überführen Tom und Huck Indianer-Joe, der jedoch fl…"
+        },
+        {
+          "title": "Tom Sawyers und Huckleberry Finns Abenteuer (4/4)",
+          "start": "2027-01-03T17:30:00+01:00",
+          "stop": "2027-01-03T19:00:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Tom und Huck begeben sich erneut auf die Suche nach dem Schatz von Indianer-Joe und haben Erfolg. Doch dann erfährt Hucks vagabundierende…"
         }
       ]
     },
     {
       "name": "arte",
       "programs": [
-        {
-          "title": "Der Untergang des römischen Reiches",
-          "start": "2027-01-01T14:01:00+01:00",
-          "stop": "2027-01-01T16:58:00+01:00",
-          "category": "Drama",
-          "desc": "Im Jahr 180 nach Christus hat Kaiser Marcus Aurelius das Römische Reich zum mächtigsten Imperium gemacht. Um seine große Vision von einem…"
-        },
-        {
-          "title": "Zu Tisch",
-          "start": "2027-01-01T16:58:00+01:00",
-          "stop": "2027-01-01T17:26:00+01:00",
-          "category": "Kochen",
-          "desc": "Wenn im Herbst geerntet wird, beginnt für Claudia Dollinger die Zeit des Fermentierens. Viele frische Produkte lassen sich einlegen und h…"
-        },
-        {
-          "title": "Okavango: Auf Tauchgang mit den Krokodilen",
-          "start": "2027-01-01T17:26:00+01:00",
-          "stop": "2027-01-01T18:18:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Im Okavango-Delta dokumentiert ein Forschungsteam das Verhalten von Nilkrokodilen unter Wasser. Die Tiere zeigen sich sozial, zurückhalte…"
-        },
-        {
-          "title": "Neujahrskonzert 2027 im Teatro La Fenice",
-          "start": "2027-01-01T18:18:00+01:00",
-          "stop": "2027-01-01T19:20:00+01:00",
-          "category": "",
-          "desc": "ARTE begrüßt das Jahr 2027 mit einem musikalischen Feuerwerk aus dem Teatro La Fenice in Venedig. Starsopranistin Asmik Grigorian und Ten…"
-        },
-        {
-          "title": "ARTE Journal",
-          "start": "2027-01-01T19:20:00+01:00",
-          "stop": "2027-01-01T19:42:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Die Nachrichtensendung bereitet täglich das aktuelle Tagesgeschehen auf."
-        },
-        {
-          "title": "Zu Tisch mit Lucie - Kitchen Hacks",
-          "start": "2027-01-01T19:42:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "Kochen",
-          "desc": "Dieser kulinarische Reiseführer geht dahin, wo die europäische Kochkunst ihre Wurzeln hat. Es geht in die Regionen, in denen bis heute zu…"
-        },
-        {
-          "title": "Boulevard der Dämmerung",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T22:02:00+01:00",
-          "category": "Drama",
-          "desc": "Im Swimmingpool des einstigen Stummfilmstars Norma Desmond wird die Leiche des Drehbuchautors Joe Gillis gefunden. In Rückblenden erzählt…"
-        },
-        {
-          "title": "Tanz mit mir - Im Bann von Ginger Rogers",
-          "start": "2027-01-01T22:02:00+01:00",
-          "stop": "2027-01-01T22:57:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Ein Star der Gegensätze: Ginger Rogers, Fred Astaires Partnerin in Hollywood-Musicals und Oscar-Preisträgerin, verkörperte auf der Leinwa…"
-        },
-        {
-          "title": "Gene Kelly - Der mit dem Regen tanzt",
-          "start": "2027-01-01T22:57:00+01:00",
-          "stop": "2027-01-01T23:50:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Mit Filmen wie \"Ein Amerikaner in Paris."
-        },
-        {
-          "title": "Die Musik von John Williams",
-          "start": "2027-01-01T23:50:00+01:00",
-          "stop": "2027-01-02T01:11:00+01:00",
-          "category": "Musik",
-          "desc": "John Williams gilt als der bedeutendste Filmkomponist der Gegenwart mit Werken wie \"Flying Theme\" aus \"E.T."
-        },
         {
           "title": "Die Bewegungskrise",
           "start": "2027-01-02T01:11:00+01:00",
@@ -1626,68 +1731,89 @@
           "stop": "2027-01-03T06:00:00+01:00",
           "category": "Dokumentation",
           "desc": "Seit über 100 Jahren riskieren Stuntleute ihr Leben für die spektakulärsten Filmmomente. Die Dokumentation geht auf eine Reise von den le…"
+        },
+        {
+          "title": "Monopoly - Spiel ohne Erbarmen",
+          "start": "2027-01-03T06:00:00+01:00",
+          "stop": "2027-01-03T06:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Monopoly ist das bekannteste Gesellschaftsspiel der Welt. Es brachte den Kapitalismus auf das Spielbrett. Die Dokumentation erzählt die w…"
+        },
+        {
+          "title": "Brigitte Bardot, die Unbezähmbare",
+          "start": "2027-01-03T06:45:00+01:00",
+          "stop": "2027-01-03T07:35:00+01:00",
+          "category": "Verschiedenes",
+          "desc": "Als Mannequin und Schauspielerin längst etabliert erringt Brigitte Bardot auch als Sängerin Erfolge. Die Dokumentation zeigt einen pricke…"
+        },
+        {
+          "title": "Märkte - Im Bauch von Riga",
+          "start": "2027-01-03T07:35:00+01:00",
+          "stop": "2027-01-03T08:10:00+01:00",
+          "category": "Kochen",
+          "desc": "Der Centraltirgus in Riga ist einer der größten Lebensmittelmärkte Europas. Der Markt, dessen Hallen sich an die für ihre Jugendstil-Arch…"
+        },
+        {
+          "title": "Die Natur hinter den Mythen",
+          "start": "2027-01-03T08:10:00+01:00",
+          "stop": "2027-01-03T09:05:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die vierteilige Reihe erklärt anhand von Legenden und wissenschaftlichen Erkenntnissen die Entstehung beeindruckender Naturwunder. In die…"
+        },
+        {
+          "title": "Die Natur hinter den Mythen",
+          "start": "2027-01-03T09:05:00+01:00",
+          "stop": "2027-01-03T09:55:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die vierteilige Reihe erklärt anhand von Legenden und wissenschaftlichen Erkenntnissen die Entstehung beeindruckender Naturwunder. Die zw…"
+        },
+        {
+          "title": "Die Natur hinter den Mythen",
+          "start": "2027-01-03T09:55:00+01:00",
+          "stop": "2027-01-03T10:50:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die vierteilige Reihe erklärt anhand von Legenden und wissenschaftlichen Erkenntnissen die Entstehung beeindruckender Naturwunder. In die…"
+        },
+        {
+          "title": "Die Natur hinter den Mythen",
+          "start": "2027-01-03T10:50:00+01:00",
+          "stop": "2027-01-03T11:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Die vierteilige Reihe erklärt anhand von Legenden und wissenschaftlichen Erkenntnissen die Entstehung beeindruckender Naturwunder. In die…"
+        },
+        {
+          "title": "Tolkien: Die wahre Geschichte der Ringe",
+          "start": "2027-01-03T11:45:00+01:00",
+          "stop": "2027-01-03T13:15:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Nach wie vor faszinieren die Geschichte J.R.R. Tolkiens aus dem Mittelerde-Universum ganze Generationen. Aber was macht sie so einzigarti…"
+        },
+        {
+          "title": "Der letzte Befehl",
+          "start": "2027-01-03T13:15:00+01:00",
+          "stop": "2027-01-03T15:15:00+01:00",
+          "category": "Action",
+          "desc": "Zur Zeit des Sezessionskriegs: Ein Trupp von Unionssoldaten dringt tief auf das Gebiet der Konföderierten vor, um ein Bollwerk der Südsta…"
+        },
+        {
+          "title": "Die Schöne und die Bestie",
+          "start": "2027-01-03T15:15:00+01:00",
+          "stop": "2027-01-03T16:50:00+01:00",
+          "category": "Fantasy",
+          "desc": "Belle, die jüngste Tochter eines wohlhabenden Kaufmanns, wird von ihren Schwestern schikaniert und bittet ihren Vater, ihr eine Rose mitz…"
+        },
+        {
+          "title": "Gustav Klimt",
+          "start": "2027-01-03T16:50:00+01:00",
+          "stop": "2027-01-03T17:45:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Gustav Klimt ist ein Mann der Widersprüche: traditionsbewusst und grenzüberschreitend, Feminist und Schürzenjäger, Familienmensch und bez…"
         }
       ]
     },
     {
       "name": "RTL",
       "programs": [
-        {
-          "title": "Der Polarexpress",
-          "start": "2027-01-01T14:10:00+01:00",
-          "stop": "2027-01-01T15:50:00+01:00",
-          "category": "Animation",
-          "desc": "Es ist Heiligabend. Ein achtjähriger Junge wird vom Donnern eines Zuges aufgeweckt. Tatsächlich steht vor der Haustür des Jungen ein ries…"
-        },
-        {
-          "title": "Ice Age",
-          "start": "2027-01-01T15:50:00+01:00",
-          "stop": "2027-01-01T17:10:00+01:00",
-          "category": "Animation",
-          "desc": "Zu Beginn der Eiszeit sollen das sture Mammut Manfred, das ungehobelte Faultier Sid und der verschlagene Säbelzahntiger Diego das Mensche…"
-        },
-        {
-          "title": "Minions",
-          "start": "2027-01-01T17:10:00+01:00",
-          "stop": "2027-01-01T18:45:00+01:00",
-          "category": "Animation",
-          "desc": "Die kleinen gelben Helferchen Stuart, Kevin und Bob finden in Scarlett Overkill, der ersten weiblichen Superschurkin, ihren \"neuen Meiste…"
-        },
-        {
-          "title": "RTL Aktuell",
-          "start": "2027-01-01T18:45:00+01:00",
-          "stop": "2027-01-01T19:05:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Nachrichten und Sport bei RTL."
-        },
-        {
-          "title": "Dumm gelaufen! Die lustigsten Schlamassel des Jahres",
-          "start": "2027-01-01T19:05:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "Magazin",
-          "desc": "Von schrägen Promi-Momenten über technische Aussetzer bis hin zu Live-Fails werden die lustigsten Missgeschicke des vergangenen Jahres ge…"
-        },
-        {
-          "title": "Operation Fortune",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T22:15:00+01:00",
-          "category": "Action",
-          "desc": "In Odessa haben Gangster eine hochgefährliche Technologie in ihre Gewalt gebracht und wollen sie an einen Waffenhändler weiterverkaufen.…"
-        },
-        {
-          "title": "A Working Man",
-          "start": "2027-01-01T22:15:00+01:00",
-          "stop": "2027-01-02T00:20:00+01:00",
-          "category": "Action",
-          "desc": "Levon Cade, einst \"Black Ops\"-Soldat, lebt nun als Bauarbeiter. Als die Tochter seines Chefs entführt wird, begibt er sich auf die Suche…"
-        },
-        {
-          "title": "Rambo: Last Blood",
-          "start": "2027-01-02T00:20:00+01:00",
-          "stop": "2027-01-02T01:55:00+01:00",
-          "category": "Action",
-          "desc": "Vietnam-Veteran John Rambo muss nach Mexiko reisen, um Gabrielle, die Enkelin seiner Wirtschafterin Maria zu retten. Sie wurde dort in ei…"
-        },
         {
           "title": "Scream",
           "start": "2027-01-02T01:55:00+01:00",
@@ -1834,61 +1960,61 @@
           "stop": "2027-01-03T06:05:00+01:00",
           "category": "Animation",
           "desc": "Als sich der Druide Miraculix bei einem Unfall den Fuß bricht, beschließt er, in Rente zu gehen. Jetzt muss ein Nachfolger her! Gemeinsam…"
+        },
+        {
+          "title": "Boss Baby - Schluss mit Kindergarten",
+          "start": "2027-01-03T06:05:00+01:00",
+          "stop": "2027-01-03T07:55:00+01:00",
+          "category": "Animation",
+          "desc": "Die inzwischen erwachsenen Brüder Tim und Ted Templeton erfahren, dass eine von Tims Töchtern Agentin beim BabyCorp ist. Die Kleine sorgt…"
+        },
+        {
+          "title": "Mumien - Ein total verwickeltes Abenteuer",
+          "start": "2027-01-03T07:55:00+01:00",
+          "stop": "2027-01-03T09:25:00+01:00",
+          "category": "Animation",
+          "desc": "Drei Mumien aus dem alten Ägypten landen im London der Gegenwart. Dort begeben sie sich auf eine verrückte Mission, um einen alten Ring z…"
+        },
+        {
+          "title": "Ice Age",
+          "start": "2027-01-03T09:25:00+01:00",
+          "stop": "2027-01-03T10:50:00+01:00",
+          "category": "Animation",
+          "desc": "Zu Beginn der Eiszeit sollen das sture Mammut Manfred, das ungehobelte Faultier Sid und der verschlagene Säbelzahntiger Diego das Mensche…"
+        },
+        {
+          "title": "Minions",
+          "start": "2027-01-03T10:50:00+01:00",
+          "stop": "2027-01-03T12:15:00+01:00",
+          "category": "Animation",
+          "desc": "Die kleinen gelben Helferchen Stuart, Kevin und Bob finden in Scarlett Overkill, der ersten weiblichen Superschurkin, ihren \"neuen Meiste…"
+        },
+        {
+          "title": "Charlie und die Schokoladenfabrik",
+          "start": "2027-01-03T12:15:00+01:00",
+          "stop": "2027-01-03T14:20:00+01:00",
+          "category": "Kinder",
+          "desc": "Der kleine Charlie Bucket würde gerne einmal die Schokoladenfabrik des exzentrischen Industriellen Willy Wonka besuchen. Als Willy Wonka…"
+        },
+        {
+          "title": "Cruella",
+          "start": "2027-01-03T14:20:00+01:00",
+          "stop": "2027-01-03T16:50:00+01:00",
+          "category": "Comedy",
+          "desc": "In den 70er-Jahren lebt die junge Estella als begabte Trickbetrügerin in den Straßen von London. Mit ihrer Begabung für Mode erregt sie d…"
+        },
+        {
+          "title": "Pumuckl und das große Missverständnis",
+          "start": "2027-01-03T16:50:00+01:00",
+          "stop": "2027-01-03T18:45:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Pumuckl und Eder erleben ein turbulentes Abenteuer auf dem Land. Während Eder dort eine neue berufliche Perspektive entdeckt, sorgt der K…"
         }
       ]
     },
     {
       "name": "Sat.1",
       "programs": [
-        {
-          "title": "Madagascar",
-          "start": "2027-01-01T12:55:00+01:00",
-          "stop": "2027-01-01T14:35:00+01:00",
-          "category": "Animation",
-          "desc": "Im New Yorker \"Central Park Zoo\" sind ein Löwe, ein Zebra, eine Giraffe und ein Nilpferd die besten Freunde und die großen Stars des Orte…"
-        },
-        {
-          "title": "Drachenzähmen leicht gemacht 3: Die geheime Welt",
-          "start": "2027-01-01T14:35:00+01:00",
-          "stop": "2027-01-01T16:29:00+01:00",
-          "category": "Animation",
-          "desc": "Hicks ist nun Wikingerhäuptling und sorgt mit Astrid in seinem Heimatdorf Berk für Ordnung. Ohnezahn wurde zum Anführer der Drachen ernan…"
-        },
-        {
-          "title": "Ich - Einfach unverbesserlich 3",
-          "start": "2027-01-01T16:29:00+01:00",
-          "stop": "2027-01-01T18:11:00+01:00",
-          "category": "Animation",
-          "desc": "Ex-Schurke Gru und seine Frau Lucy sollen den Super-Bösewicht Balthazar Bratt, einen früheren Kinderstar und 80er-Jahre-Fan, daran hinder…"
-        },
-        {
-          "title": "Minions - Auf der Suche nach dem Mini-Boss",
-          "start": "2027-01-01T18:11:00+01:00",
-          "stop": "2027-01-01T19:55:00+01:00",
-          "category": "Animation",
-          "desc": "Der zwölfjährige Gru träumt davon, der größte Super-Bösewicht der Welt zu werden. Dazu bekommt er die Unterstützung der gelben Minions, d…"
-        },
-        {
-          "title": ":newstime",
-          "start": "2027-01-01T19:55:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "Nachrichten",
-          "desc": "Berichtet wird über aktuelle Nachrichten und interessante Ereignisse aus aller Welt."
-        },
-        {
-          "title": "Ich - Einfach unverbesserlich 4",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T22:10:00+01:00",
-          "category": "Animation",
-          "desc": "Grus Tage als Superschurke scheinen gezählt: Auf einem Klassentreffen gerät er an Maxime Le Mal und Valentina, die so sehr an seinem Thro…"
-        },
-        {
-          "title": "Independence Day",
-          "start": "2027-01-01T22:10:00+01:00",
-          "stop": "2027-01-02T01:14:00+01:00",
-          "category": "ScienceFiction",
-          "desc": "Eine Flotte gigantischer Raumschiffe bedroht die Erde und plant ihre Zerstörung. US-Präsident Thomas J. Whitmore bläst zum Angriff. Am Un…"
-        },
         {
           "title": "Shot Caller",
           "start": "2027-01-02T01:14:00+01:00",
@@ -2049,68 +2175,68 @@
           "stop": "2027-01-03T05:52:00+01:00",
           "category": "Krimi",
           "desc": "Als Sam Reed morgens aufwacht, ist die Welt noch in Ordnung: Er hat eine Frau, Freunde und eine Karriere. Doch dann wird sein Auto gestoh…"
+        },
+        {
+          "title": "Auf Streife",
+          "start": "2027-01-03T05:52:00+01:00",
+          "stop": "2027-01-03T06:03:00+01:00",
+          "category": "Reality",
+          "desc": "Die Beamten werden auf eine Frau aufmerksam, die mit einem Kellner in Konflikt steht. Unterdessen sehen andere Polizisten, wie sich ein M…"
+        },
+        {
+          "title": "Auf Streife - Berlin",
+          "start": "2027-01-03T06:03:00+01:00",
+          "stop": "2027-01-03T07:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein drogensüchtiger Vater hat seine Kinder nach der Besuchszeit nicht zurück zur Mutter gebracht. Ein Mann blockiert eine Sackgasse mit s…"
+        },
+        {
+          "title": "Auf Streife - Berlin",
+          "start": "2027-01-03T07:00:00+01:00",
+          "stop": "2027-01-03T07:58:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein kleiner Junge fährt mit Wein und Zigaretten in seinem Kettcar mitten auf der Straße. Als die Beamten ihn zu seiner Tagesmutter bringe…"
+        },
+        {
+          "title": "Auf Streife - Berlin",
+          "start": "2027-01-03T07:58:00+01:00",
+          "stop": "2027-01-03T08:59:00+01:00",
+          "category": "Krimi",
+          "desc": "Eine panische Frau fürchtet, ihre Mutter hätte Trickbetrüger in ihre Wohnung gelassen. Diese haben die alte Dame sogar niedergeschlagen.…"
+        },
+        {
+          "title": "SAT.1-Frühstücksfernsehen am Sonntag",
+          "start": "2027-01-03T08:59:00+01:00",
+          "stop": "2027-01-03T12:13:00+01:00",
+          "category": "Unterhaltung",
+          "desc": "Mehr vom Besten am Morgen: SAT.1 zeigt die beliebteste Morning-Show Deutschlands auch am Sonntag - moderiert vom #FFS-Team Daniel Boschma…"
+        },
+        {
+          "title": "Der SAT.1 Fastfood-Check! Mc Donald's, Domino's Pizza, Mangal Döner",
+          "start": "2027-01-03T12:13:00+01:00",
+          "stop": "2027-01-03T14:10:00+01:00",
+          "category": "Dokumentation",
+          "desc": "Mehr als vier Millionen Deutsche essen täglich Fast Food und sorgen so für einen Jahresumsatz von 36 Milliarden Euro. Es wird gezeigt, mi…"
+        },
+        {
+          "title": "Ich - Einfach unverbesserlich 3",
+          "start": "2027-01-03T14:10:00+01:00",
+          "stop": "2027-01-03T15:53:00+01:00",
+          "category": "Animation",
+          "desc": "Ex-Schurke Gru und seine Frau Lucy sollen den Super-Bösewicht Balthazar Bratt, einen früheren Kinderstar und 80er-Jahre-Fan, daran hinder…"
+        },
+        {
+          "title": "Ich - Einfach unverbesserlich 4",
+          "start": "2027-01-03T15:53:00+01:00",
+          "stop": "2027-01-03T17:41:00+01:00",
+          "category": "Animation",
+          "desc": "Grus Tage als Superschurke scheinen gezählt: Auf einem Klassentreffen gerät er an Maxime Le Mal und Valentina, die so sehr an seinem Thro…"
         }
       ]
     },
     {
       "name": "VOX",
       "programs": [
-        {
-          "title": "Miss Marple: Der Wachsblumenstrauß",
-          "start": "2027-01-01T13:55:00+01:00",
-          "stop": "2027-01-01T15:20:00+01:00",
-          "category": "Fantasy",
-          "desc": "Der wohlhabende alte Mr. Enderby ist an einem Herzinfarkt gestorben, aber Miss Marple hat ihre Zweifel: Wer oder was hat den Infarkt veru…"
-        },
-        {
-          "title": "Miss Marple: Vier Frauen und ein Mord",
-          "start": "2027-01-01T15:20:00+01:00",
-          "stop": "2027-01-01T17:05:00+01:00",
-          "category": "Fantasy",
-          "desc": "Während des Prozesses gegen den Hauptverdächtigen im Mordfall Mrs. McGinty ist Miss Jane Marple das einzige Mitglied der Jury, das den An…"
-        },
-        {
-          "title": "Miss Marple: 16 Uhr 50 ab Paddington",
-          "start": "2027-01-01T17:05:00+01:00",
-          "stop": "2027-01-01T18:40:00+01:00",
-          "category": "Comedy",
-          "desc": "Miss Jane Marple befindet sich in einem Zug, als sie Zeuge wird, wie eine Frau in einem vorbeifahrenden Zug erwürgt wird. Als die Polizei…"
-        },
-        {
-          "title": "Miss Marple: Mörder ahoi!",
-          "start": "2027-01-01T18:40:00+01:00",
-          "stop": "2027-01-01T20:15:00+01:00",
-          "category": "Fantasy",
-          "desc": "Miss Marple nimmt an einer Sitzung der \"Stiftung zur Besserung der Jugend\" teil, als einer der Anwesenden tot zusammenbricht. Miss Marple…"
-        },
-        {
-          "title": "Fast & Furious 9",
-          "start": "2027-01-01T20:15:00+01:00",
-          "stop": "2027-01-01T22:40:00+01:00",
-          "category": "Action",
-          "desc": "Gerne würde Dom Toretto mit seiner Letty und der Familie in Ruhe leben. Doch da taucht überraschend sein Bruder Jakob auf, der mit ihm no…"
-        },
-        {
-          "title": "Fast & Furious: Hobbs & Shaw",
-          "start": "2027-01-01T22:40:00+01:00",
-          "stop": "2027-01-02T00:50:00+01:00",
-          "category": "Action",
-          "desc": "Luke Hobbs und Deckard Shaw müssen sich erneut zusammenraufen, um miteinander zu arbeiten. Als der der genetisch weiterentwickelte Terror…"
-        },
-        {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T00:50:00+01:00",
-          "stop": "2027-01-02T01:40:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Herbst 2002: Ein Serienkiller trieb in Virginia und Maryland sein Unwesen. Aus dem Hinterhalt hatte er elf Menschen erschossen. Ein Blick…"
-        },
-        {
-          "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
-          "start": "2027-01-02T01:40:00+01:00",
-          "stop": "2027-01-02T02:30:00+01:00",
-          "category": "Dokumentation",
-          "desc": "Sieben Jahre nach der Hochzeit mit dem wesentlich älteren Jack verschwindet Emelita Reeves spurlos. Freunden hatte sie erzählt, sie wolle…"
-        },
         {
           "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin",
           "start": "2027-01-02T02:30:00+01:00",
@@ -2313,6 +2439,97 @@
           "stop": "2027-01-03T06:10:00+01:00",
           "category": "Krimi",
           "desc": "Zwischen der festlichen Dekoration eines Kaufhauses liegt die blutüberströmte Leiche des Filialleiters Richard Grossman. Das CSI-Team ste…"
+        },
+        {
+          "title": "CSI: New York",
+          "start": "2027-01-03T06:10:00+01:00",
+          "stop": "2027-01-03T06:55:00+01:00",
+          "category": "Krimi",
+          "desc": "Als ein Partytruck mit rund zwanzig Menschen an Bord in den Hudson stürzt, finden mehrere der Insassen den Tod. Die Ermittler vom CSI-Tea…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T06:55:00+01:00",
+          "stop": "2027-01-03T07:35:00+01:00",
+          "category": "Krimi",
+          "desc": "Der bekannte Rapper Fulla T wird vor dem Gebäude eines Radiosenders tot aufgefunden. Kurz zuvor hatte er im Radio seine Fans aufgefordert…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T07:35:00+01:00",
+          "stop": "2027-01-03T08:20:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Arzt Dr. Mallory wird von einer Patientin tot aufgefunden. Goren und Eames stellen fest, dass ihm Medikamente und Rezeptblöcke gestoh…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T08:20:00+01:00",
+          "stop": "2027-01-03T09:15:00+01:00",
+          "category": "Krimi",
+          "desc": "Die Astronautin Jessica Hart wird tot in ihrem Hotelzimmer aufgefunden. Schnell fällt der Verdacht auf ihren Kollegen Craig. Doch Goren u…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T09:15:00+01:00",
+          "stop": "2027-01-03T10:00:00+01:00",
+          "category": "Krimi",
+          "desc": "Der drogensüchtige Justin Holland bricht tot in der Disko zusammen. Logan und Wheeler ist zunächst nicht klar, ob er an einer Überdosis g…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T10:00:00+01:00",
+          "stop": "2027-01-03T10:45:00+01:00",
+          "category": "Krimi",
+          "desc": "Ein Besuch bei seiner todkranken Mutter weckt in Goren verdrängte Erinnerungen an seine schwierige Familiengeschichte. Belastet mit diese…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T10:45:00+01:00",
+          "stop": "2027-01-03T11:30:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Rekrut Kenny Li wird durch Zufall Zeuge eines Überfalls auf einen Drugstore. Mutig greift der junge Polizist ein und kann den Überfal…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T11:30:00+01:00",
+          "stop": "2027-01-03T12:15:00+01:00",
+          "category": "Krimi",
+          "desc": "Goren und Eames müssen den Mord an ihrem Kollegen Quinn aufklären. Er war der Partner von Eames' Ehemann Joe, der vor neun Jahren während…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T12:15:00+01:00",
+          "stop": "2027-01-03T13:05:00+01:00",
+          "category": "Krimi",
+          "desc": "Die Brüder Eli und Zach Rush betreiben eine gynäkologische Praxis. Eines Nachts findet Eli seinen Kompagnon ermordet in der Praxis auf. L…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T13:05:00+01:00",
+          "stop": "2027-01-03T13:55:00+01:00",
+          "category": "Krimi",
+          "desc": "Der Zahnarzt Goldman wird ermordet in seiner Praxis aufgefunden. In Verdacht gerät die psychotisch wirkende Jacqueline Borden, die glaubt…"
+        },
+        {
+          "title": "Criminal Intent - Verbrechen im Visier",
+          "start": "2027-01-03T13:55:00+01:00",
+          "stop": "2027-01-03T14:45:00+01:00",
+          "category": "Krimi",
+          "desc": "In einem Hotelzimmer wird eine Prostituierte ermordet aufgefunden. Auf den Bändern der Überwachungskamera aus dem Aufzug sieht man sie mi…"
+        },
+        {
+          "title": "Jumanji: Willkommen im Dschungel",
+          "start": "2027-01-03T14:45:00+01:00",
+          "stop": "2027-01-03T17:00:00+01:00",
+          "category": "Abenteuer",
+          "desc": "Vier Schüler landen im abenteuerlichen Videogame-Dschungel, verwandelt in die Spielcharaktere (u.a. Dwayne Johnson, Jack Black und Kevin…"
+        },
+        {
+          "title": "auto mobil - Das VOX Automagazin",
+          "start": "2027-01-03T17:00:00+01:00",
+          "stop": "2027-01-03T18:10:00+01:00",
+          "category": "Auto",
+          "desc": "Andreas prüft beim Mazda CX-6e den Anteil japanischer Technik, während Alex den VW ID.Cross auf Alltagstauglichkeit und Fahrkomfort teste…"
         }
       ]
     }
